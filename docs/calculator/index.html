@@ -203,7 +203,7 @@
       stShort: function (m) { return "needs " + m + " more"; },
       stUpTo: function (p) { return "up to " + p + " %"; },
       stSag: function (name, note) { return "SAG-AFTRA: this budget falls under the " + name + " Agreement. " + note; },
-      stNote: function (spend, date) { return "If the whole shoot happens in that state, on " + spend + " of qualified spend (the budget without script and rights, overheads and publicity). Base rates; uplifts in brackets. 13 states, rules checked against each state film office on " + date + ". An estimate, not tax advice."; },
+      stNote: function (spend, date, n) { return "If the whole shoot happens in that state, on " + spend + " of qualified spend (the budget without script and rights, overheads and publicity). Base rates; uplifts in brackets. " + n + " states, rules checked against each state film office on " + date + ". An estimate, not tax advice."; },
       stFormLead: "Want the full state-by-state report for your script (what qualifies, the uplifts you can reach, the paperwork)? Tell me where you're thinking of shooting:",
       stPlaceholder: "Project, budget and the states you're weighing…",
       stSubject: "State incentive report",
@@ -247,7 +247,7 @@
       stShort: function (m) { return "le faltan " + m; },
       stUpTo: function (p) { return "hasta " + p + " %"; },
       stSag: function (name, note) { return "SAG-AFTRA: este presupuesto entra en el acuerdo " + name + ". " + note; },
-      stNote: function (spend, date) { return "Si todo el rodaje se hace en ese estado, sobre " + spend + " de gasto elegible (el presupuesto sin guion y derechos, gastos generales ni publicidad). Porcentajes base; entre paréntesis, hasta dónde llegan con bonificaciones. 13 estados, reglas comprobadas con la film commission de cada uno el " + date + ". Es una estimación, no asesoramiento fiscal."; },
+      stNote: function (spend, date, n) { return "Si todo el rodaje se hace en ese estado, sobre " + spend + " de gasto elegible (el presupuesto sin guion y derechos, gastos generales ni publicidad). Porcentajes base; entre paréntesis, hasta dónde llegan con bonificaciones. " + n + " estados, reglas comprobadas con la film commission de cada uno el " + date + ". Es una estimación, no asesoramiento fiscal."; },
       stFormLead: "¿Quieres el informe completo estado por estado para tu guion (qué cuenta, qué bonificaciones puedes alcanzar, qué papeles hacen falta)? Cuéntame dónde piensas rodar:",
       stPlaceholder: "Proyecto, presupuesto y los estados que estás valorando…",
       stSubject: "Informe de incentivos por estado",
@@ -353,7 +353,7 @@
     });
     $("st-sag").textContent = t.stSag(s.sag.name, s.sag.note);
     var date = new Date(s.checked + "T12:00:00").toLocaleDateString(lang === "es" ? "es-ES" : "en-US", { day: "numeric", month: "long", year: "numeric" });
-    $("st-note").textContent = t.stNote(money(s.spend, "USD"), date);
+    $("st-note").textContent = t.stNote(money(s.spend, "USD"), date, s.count || s.options.length);
   }
 
   function rebate(r) {
