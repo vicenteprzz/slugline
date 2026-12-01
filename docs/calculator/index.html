@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>What would it cost to shoot your script? · Slugline</title>
-<meta name="description" content="Drop your screenplay and get the shooting days, cast, locations and a budget range, from a micro short to a studio picture, and what Spain's film incentives would give back. Free, and your script never leaves your computer.">
+<meta name="description" content="Drop your screenplay and get the shooting days, cast, locations and a budget range, from a micro short to a studio picture, which US states' film incentives it qualifies for and what each would give back. Free, and your script never leaves your computer.">
 <meta property="og:title" content="What would it cost to shoot your script?">
 <meta property="og:description" content="Shooting days, cast, locations and a budget range from your screenplay. Free, and the script never leaves your computer.">
 <meta property="og:type" content="website">
@@ -127,6 +127,18 @@
     <p class="facts" id="r-facts"></p>
     <div class="tiers" id="r-tiers"></div>
     <p class="note" data-t="note"></p>
+    <div class="rebate" id="states" hidden>
+      <div class="head"><h2 data-t="statesH"></h2></div>
+      <p class="best" id="st-best"></p>
+      <ul class="list" id="st-list"></ul>
+      <p class="small" id="st-sag"></p>
+      <p class="small" id="st-note"></p>
+      <form id="st-form">
+        <p data-t="stFormLead"></p>
+        <textarea id="st-text" aria-label="Message"></textarea>
+        <button type="submit" class="button solid" data-t="formSend"></button>
+      </form>
+    </div>
     <div class="rebate" id="rebate">
       <div class="head">
         <h2 data-t="rebateH"></h2>
@@ -164,7 +176,7 @@
   var T = {
     en: {
       h1: "What would it cost to shoot your script?",
-      lead: "Drop your screenplay and get the shooting days, the cast, the locations and a budget, from a micro short to a studio picture, plus what Spain's film incentives would give back if you shot it there. It's read right here in your browser: your script never leaves your computer.",
+      lead: "Drop your screenplay and get the shooting days, the cast, the locations and a budget, from a micro short to a studio picture, plus which US states' film incentives it qualifies for and what each would give back (and Spain's, if you shoot abroad). It's read right here in your browser: your script never leaves your computer.",
       drop: "Drop your script here, or choose a file", formats: "PDF, Final Draft (.fdx) or Fountain",
       sample: "No script at hand? Try a sample", currency: "Budget in",
       loading: "Getting the calculator ready (only the first time, a few seconds)…", reading: "Reading your script…",
@@ -185,6 +197,16 @@
       download: "Try Slugline free", share: "Share the calculator", copied: "Link copied",
       shareText: function (d, m) { return "My script would take " + d + " shooting days and about " + m + " to shoot. What about yours?"; },
       footer: "Slugline · Free calculator, no sign-up, nothing uploaded", privacy: "Privacy",
+      statesH: "Where in the US to shoot it",
+      stBest: function (m, w) { return "Up to " + m + " back in " + w; },
+      stNothing: "No state's minimum spend is reached yet at this size.",
+      stShort: function (m) { return "needs " + m + " more"; },
+      stUpTo: function (p) { return "up to " + p + " %"; },
+      stSag: function (name, note) { return "SAG-AFTRA: this budget falls under the " + name + " Agreement. " + note; },
+      stNote: function (spend, date) { return "If the whole shoot happens in that state, on " + spend + " of qualified spend (the budget without script and rights, overheads and publicity). Base rates; uplifts in brackets. 13 states, rules checked against each state film office on " + date + ". An estimate, not tax advice."; },
+      stFormLead: "Want the full state-by-state report for your script (what qualifies, the uplifts you can reach, the paperwork)? Tell me where you're thinking of shooting:",
+      stPlaceholder: "Project, budget and the states you're weighing…",
+      stSubject: "State incentive report",
       rebateH: "If you shoot it in Spain", kindSpanish: "Spanish production", kindForeign: "Foreign production",
       best: function (m, w) { return "Up to " + m + " back in " + w; },
       nothing: "Nothing back yet: a foreign shoot has to spend at least €1M in Spain (€200,000 for animation).",
@@ -219,6 +241,16 @@
       download: "Probar Slugline gratis", share: "Compartir la calculadora", copied: "Enlace copiado",
       shareText: function (d, m) { return "Rodar mi guion llevaría " + d + " días y unos " + m + ". ¿Y el tuyo?"; },
       footer: "Slugline · Calculadora gratis, sin registro y sin subir nada", privacy: "Privacidad",
+      statesH: "Dónde rodarla en EE. UU.",
+      stBest: function (m, w) { return "Recuperas hasta " + m + " en " + w; },
+      stNothing: "Con este tamaño todavía no llega al gasto mínimo de ningún estado.",
+      stShort: function (m) { return "le faltan " + m; },
+      stUpTo: function (p) { return "hasta " + p + " %"; },
+      stSag: function (name, note) { return "SAG-AFTRA: este presupuesto entra en el acuerdo " + name + ". " + note; },
+      stNote: function (spend, date) { return "Si todo el rodaje se hace en ese estado, sobre " + spend + " de gasto elegible (el presupuesto sin guion y derechos, gastos generales ni publicidad). Porcentajes base; entre paréntesis, hasta dónde llegan con bonificaciones. 13 estados, reglas comprobadas con la film commission de cada uno el " + date + ". Es una estimación, no asesoramiento fiscal."; },
+      stFormLead: "¿Quieres el informe completo estado por estado para tu guion (qué cuenta, qué bonificaciones puedes alcanzar, qué papeles hacen falta)? Cuéntame dónde piensas rodar:",
+      stPlaceholder: "Proyecto, presupuesto y los estados que estás valorando…",
+      stSubject: "Informe de incentivos por estado",
       rebateH: "Si lo ruedas en España", kindSpanish: "Producción española", kindForeign: "Producción extranjera",
       best: function (m, w) { return "Recuperas hasta " + m + " en " + w; },
       nothing: "Todavía nada: un rodaje extranjero tiene que gastar al menos 1 M€ en España (200.000 € en animación).",
@@ -236,7 +268,9 @@
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
   var asked = (location.search.match(/[?&]lang=(en|es)\b/) || [])[1];
   var lang = asked || stored("calc-lang") || (/^(es|ca)/i.test(navigator.language || "") ? "es" : "en");
-  var market = stored("calc-market") || (lang === "es" ? "eu" : "us");
+  // ?market=us or ?market=eu, from a link, wins over what the visitor chose last time.
+  var askedMarket = new URLSearchParams(location.search).get("market");
+  var market = (askedMarket === "us" || askedMarket === "eu" ? askedMarket : null) || stored("calc-market") || (lang === "es" ? "eu" : "us");
   var last = null, lastFile = null;
   var kind = stored("calc-kind") || (market === "us" ? "foreign" : "spanish");
   var $ = function (id) { return document.getElementById(id); };
@@ -259,6 +293,7 @@
     document.querySelectorAll("[data-market]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-market") === market); });
     document.querySelectorAll("[data-kind]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-kind") === kind); });
     $("rb-text").placeholder = t.formPlaceholder;
+    $("st-text").placeholder = t.stPlaceholder;
     // The home page in the same language.
     document.querySelectorAll("[data-home]").forEach(function (a) { a.href = lang === "en" ? "../en/" + a.getAttribute("data-home") : "../" + a.getAttribute("data-home").replace("#download", "#descargar"); });
     if (last) show(last);
@@ -298,8 +333,27 @@
     r.cast.forEach(function (c) { li(cast, c.name, t.inScenes(c.scenes)); });
     var locs = $("r-locations"); locs.replaceChildren();
     r.top_locations.forEach(function (l) { li(locs, l.name, t.inScenes(l.scenes)); });
+    states(r);
     rebate(r);
     $("result").hidden = false;
+  }
+
+  // Where in the US: every state's incentive on this script's budget at US rates.
+  function states(r) {
+    var t = T[lang], s = r.us_states, box = $("states");
+    box.hidden = !s || market !== "us";
+    if (box.hidden) return;
+    var best = s.options[0];
+    $("st-best").textContent = best && best.qualifies ? t.stBest(money(best.amount, "USD"), best.state) : t.stNothing;
+    var list = $("st-list"); list.replaceChildren();
+    s.options.forEach(function (o) {
+      var up = o.up_to > o.rate ? " (" + t.stUpTo(Math.round(o.up_to * 100)) + ")" : "";
+      var right = o.qualifies ? money(o.amount, "USD") + " · " + Math.round(o.rate * 100) + " %" + up : t.stShort(money(o.short_by, "USD"));
+      li(list, o.state, right);
+    });
+    $("st-sag").textContent = t.stSag(s.sag.name, s.sag.note);
+    var date = new Date(s.checked + "T12:00:00").toLocaleDateString(lang === "es" ? "es-ES" : "en-US", { day: "numeric", month: "long", year: "numeric" });
+    $("st-note").textContent = t.stNote(money(s.spend, "USD"), date);
   }
 
   function rebate(r) {
@@ -369,6 +423,18 @@
   });
   document.querySelectorAll("[data-kind]").forEach(function (b) {
     b.addEventListener("click", function () { kind = b.getAttribute("data-kind"); store("calc-kind", kind); texts(); });
+  });
+  $("st-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var t = T[lang], lines = [];
+    if (last && last.us_states) {
+      var s = last.us_states, best = s.options[0];
+      lines.push((last.title || "—") + " · " + last.pages + " " + t.pages + " · " + money(s.budget, "USD"));
+      if (best && best.qualifies) lines.push(t.stBest(money(best.amount, "USD"), best.state));
+    }
+    lines.push("", $("st-text").value);
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "calculator-states-request", title: "US states request", event: true });
+    location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent(t.stSubject) + "&body=" + encodeURIComponent(lines.join("\n"));
   });
   $("rb-form").addEventListener("submit", function (e) {
     e.preventDefault();

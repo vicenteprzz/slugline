@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Which US state should you shoot your indie film in? · Slugline</title>
+<meta name="description" content="Drop your screenplay into a free calculator: it budgets it at US rates and ranks 13 states&#x27; film incentives by what they&#x27;d give back, after the minimum spends that rule most of them out for indies.">
+<meta property="og:title" content="Which US state should you shoot your indie film in?">
+<meta property="og:description" content="Drop your screenplay into a free calculator: it budgets it at US rates and ranks 13 states&#x27; film incentives by what they&#x27;d give back, after the minimum spends that rule most of them out for indies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getslugline.com/en/states/">
+<meta property="og:image" content="https://getslugline.com/img/budget-dark.jpg">
+<link rel="canonical" href="https://getslugline.com/en/states/">
+<link rel="icon" href="../../img/icon.png">
+<style>
+  @font-face { font-family: "Courier Prime"; src: url("../../fonts/cp-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../../fonts/cp-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  :root {
+    color-scheme: light;
+    --paper: #f6f4ee; --sheet: #fffefa; --ink: #141413; --ink-2: #4a4944; --muted: #7c7a73; --rule: #d9d6cc; --red: #c23a2b;
+    --mono: "Courier Prime", "Courier New", Courier, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --paper: #151513; --sheet: #1d1d1a; --ink: #ecebe5; --ink-2: #bdbbb2; --muted: #8b8980; --rule: #34332f; --red: #e2614f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  .wrap { width: min(1040px, 100% - 40px); margin: 0 auto; }
+  .narrow { width: min(720px, 100% - 40px); margin: 0 auto; }
+  header.top { border-bottom: 1px solid var(--rule); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { text-decoration: none; font: 700 18px var(--mono); letter-spacing: 0.06em; }
+  nav { display: flex; gap: 24px; font-size: 15px; align-items: center; }
+  nav a { text-decoration: none; color: var(--ink-2); }
+  nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .button { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 3px;
+    font: 600 16px var(--sans); text-decoration: none; border: 1.5px solid var(--ink); cursor: pointer; }
+  .button.solid { background: var(--ink); color: var(--paper); }
+  .button.solid:hover { background: var(--red); border-color: var(--red); }
+  .button.line:hover { background: var(--sheet); }
+  nav .button { padding: 6px 14px; font-size: 14px; }
+
+  .hero { padding: 72px 0 0; }
+  .kicker { font: 700 14px var(--mono); letter-spacing: 0.08em; color: var(--red); }
+  .hero h1 { margin-top: 10px; font: 700 clamp(34px, 5.6vw, 58px)/1.05 var(--mono); letter-spacing: -0.02em; }
+  .lead { margin-top: 20px; max-width: 36em; color: var(--ink-2); font-size: clamp(17px, 2vw, 19px); }
+  .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .fine { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+  section { padding: 80px 0 0; }
+  h2 { font: 700 clamp(24px, 3.2vw, 32px)/1.15 var(--mono); }
+  .say { margin-top: 12px; color: var(--ink-2); max-width: 38em; }
+
+  .list { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  .item { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .item .n { font: 700 15px var(--mono); color: var(--red); padding-top: 2px; }
+  .item h3 { font: 700 17px var(--mono); }
+  .item p { margin-top: 4px; color: var(--ink-2); font-size: 16px; }
+
+  .not { margin-top: 20px; padding: 16px 18px; border: 1px dashed var(--rule); color: var(--ink-2); font-size: 16px; }
+  .not strong { color: var(--ink); }
+
+  .table-wrap { margin-top: 24px; overflow-x: auto; border-top: 1.5px solid var(--ink); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font: 700 14px var(--mono); color: var(--muted); }
+  td.when { font: 700 15px var(--mono); white-space: nowrap; }
+
+  .prices { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  .price { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+  .price h3 { font: 700 18px var(--mono); }
+  .price p { color: var(--ink-2); font-size: 15px; margin-top: 2px; }
+  .price .amount { font: 700 22px var(--mono); white-space: nowrap; }
+
+  .steps { margin-top: 24px; counter-reset: s; display: grid; gap: 14px; padding: 0; list-style: none; }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 16px; color: var(--ink-2); }
+  .steps li::before { content: counter(s, decimal-leading-zero); font: 700 15px var(--mono); color: var(--red); }
+  .steps strong { color: var(--ink); }
+
+  .faq { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  details { border-bottom: 1px solid var(--rule); padding: 16px 0; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-family: var(--mono); color: var(--muted); }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; color: var(--ink-2); }
+
+  .note { margin: 88px auto 0; padding: 32px 0 0; border-top: 1.5px solid var(--ink); }
+  .note p { font: 400 18px/1.6 var(--mono); }
+  footer { margin-top: 88px; border-top: 1px solid var(--rule); padding: 24px 0 36px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 820px) { nav a:not(.button) { display: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">SLUGLINE</a>
+    <nav>
+      <a href="#states">The states</a>
+      <a href="#sample">Sample</a>
+      <a href="#report">Report</a>
+      <a href="../">The app</a>
+      <a class="button solid" href="../../calculator/?lang=en&amp;market=us" data-goatcounter-click="states-calculator-nav">Try it free</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero narrow">
+    <p class="kicker">US FILM INCENTIVES · FROM YOUR SCRIPT</p>
+    <h1>Which state should you shoot your indie in?</h1>
+    <p class="lead">Drop your screenplay into the free calculator. It breaks it down, budgets it at US rates and ranks 13 states' film incentives by what they would give back: after the minimum spends that rule most of them out for indie budgets. Plus the SAG-AFTRA agreement your budget falls under.</p>
+    <div class="actions">
+      <a class="button solid" href="../../calculator/?lang=en&amp;market=us" data-goatcounter-click="states-calculator">Try it with your script</a>
+      <a class="button line" href="sample-la-la-land.pdf" data-goatcounter-click="states-sample">See a sample report (PDF)</a>
+    </div>
+    <p class="fine">Free · Runs in your browser: your script is never uploaded · PDF, Final Draft or Fountain.</p>
+  </section>
+
+  <section class="narrow" id="why">
+    <h2>Why the headline rate isn't the answer</h2>
+    <p class="say">Every guide lists the rates. What decides it for an indie is the minimum spend: Georgia asks for $500k a year, North Carolina $1.5M for a feature, California's independent track a $1M budget. A $400k feature qualifies in New Mexico, Pennsylvania or Oklahoma and gets nothing in Georgia. The calculator starts from your script, so it knows your budget, and only ranks the states you actually reach.</p>
+  </section>
+
+  <section class="narrow" id="states">
+    <h2>The 13 states</h2>
+    <p class="say">Base rate on qualified in-state spend, how high the uplifts go, the minimum, and how it's paid. Each name links to the state film office page the rule comes from.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>State</th><th>Base</th><th>Up to</th><th>Minimum</th><th>Paid as</th></tr></thead>
+        <tbody>
+<tr><td class="when"><a href="https://www.georgia.org/industries/film/incentives" rel="nofollow noopener">Georgia</a></td><td>20%</td><td>30%</td><td>$500,000</td><td>Transferable tax credit</td></tr>
+<tr><td class="when"><a href="https://nmfilm.com/whynewmexico/incentives-2" rel="nofollow noopener">New Mexico</a></td><td>25%</td><td>40%</td><td>None</td><td>Refundable tax credit</td></tr>
+<tr><td class="when"><a href="https://www.louisianaentertainment.gov/film/motion-picture-production-program" rel="nofollow noopener">Louisiana</a></td><td>25%</td><td>40%</td><td>$300,000</td><td>Tax credit, transferable to the state at 88%</td></tr>
+<tr><td class="when"><a href="https://esd.ny.gov/new-york-state-film-tax-credit-program-production" rel="nofollow noopener">New York</a></td><td>30%</td><td>40%</td><td>$250,000</td><td>Tax credit</td></tr>
+<tr><td class="when"><a href="https://www.njeda.gov/film/" rel="nofollow noopener">New Jersey</a></td><td>35%</td><td>40%</td><td>None</td><td>Transferable tax credit</td></tr>
+<tr><td class="when"><a href="https://dceo.illinois.gov/whyillinois/film/filmtaxcredit.html" rel="nofollow noopener">Illinois</a></td><td>35%</td><td>50%</td><td>$100,000</td><td>Tax credit (5-year carryforward)</td></tr>
+<tr><td class="when"><a href="https://film.ca.gov/tax-credit/the-basics-4-0/" rel="nofollow noopener">California (independent film)</a></td><td>35%</td><td>45%</td><td>$1M budget</td><td>Refundable or transferable tax credit</td></tr>
+<tr><td class="when"><a href="https://gov.texas.gov/film/page/tmiiip" rel="nofollow noopener">Texas</a></td><td>5% / 10% / 25%</td><td>31%</td><td>$250,000</td><td>Cash grant</td></tr>
+<tr><td class="when"><a href="https://okfilmmusic.org/film/incentives" rel="nofollow noopener">Oklahoma</a></td><td>20%</td><td>30%</td><td>$50,000</td><td>Cash rebate</td></tr>
+<tr><td class="when"><a href="https://mafilm.org/tax-incentives/" rel="nofollow noopener">Massachusetts</a></td><td>25%</td><td>25%</td><td>$50,000</td><td>Transferable tax credit (refundable at 90%)</td></tr>
+<tr><td class="when"><a href="https://dced.pa.gov/programs/film-tax-credit-program/" rel="nofollow noopener">Pennsylvania</a></td><td>25%</td><td>30%</td><td>None</td><td>Tax credit</td></tr>
+<tr><td class="when"><a href="https://www.filmnc.com/incentives/" rel="nofollow noopener">North Carolina</a></td><td>25%</td><td>25%</td><td>$1.5M</td><td>Rebate (grant)</td></tr>
+<tr><td class="when"><a href="https://www.washingtonfilmworks.org/funding/production-incentive-program" rel="nofollow noopener">Washington</a></td><td>30%</td><td>40%</td><td>$500,000</td><td>Cash back</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Checked against each state film office on December 1, 2026. Not covered yet: Kentucky, Connecticut, Ohio. Rules, caps and application windows change: confirm with the state before you count on it. An estimate, not tax advice.</p>
+  </section>
+
+  <section class="narrow" id="sag">
+    <h2>And the SAG-AFTRA agreement</h2>
+    <p class="say">Your total budget decides which low-budget agreement you sign, and so what your cast costs.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Agreement</th><th>Budget</th><th>Terms</th></tr></thead>
+        <tbody>
+<tr><td class="when">Micro-Budget</td><td>up to $20,000</td><td>Terms and salaries fully negotiable.</td></tr>
+<tr><td class="when">Ultra Low Budget</td><td>up to $300,000</td><td>Day rate $257.</td></tr>
+<tr><td class="when">Moderate Low Budget</td><td>up to $700,000</td><td>Day rate $449, weekly $1,560. Up to $950k with the diversity-in-casting incentive.</td></tr>
+<tr><td class="when">Low Budget</td><td>up to $2M</td><td>Day rate $834, weekly $2,896. Up to $3M with the diversity-in-casting incentive.</td></tr>
+<tr><td class="when">Basic</td><td>over $2M</td><td>Full scale.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">From SAG-AFTRA's signatory page, rates through June 30, 2027.</p>
+  </section>
+
+  <section class="narrow" id="sample">
+    <h2>A sample</h2>
+    <p class="say"><em>La La Land</em>'s script, priced as a big independent production at US rates ($19.6M), shot entirely in one state: up to $5.7M back in New Jersey, Illinois or California's independent track, $4.0M in New Mexico or Louisiana, $3.2M in Georgia.</p>
+    <div class="actions"><a class="button line" href="sample-la-la-land.pdf" data-goatcounter-click="states-sample">Open the sample report</a></div>
+  </section>
+
+  <section class="narrow" id="report">
+    <h2>The full report for your script</h2>
+    <div class="prices">
+      <div class="price"><div><h3>State-by-state report</h3><p>Your script's ranking across 13 states, how each credit grows with what you spend there, the uplifts you can reach, the SAG-AFTRA agreement, each state's paperwork, and the breakdown and budget behind it. A PDF in 48 hours, and one revision with your own schedule or rates.</p></div><span class="amount">$149</span></div>
+      <div class="price"><div><h3>The first ten producers</h3><p>Free, in exchange for honest feedback.</p></div><span class="amount">$0</span></div>
+    </div>
+    <p class="fine">Email me the script and the states you're weighing. I'll confirm it fits before starting.</p>
+    <div class="actions"><a class="button solid" data-mail href="mailto:hola@getslugline.com">Ask for your report</a></div>
+  </section>
+
+  <section class="narrow">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Is my script uploaded anywhere?</summary><p>Not with the calculator: it runs in your browser and the script never leaves your computer. For the report you email it to me; I only use it for your report and delete it when we're done if you ask.</p></details>
+      <details><summary>How is "qualified spend" worked out?</summary><p>From the budget, without the script and rights, overheads, and publicity and finance, as if all of it were spent in the state. Each state has its own rules on residents and above-the-line costs: the report says them, the calculator keeps it simple.</p></details>
+      <details><summary>Why these 13 states?</summary><p>They're the programs indie producers ask about most, and each rule was checked against the state's own film office. Kentucky, Connecticut and Ohio come next.</p></details>
+      <details><summary>Who's behind this?</summary><p>Vicente Pérez, who builds Slugline, a desktop app (Mac and Windows) that turns a script into a breakdown, schedule, call sheets and budget.</p></details>
+    </div>
+  </section>
+
+  <section class="narrow note">
+    <p>Weighing states for your next shoot? Start with the free calculator, and ask for the full report when you're close.</p>
+    <div class="actions">
+      <a class="button solid" href="../../calculator/?lang=en&amp;market=us" data-goatcounter-click="states-calculator-end">Try it free</a>
+      <a class="button line" href="../">See the app</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Vicente Pérez Pourtau · <a href="../legal.html">Legal</a></span>
+    <span>hola@getslugline.com</span>
+  </div>
+</footer>
+
+<script>
+  // The contact button opens an email with the subject already written.
+  (function () {
+    var body = "Hi Vicente,\n\nI'd like the state-by-state incentive report.\n\nProject (title, feature or series): \nRough budget: \nStates we're weighing: \n\nScript attached.\n\nThanks.";
+    var href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("US state incentive report") + "&body=" + encodeURIComponent(body);
+    document.querySelectorAll("[data-mail]").forEach(function (a) {
+      a.setAttribute("href", href);
+      a.setAttribute("data-goatcounter-click", "states-report-request");
+    });
+  })();
+</script>
+<script data-goatcounter="https://slugline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
