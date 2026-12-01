@@ -61,7 +61,10 @@
   .brand svg { color: var(--ink); }
   .brand .stick { transform-origin: 6px 24px; transition: transform 0.18s; }
   .brand:hover .stick { transform: rotate(-22deg); }
-  nav { display: flex; align-items: center; gap: 24px; font-size: 15px; }
+  nav { display: flex; align-items: center; gap: 20px; font-size: 14.5px; }
+  nav a { white-space: nowrap; }
+  /* Too many links for a narrow window: keep the ones that sell. */
+  @media (max-width: 1180px) { nav a.extra { display: none; } }
   nav a { text-decoration: none; color: var(--ink-2); }
   nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 
@@ -73,13 +76,24 @@
   .button.line:hover { background: var(--sheet); }
   nav .button { padding: 6px 14px; font-size: 14px; }
 
-  /* Hero: a title page. */
-  .hero { padding: 72px 0 0; }
-  .hero h1 { font: 700 clamp(38px, 6.4vw, 68px)/1.02 var(--mono); letter-spacing: -0.02em; }
-  .hero p.lead { margin-top: 20px; max-width: 34em; color: var(--ink-2); font-size: clamp(17px, 2vw, 19px); }
-  .hero .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
-  .hero .fine { margin-top: 16px; font-size: 14px; color: var(--muted); }
-  .hero .fine a { color: var(--ink-2); }
+  /* Hero: the reel fills the first screen; a thin bar under it says what it is. */
+  .hero { --bar: 128px; padding: 0; background: #efefec; border-bottom: 1px solid var(--rule); }
+  .reel-frame { position: relative; margin: 0 auto; aspect-ratio: 16 / 9; overflow: hidden; background: #efefec;
+    width: min(100%, calc((100svh - 64px - var(--bar)) * 16 / 9)); }
+  .reel-frame video, .reel-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .hero-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px;
+    min-height: var(--bar); padding: 18px 0; color: #141413; }
+  .hero-bar h1 { font: 700 clamp(20px, 2.3vw, 27px)/1.15 var(--mono); letter-spacing: -0.01em; }
+  .hero-bar .fine { margin-top: 6px; font-size: 14px; color: #5f5e58; max-width: 40em; }
+  .hero-bar .fine a { color: #3c3b37; }
+  .hero-bar .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .hero-bar .button { border-color: #141413; color: #141413; }
+  .hero-bar .button.solid { background: #141413; color: #f6f4ee; }
+  .hero-bar .button.solid:hover { background: var(--red); border-color: var(--red); }
+  .hero-bar .button.line:hover { background: #fff; }
+  .scroll-cue { display: block; width: max-content; margin: -6px auto 0; padding: 0 0 14px; font: 700 13px var(--mono);
+    letter-spacing: 0.12em; color: #8a8880; text-decoration: none; }
+  .scroll-cue:hover { color: #141413; }
 
   .video { position: relative; margin-top: 48px; aspect-ratio: 16 / 9; overflow: hidden; background: #000; border: 1px solid var(--rule); }
   .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
@@ -176,7 +190,7 @@
   <div class="wrap">
     <a class="brand" href="#"><svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true"><g class="stick"><rect x="6" y="14" width="52" height="10" rx="1" fill="currentColor"/><path d="M14 14h7l-6 10H8zM29 14h7l-6 10h-7zM44 14h7l-6 10h-7z" fill="var(--paper)"/></g><rect x="6" y="27" width="52" height="31" rx="1" fill="currentColor"/></svg>SLUGLINE</a>
     <nav>
-      <a href="#what">What it does</a>
+      <a class="extra" href="#what">What it does</a>
       <a href="../calculator/?lang=en&amp;market=us">Script cost calculator</a>
       <a href="states/">Which state to shoot in</a>
       <a href="#pricing">Pricing</a>
@@ -188,22 +202,25 @@
 </header>
 
 <main>
-  <section class="hero wrap">
-    <h1>Your script,<br>ready to shoot.</h1>
-    <p class="lead">Open your screenplay and Slugline gives you the breakdown, the shooting schedule, the call sheets and a budget. For Mac and Windows, and your script never gets uploaded anywhere.</p>
-    <div class="actions">
-      <a class="button solid" data-link="download" href="#download">Download free</a>
-      <a class="button line" href="https://www.youtube.com/watch?v=EFLGIW2vIVc" data-demo-link>Watch the demo · 2 min</a>
-    </div>
-    <p class="fine">macOS 12 or later · Windows 10 and 11, in testing · Final Draft, Fountain and PDF · <a href="#install" data-open-install>How to install</a> · <a href="../calculator/?lang=en&amp;market=us">What would your script cost to shoot, and which states would pay you back? Find out free</a></p>
-    <div class="video" id="reel">
-      <video muted loop playsinline preload="none" poster="../img/reel-poster.jpg"
+  <section class="hero">
+    <div class="reel-frame" id="reel">
+      <video muted loop playsinline preload="auto" poster="../img/reel-poster.jpg"
         aria-label="Slugline in 15 seconds: open the script of John's Boys and out come the breakdown, the shooting schedule and the budget">
         <source src="../video/slugline-reel.mp4" type="video/mp4">
       </video>
-      <a class="reel-ctl reel-demo" href="https://www.youtube.com/watch?v=EFLGIW2vIVc" data-demo><span class="tri" aria-hidden="true"></span>Full demo · 2 min</a>
       <button class="reel-ctl reel-pause" type="button" aria-label="Pause the video" aria-pressed="false" hidden></button>
     </div>
+    <div class="wrap hero-bar">
+      <div>
+        <h1>Your script, ready to shoot.</h1>
+        <p class="fine">macOS 12 or later · Windows 10 and 11, in testing · Final Draft, Fountain and PDF · <a href="#install" data-open-install>How to install</a> · <a href="../calculator/?lang=en&amp;market=us">What would your script cost to shoot, and which states would pay you back? Find out free</a></p>
+      </div>
+      <div class="actions">
+      <a class="button solid" data-link="download" href="#download">Download free</a>
+      <a class="button line" href="https://www.youtube.com/watch?v=EFLGIW2vIVc" data-demo-link>Watch the demo · 2 min</a>
+    </div>
+    </div>
+    <a class="scroll-cue" href="#what">Scroll ↓</a>
   </section>
 
   <section class="wrap" id="what">
@@ -379,10 +396,9 @@
       frame.allowFullscreen = true;
       video.pause();
       box.replaceChildren(frame);
-      box.scrollIntoView({ block: "center" });
+      box.scrollIntoView({ block: "start" });
       frame.focus();
     };
-    box.querySelector("[data-demo]").addEventListener("click", demo);
     document.querySelectorAll("[data-demo-link]").forEach(function (a) { a.addEventListener("click", demo); });
   })();
 </script>
