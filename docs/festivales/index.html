@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laurel · A qué festivales mandar tu corto</title>
+<meta name="description" content="Te decimos a qué festivales mandar tu cortometraje, en qué orden y cuánto te va a costar. Cuidando el estreno y los puntos para los Goya.">
+<link rel="canonical" href="https://getslugline.com/festivales/">
+<meta property="og:title" content="Laurel · Tu corto merece laureles">
+<meta property="og:description" content="A qué festivales mandar tu corto, en qué orden y cuánto te va a costar.">
+<meta property="og:url" content="https://getslugline.com/festivales/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0a0d">
+<link rel="icon" href="../img/icon.png">
+<style>
+  @font-face { font-family: "Oswald"; src: url("../fonts/oswald-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Playfair"; src: url("../fonts/playfair-700i.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../fonts/cp-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../fonts/cp-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+  :root {
+    --bg: #0b0a0d; --bg2: #121016; --card: #19161f; --line: #2b2632;
+    --text: #f4efe4; --muted: #a49dac; --dim: #6c6574;
+    --gold: #f0c24b; --gold-2: #ffe08f; --gold-glow: rgba(240, 194, 75, .35);
+    --red: #e3344c; --red-glow: rgba(227, 52, 76, .35);
+    --display: "Oswald", "Arial Narrow", Impact, sans-serif;
+    --serif: "Playfair", Georgia, serif;
+    --mono: "Courier Prime", ui-monospace, Menlo, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    --ease: cubic-bezier(.2, .8, .2, 1);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  a { color: inherit; }
+  ::selection { background: var(--gold); color: #000; }
+  .wrap { width: min(1180px, 100% - 40px); margin: 0 auto; }
+  .mono { font-family: var(--mono); }
+  .eyebrow { font: 600 13px/1 var(--display); letter-spacing: .28em; text-transform: uppercase; color: var(--gold); }
+  .serif { font-family: var(--serif); font-style: italic; font-weight: 700; }
+  h2 { font: 600 clamp(38px, 6vw, 84px)/.95 var(--display); text-transform: uppercase; letter-spacing: -.01em; margin: 14px 0 0; }
+  h2 .serif { text-transform: none; color: var(--gold); letter-spacing: 0; }
+  section { position: relative; }
+
+  /* ---------- grain + vignette ---------- */
+  #grain { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; opacity: .07; mix-blend-mode: overlay; }
+  .vignette { position: fixed; inset: 0; pointer-events: none; z-index: 59; background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.55) 100%); }
+
+  /* ---------- film leader ---------- */
+  #leader { position: fixed; inset: 0; z-index: 100; background: #0d0c0f; display: grid; place-items: center; cursor: pointer; transition: opacity .5s ease, visibility .5s; }
+  #leader.gone { opacity: 0; visibility: hidden; }
+  #leader .dial { position: relative; width: min(56vmin, 420px); aspect-ratio: 1; border-radius: 50%; border: 2px solid #8b8478; overflow: hidden; }
+  #leader .dial::before, #leader .dial::after { content: ""; position: absolute; background: #8b8478; }
+  #leader .dial::before { left: 50%; top: -10%; bottom: -10%; width: 2px; transform: translateX(-1px); }
+  #leader .dial::after { top: 50%; left: -10%; right: -10%; height: 2px; transform: translateY(-1px); }
+  #leader .sweep { position: absolute; inset: 0; background: conic-gradient(rgba(240,194,75,.28) var(--a, 0deg), transparent 0); }
+  #leader .ring { position: absolute; inset: 12%; border-radius: 50%; border: 2px solid #8b8478; }
+  #leader .num { position: absolute; inset: 0; display: grid; place-items: center; font: 600 min(30vmin, 220px)/1 var(--display); color: var(--text); z-index: 2; }
+  #leader .skip { position: absolute; bottom: 28px; left: 0; right: 0; text-align: center; font: 12px var(--mono); color: var(--dim); letter-spacing: .2em; }
+
+  /* ---------- nav ---------- */
+  nav.top { position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; transition: background .4s, backdrop-filter .4s, transform .4s var(--ease); }
+  nav.top.solid { background: rgba(11,10,13,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.05); }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 20px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; }
+
+  .brand .mark { width: 34px; height: 34px; margin-right: 2px; }
+  @keyframes blink { 50% { opacity: .15; } }
+
+  /* ---------- buttons ---------- */
+  .btn { position: relative; display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 999px; font: 600 15px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border: 0; cursor: pointer; transition: transform .25s var(--ease), box-shadow .25s; }
+  .btn-gold { color: #120f08; background: linear-gradient(180deg, var(--gold-2), var(--gold)); box-shadow: 0 0 0 1px rgba(255,255,255,.2) inset, 0 6px 18px rgba(0,0,0,.35); }
+  .btn-gold:hover { transform: translateY(-1px); background: var(--gold-2); }
+  .btn-ghost { color: var(--text); background: rgba(255,255,255,.04); box-shadow: 0 0 0 1px rgba(255,255,255,.14) inset; }
+  .btn-ghost:hover { background: rgba(255,255,255,.08); }
+  .btn-sm { padding: 11px 18px; font-size: 13px; }
+  .btn { white-space: nowrap; }
+  .swipe { display: none; }
+  .btn .arrow { transition: transform .25s var(--ease); }
+  .btn:hover .arrow { transform: translateX(4px); }
+
+  /* ---------- hero ---------- */
+  .hero { min-height: 100svh; display: grid; place-items: center; overflow: hidden; padding: 110px 0 70px; --mx: 50%; --my: 40%; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(600px circle at var(--mx) var(--my), rgba(240,194,75,.13), transparent 60%),
+      radial-gradient(900px 500px at 50% -10%, rgba(227,52,76,.16), transparent 70%); transition: background .1s; }
+  .beam { position: absolute; top: -20%; left: 50%; width: 140vmax; height: 140vmax; transform: translateX(-50%); background: conic-gradient(from 168deg at 50% 0%, transparent 0deg, rgba(255,240,200,.07) 12deg, transparent 24deg); pointer-events: none; animation: flicker 4s infinite; }
+  @keyframes flicker { 0%,100% { opacity: 1; } 47% { opacity: .85; } 50% { opacity: .55; } 53% { opacity: .9; } }
+  .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+  .hero h1 { font: 600 clamp(56px, 9.4vw, 148px)/.86 var(--display); text-transform: uppercase; margin: 18px 0 0; letter-spacing: -.015em; }
+  .hero h1 .serif { display: block; text-transform: none; color: var(--gold); font-size: 1.04em; letter-spacing: -.01em; }
+  .hero h1 .line { display: block; overflow: hidden; }
+  .hero h1 .line > span { display: inline-block; transform: translateY(105%); transition: transform 1s var(--ease); }
+  .ready .hero h1 .line > span { transform: none; }
+  .ready .hero h1 .line:nth-child(2) > span { transition-delay: .12s; }
+  .ready .hero h1 .line:nth-child(3) > span { transition-delay: .24s; }
+  .hero .lede { font-size: clamp(18px, 1.6vw, 22px); color: var(--muted); max-width: 30ch; margin: 26px 0 34px; opacity: 0; transform: translateY(14px); transition: .9s var(--ease) .45s; }
+  .hero .lede b { color: var(--text); font-weight: 600; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; opacity: 0; transform: translateY(14px); transition: .9s var(--ease) .6s; }
+  .ready .hero .lede, .ready .hero .ctas { opacity: 1; transform: none; }
+  .corner { position: absolute; width: 26px; height: 26px; border-color: rgba(255,255,255,.22); border-style: solid; border-width: 0; pointer-events: none; }
+  .c-tl { top: 84px; left: 24px; border-top-width: 1px; border-left-width: 1px; }
+  .c-tr { top: 84px; right: 24px; border-top-width: 1px; border-right-width: 1px; }
+  .c-bl { bottom: 52px; left: 24px; border-bottom-width: 1px; border-left-width: 1px; }
+  .c-br { bottom: 52px; right: 24px; border-bottom-width: 1px; border-right-width: 1px; }
+
+  /* poster */
+  .stage { position: relative; height: min(620px, 72vh); perspective: 1200px; }
+  .poster { position: absolute; left: 50%; top: 50%; width: min(370px, 64vw); aspect-ratio: 27/40; transform: translate(-50%, -50%) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-style: preserve-3d; border-radius: 6px; overflow: hidden;
+    background: radial-gradient(120% 70% at 50% 0%, #3a1520 0%, #160c14 55%, #0c0a0e 100%); box-shadow: 0 40px 120px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.08) inset; transition: transform .2s ease-out; }
+  .poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.12) 45%, transparent 60%); transform: translateX(var(--shine, -60%)); transition: transform .2s ease-out; mix-blend-mode: screen; }
+  .poster .moon { position: absolute; left: 50%; top: 24%; width: 42%; aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle at 40% 38%, #ffe9b0, #f0c24b 45%, #a86a1e 100%); box-shadow: 0 0 80px rgba(240,194,75,.45); }
+  .poster .hills { position: absolute; left: -10%; right: -10%; bottom: 26%; height: 30%; background: #0a080c; clip-path: polygon(0 60%, 12% 35%, 24% 52%, 38% 20%, 52% 48%, 66% 28%, 80% 50%, 92% 34%, 100% 46%, 100% 100%, 0 100%); }
+  .poster .figure { position: absolute; left: 58%; bottom: 48%; width: 3.5%; height: 10%; background: #0a080c; border-radius: 40% 40% 10% 10%; }
+  .poster .ptitle { position: absolute; left: 0; right: 0; bottom: 11%; text-align: center; font: 600 clamp(30px, 4vw, 44px)/.9 var(--display); letter-spacing: .06em; text-transform: uppercase; }
+  .poster .ptitle small { display: block; font: 10px var(--mono); letter-spacing: .3em; color: var(--muted); margin-bottom: 8px; }
+  .poster .credits { position: absolute; left: 8%; right: 8%; bottom: 4%; font: 600 6.5px/1.25 var(--display); color: #8a8190; letter-spacing: .08em; text-align: center; text-transform: uppercase; }
+  .poster .laurels { position: absolute; left: 5%; right: 5%; display: flex; justify-content: center; gap: 2%; }
+  .poster .laurels.l-top { top: 3%; }
+  .poster .laurels.l-mid { top: 56%; }
+  .poster .laurels .laurel { width: 28%; opacity: 0; transform: scale(.4) translateY(-30px); }
+  .poster .laurels .laurel.in { animation: stamp .55s var(--ease) forwards; }
+  @keyframes stamp { 0% { opacity: 0; transform: scale(1.8) rotate(-8deg); filter: blur(4px); } 60% { opacity: 1; transform: scale(.94); filter: blur(0); } 100% { opacity: 1; transform: scale(1); } }
+  .float-tag { position: absolute; font: 12px var(--mono); padding: 8px 12px; border-radius: 8px; background: rgba(25,22,31,.85); border: 1px solid var(--line); backdrop-filter: blur(8px); white-space: nowrap; box-shadow: 0 12px 40px rgba(0,0,0,.5); opacity: 0; transform: translateY(10px); transition: .7s var(--ease); }
+  .float-tag b { color: var(--gold); font-weight: 700; }
+  .float-tag.in { opacity: 1; transform: none; }
+  .ft1 { left: 0; top: 14%; } .ft2 { right: 0; top: 44%; } .ft3 { left: 4%; bottom: 12%; }
+  .float-tag .ok { color: #7ee0a3; } .float-tag .no { color: var(--red); }
+
+  /* ---------- marquee ---------- */
+  .marquee { border-block: 1px solid var(--line); background: var(--bg2); overflow: hidden; padding: 18px 0; }
+  .marquee .track { display: flex; width: max-content; animation: scroll 38s linear infinite; }
+  .marquee span { font: 600 22px/1 var(--display); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); padding: 0 28px; white-space: nowrap; }
+  .marquee span.g { color: var(--gold); }
+  @keyframes scroll { to { transform: translateX(-50%); } }
+
+  /* ---------- reveal ---------- */
+  .rv { opacity: 0; transform: translateY(34px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .rv.on { opacity: 1; transform: none; }
+
+  /* ---------- problem ---------- */
+  .problem { padding: 150px 0 120px; }
+  .big-lines p { font: 600 clamp(40px, 7.2vw, 108px)/.98 var(--display); text-transform: uppercase; margin: 0; letter-spacing: -.01em; }
+  .big-lines p .w { display: inline-block; opacity: .1; transition: opacity .5s; }
+  .big-lines p .w.lit { opacity: 1; }
+  .big-lines p.punch .w.lit { color: var(--red); }
+  .calc { margin-top: 90px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; background: linear-gradient(180deg, var(--card), var(--bg2)); border: 1px solid var(--line); border-radius: 22px; padding: 44px; }
+  .calc h3 { font: 600 28px/1.1 var(--display); text-transform: uppercase; letter-spacing: .02em; margin: 0 0 6px; }
+  .calc .hint { color: var(--muted); margin: 0 0 28px; }
+  .field { margin-bottom: 24px; }
+  .field label { display: flex; justify-content: space-between; font: 13px var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px; }
+  .field label output { color: var(--text); font-weight: 700; }
+  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--gold) var(--p, 50%), #2f2a36 var(--p, 50%)); outline: none; }
+  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 4px solid var(--gold); cursor: grab; }
+  input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 4px solid var(--gold); cursor: grab; }
+  .total { font: 600 clamp(56px, 7vw, 96px)/1 var(--display); color: var(--gold); }
+  .total-cap { font: 13px var(--mono); color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
+  .tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(26px, 1fr)); gap: 6px; margin-top: 22px; min-height: 120px; align-content: start; }
+  .ticket { height: 16px; border-radius: 3px; background: linear-gradient(90deg, var(--red) 0 70%, #b0263a 70%); position: relative; animation: pop .35s var(--ease) both; }
+  .ticket::before, .ticket::after { content: ""; position: absolute; top: 50%; width: 6px; height: 6px; border-radius: 50%; background: var(--card); transform: translateY(-50%); }
+  .ticket::before { left: -3px; } .ticket::after { right: -3px; }
+  @keyframes pop { from { transform: scale(0) rotate(-20deg); opacity: 0; } }
+  .calc .moral { margin-top: 18px; color: var(--muted); font-size: 15px; }
+  .calc .moral b { color: var(--text); }
+
+  /* ---------- goya ---------- */
+  .goya { padding: 130px 0; background: radial-gradient(900px 500px at 80% 0%, rgba(240,194,75,.08), transparent 70%); }
+  .goya .intro { max-width: 760px; }
+  .goya .intro p { color: var(--muted); font-size: 19px; margin-top: 22px; }
+  .goya .intro p b { color: var(--text); }
+  .board { margin-top: 60px; display: grid; grid-template-columns: 300px 1fr; gap: 28px; }
+  .rules { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; align-self: start; }
+  .rules h4 { margin: 0 0 14px; font: 600 14px var(--display); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+  .rules ul { list-style: none; margin: 0; padding: 0; }
+  .rules li { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
+  .rules li:last-child { border: 0; }
+  .rules li b { font: 600 18px var(--display); color: var(--gold); white-space: nowrap; }
+  .rules .src { margin-top: 14px; font: 12px/1.4 var(--mono); color: var(--dim); }
+  .rules .src a { color: var(--muted); }
+  .timeline { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px 28px 24px; overflow: hidden; }
+  .tl-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+  .score { text-align: right; }
+  .score .n { font: 600 84px/.9 var(--display); color: var(--gold); display: inline-block; min-width: 2ch; }
+  .score .n.bump { animation: bump .45s var(--ease); }
+  @keyframes bump { 40% { transform: scale(1.18); } }
+  .score .l { font: 12px var(--mono); color: var(--muted); letter-spacing: .12em; text-transform: uppercase; }
+  .score .lost { font: 13px var(--mono); color: var(--red); min-height: 1.2em; }
+  .months { position: relative; margin-top: 30px; height: 290px; }
+  .months .axis { position: absolute; left: 0; right: 0; bottom: 26px; height: 1px; background: var(--line); }
+  .months .m { position: absolute; bottom: 0; transform: translateX(-50%); font: 11px var(--mono); color: var(--dim); letter-spacing: .1em; }
+  .fest { position: absolute; bottom: 40px; transform: translateX(-50%); width: 104px; text-align: center; transition: opacity .4s, filter .4s, transform .4s var(--ease); }
+  .fest .card { background: #221e29; border: 1px solid #3a3443; border-radius: 12px; padding: 10px 8px; font-size: 12px; line-height: 1.25; }
+  .fest .card .pts { font: 600 22px/1 var(--display); color: var(--gold); display: block; margin-bottom: 4px; }
+  .fest .card .t { color: var(--muted); }
+  .fest .stem { width: 1px; height: var(--h, 30px); background: linear-gradient(var(--gold), transparent); margin: 0 auto; }
+  .fest.out { opacity: .35; filter: grayscale(1); transform: translateX(-50%) translateY(6px); }
+  .fest.out .card .pts { color: var(--red); text-decoration: line-through; }
+  .gate { position: absolute; top: 0; bottom: 26px; width: 2px; background: var(--red); box-shadow: 0 0 18px var(--red); left: var(--g, 0%); transition: left .25s var(--ease); }
+  .gate::before { content: "PIDES LA CALIFICACIÓN"; position: absolute; top: -4px; left: 8px; white-space: nowrap; font: 10px var(--mono); letter-spacing: .12em; color: var(--red); }
+  .gate::after { content: ""; position: absolute; top: 0; bottom: 0; right: 2px; width: 3000px; background: linear-gradient(90deg, rgba(227,52,76,0), rgba(227,52,76,.07)); pointer-events: none; }
+  .tl-ctrl { margin-top: 22px; }
+  .tl-ctrl label { display: flex; justify-content: space-between; font: 13px var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
+  .tl-ctrl output { color: var(--red); font-weight: 700; }
+
+  /* ---------- film strip (how) ---------- */
+  .how { height: 300vh; }
+  .how .sticky { position: sticky; top: 0; height: 100vh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+  .how .head { margin-bottom: 40px; }
+  .strip { display: flex; gap: 0; will-change: transform; padding: 26px 0; background: #050406; position: relative; width: max-content; }
+  .strip::before, .strip::after { content: ""; position: absolute; left: 0; right: 0; height: 16px; background: repeating-linear-gradient(90deg, transparent 0 14px, #2a2530 14px 30px, transparent 30px 44px); background-size: 44px 10px; background-repeat: repeat-x; background-position: 0 3px; }
+  .strip::before { top: 4px; } .strip::after { bottom: 4px; }
+  .frame { width: min(560px, 78vw); height: min(380px, 52vh); margin: 0 10px; border-radius: 6px; position: relative; overflow: hidden; background: linear-gradient(160deg, #1f1b26, #121016); border: 1px solid #2b2632; padding: 34px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .frame .no { position: absolute; top: 18px; left: 28px; font: 700 italic 96px/1 var(--serif); color: rgba(240,194,75,.22); }
+  .frame .ico { position: absolute; top: 26px; right: 28px; width: 120px; height: 120px; }
+  .frame h3 { font: 600 clamp(30px, 3.4vw, 46px)/.95 var(--display); text-transform: uppercase; margin: 0 0 12px; }
+  .frame h3 .serif { color: var(--gold); text-transform: none; }
+  .frame p { margin: 0; color: var(--muted); max-width: 40ch; }
+  .frame.end { background: radial-gradient(circle at 70% 30%, #3a1520, #121016 70%); }
+
+  /* ---------- checks ---------- */
+  .checks { padding: 130px 0 110px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 50px; }
+  .chip { padding: 14px 20px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font: 600 16px var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); transition: .3s var(--ease); opacity: 0; transform: translateY(16px) scale(.96); }
+  .chips.on .chip { opacity: 1; transform: none; }
+  .chip:hover { color: #120f08; background: var(--gold); border-color: var(--gold); }
+
+  /* ---------- deliverable + pricing ---------- */
+  .get { padding: 40px 0 130px; }
+  .get-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+  .doc { position: relative; background: #f4efe4; color: #19161f; border-radius: 8px; padding: 30px 30px 24px; box-shadow: 0 50px 120px rgba(0,0,0,.6); transform: rotate(-2.5deg); font-family: var(--mono); font-size: 13px; }
+  .doc::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 23px, rgba(0,0,0,.035) 23px 24px); border-radius: 8px; pointer-events: none; }
+  .doc h4 { font: 600 24px/1 var(--display); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 4px; }
+  .doc .sub { color: #6b6372; margin-bottom: 18px; }
+  .doc table { width: 100%; border-collapse: collapse; }
+  .doc td { padding: 7px 0; border-bottom: 1px dashed #c9c1b2; vertical-align: top; }
+  .doc td:last-child { text-align: right; white-space: nowrap; }
+  .doc .tag { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 4px; background: #19161f; color: var(--gold); margin-left: 6px; }
+  .doc .sum { display: flex; justify-content: space-between; margin-top: 14px; font-weight: 700; }
+  .doc .stamp { position: absolute; right: -18px; top: -22px; width: 120px; transform: rotate(14deg); filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
+  .doc .ex { margin-top: 12px; font-size: 10px; color: #8a8190; }
+  .price { font: 600 clamp(80px, 10vw, 140px)/.85 var(--display); }
+  .price-sub { font: 600 20px/1 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 10px; }
+  .price-sub s { color: var(--dim); }
+  .get ul { list-style: none; padding: 0; margin: 26px 0 30px; }
+  .get li { padding: 8px 0 8px 30px; position: relative; color: var(--muted); }
+  .get li::before { content: ""; position: absolute; left: 0; top: 19px; width: 16px; height: 2px; background: var(--gold); }
+  .get li b { color: var(--text); font-weight: 600; }
+
+  /* ---------- waitlist ---------- */
+  .cta-final { padding: 130px 0; text-align: center; overflow: hidden; background: radial-gradient(800px 500px at 50% 100%, rgba(227,52,76,.18), transparent 70%); }
+  .cta-final h2 { font-size: clamp(46px, 8vw, 120px); }
+  .cta-final .lede { color: var(--muted); font-size: 19px; margin: 18px auto 40px; max-width: 46ch; }
+  form.wl { max-width: 620px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left; }
+  form.wl .full { grid-column: 1 / -1; }
+  form.wl input, form.wl select { width: 100%; padding: 17px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 16px var(--sans); outline: none; transition: border-color .2s, box-shadow .2s; }
+  form.wl input:focus, form.wl select:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(240,194,75,.15); }
+  form.wl .consent { font-size: 13px; color: var(--dim); display: flex; gap: 10px; align-items: flex-start; }
+  form.wl .consent input { width: auto; margin-top: 3px; accent-color: var(--gold); }
+  form.wl .consent a { color: var(--muted); }
+  form.wl button { justify-content: center; width: 100%; }
+  .wl-ok { display: none; max-width: 560px; margin: 0 auto; padding: 34px; border: 1px solid var(--gold); border-radius: 22px; background: rgba(240,194,75,.06); }
+  .wl-ok h3 { font: 600 36px/1 var(--display); text-transform: uppercase; margin: 0 0 10px; color: var(--gold); }
+  .wl-ok p { color: var(--muted); margin: 0; }
+  .confetti { position: fixed; top: -40px; z-index: 90; width: 34px; pointer-events: none; animation: fall linear forwards; }
+  @keyframes fall { to { transform: translateY(115vh) rotate(var(--r)); } }
+
+  /* ---------- faq + footer ---------- */
+  .note { padding: 40px 0 120px; }
+  .note-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 50px; border-top: 1px solid var(--line); padding-top: 70px; }
+  .note-hi { font: 600 clamp(40px, 5vw, 64px)/1 var(--display); text-transform: uppercase; }
+  .note-hi .serif { display: block; color: var(--gold); text-transform: none; }
+  .note-body p { color: var(--muted); font-size: 19px; margin: 0 0 18px; max-width: 58ch; }
+  .note-body a { color: var(--text); }
+  .note-body .sign { font: 700 italic 30px var(--serif); color: var(--text); margin-top: 26px; }
+  .tl-title { font: 600 26px/1.1 var(--display); text-transform: uppercase; }
+  .tl-title small { display: block; font: 12px var(--mono); color: var(--dim); text-transform: none; margin-top: 8px; letter-spacing: .04em; }
+  footer .by { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--muted); }
+  footer .by img { border-radius: 5px; }
+  footer .by:hover { color: var(--text); }
+  .faq { padding: 30px 0 110px; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 20px; font: 600 22px/1.2 var(--display); text-transform: uppercase; letter-spacing: .03em; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--gold); transition: transform .3s var(--ease); }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { color: var(--muted); margin: 14px 0 0; max-width: 70ch; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--dim); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--muted); }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    .hero .lede { margin-inline: auto; }
+    .hero .ctas { justify-content: center; }
+    .stage { height: 520px; }
+    .ft1 { left: 2%; } .ft2 { right: 2%; } .ft3 { left: 6%; }
+    .calc { grid-template-columns: 1fr; padding: 28px; }
+    .board { grid-template-columns: 1fr; }
+    .timeline { overflow-x: auto; }
+    .months { min-width: 760px; }
+    .get-grid { grid-template-columns: 1fr; }
+    .note-grid { grid-template-columns: 1fr; gap: 20px; }
+    .doc { transform: rotate(-1.5deg); }
+    form.wl { grid-template-columns: 1fr; }
+    .how { height: auto; }
+    .how .sticky { position: relative; height: auto; padding: 110px 0; }
+    .strip { width: auto; flex-direction: column; gap: 14px; background: none; padding: 0 20px; transform: none !important; }
+    .strip::before, .strip::after { display: none; }
+    .frame { width: 100%; margin: 0; height: auto; min-height: 300px; }
+    .corner { display: none; }
+  }
+  @media (max-width: 600px) {
+    nav.top { padding: 12px 14px; }
+    .brand { font-size: 17px; gap: 6px; } .brand .mark { width: 28px; height: 28px; }
+    .btn-sm { padding: 10px 14px; font-size: 11px; }
+    .eyebrow { font-size: 11px; letter-spacing: .2em; }
+    .swipe { display: block; font: 11px var(--mono); color: var(--muted); letter-spacing: .12em; margin-top: 18px; }
+    .score { text-align: left; }
+    .calc { padding: 22px; }
+    .problem { padding: 110px 0 90px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rv, .hero .lede, .hero .ctas, .chip, .hero h1 .line > span { opacity: 1 !important; transform: none !important; }
+    .poster .laurels .laurel { opacity: 1; transform: none; }
+    #leader { display: none; }
+  }
+</style>
+</head>
+<body>
+<canvas id="grain" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<div id="leader" aria-hidden="true">
+  <div class="dial"><div class="sweep"></div><div class="ring"></div><div class="num">3</div></div>
+  <div class="skip">Clic para saltar</div>
+</div>
+
+<nav class="top" id="nav">
+  <a class="brand" href="./"><svg class="mark" viewBox="0 0 120 120" id="brandMark" aria-hidden="true"></svg>Laurel</a>
+  <a class="btn btn-gold btn-sm" href="#apuntate">Apuntarme</a>
+</nav>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="beam" aria-hidden="true"></div>
+    <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>
+          <span class="line"><span>Tu corto</span></span>
+          <span class="line"><span>merece</span></span>
+          <span class="line"><span class="serif">laureles.</span></span>
+        </h1>
+        <p class="lede">Te digo a qué festivales mandarlo, en qué orden y cuánto te va a costar.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="#apuntate">Quiero mi ruta <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" href="#problema">Cómo funciona</a>
+        </div>
+      </div>
+      <div class="stage" id="stage" aria-hidden="true">
+        <div class="poster" id="poster">
+          <div class="moon"></div><div class="hills"></div><div class="figure"></div>
+          <div class="laurels l-top" id="posterLaurels"></div><div class="laurels l-mid" id="posterLaurels2"></div>
+          <div class="ptitle"><small>UN CORTOMETRAJE DE TI</small>Tu corto</div>
+          <div class="credits">Guion y dirección tú · Producción tu equipo · Música alguien con mucho talento · Con el apoyo de muchas noches sin dormir</div>
+        </div>
+        <div class="float-tag ft1" data-d="1500">Estreno mundial: <b>a salvo</b></div>
+        <div class="float-tag ft2" data-d="2100">Puntos Goya: <b>+11</b></div>
+        <div class="float-tag ft3" data-d="2700">Este no, <b>pide estreno</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <section class="problem" id="problema">
+    <div class="wrap">
+      <div class="big-lines" id="bigLines">
+        <p>Lo mandas a cuarenta festivales.</p>
+        <p>Pagas cuarenta cuotas.</p>
+        <p class="punch">Y lo estrenas en el que no era.</p>
+      </div>
+
+      <div class="calc rv">
+        <div>
+          <h3>Haz la cuenta</h3>
+          <p class="hint">Mueve las barras con tus números.</p>
+          <div class="field">
+            <label for="nFest">Festivales a los que lo mandas <output id="oFest">40</output></label>
+            <input type="range" id="nFest" min="1" max="100" value="40">
+          </div>
+          <div class="field">
+            <label for="fee">Cuota media por festival <output id="oFee">15 €</output></label>
+            <input type="range" id="fee" min="0" max="60" value="15">
+          </div>
+          <div class="field">
+            <label for="hit">Selecciones que consigues <output id="oHit">3</output></label>
+            <input type="range" id="hit" min="0" max="20" value="3">
+          </div>
+        </div>
+        <div>
+          <div class="total-cap">En cuotas te gastas</div>
+          <div class="total" id="total" aria-live="polite">600 €</div>
+          <div class="total-cap" id="perHit">200 € por cada selección</div>
+          <div class="tickets" id="tickets" aria-hidden="true"></div>
+          <p class="moral">Mi propuesta: mandarlo a menos festivales, pero a los que le encajan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="goya" id="goya">
+    <div class="wrap">
+      <div class="intro rv">
+        <h2>El orden <span class="serif">importa.</span></h2>
+        <p>Para los Goya, la Academia preselecciona como mucho 15 cortos de ficción, 15 documentales y 15 de animación, por puntos de festival. Pero solo cuentan los festivales que se celebran desde el día en que pides la calificación. Mueve la línea roja.</p>
+      </div>
+      <div class="board rv">
+        <aside class="rules">
+          <h4>Los puntos, según las bases</h4>
+          <ul>
+            <li>Selección en festival nacional <b>1</b></li>
+            <li>Selección en festival internacional <b>2</b></li>
+            <li>Selección en internacional destacado <b>4</b></li>
+            <li>Premio en festival nacional <b>3</b></li>
+            <li>Premio en festival internacional <b>5</b></li>
+            <li>Premio en internacional destacado <b>7</b></li>
+          </ul>
+          <div class="src">Anexo VI de las <a href="https://www.premiosgoya.com/pdfs/criterios-de-puntuacion-para-cortometrajes-inscritos-en-los-41-premios-goya/" target="_blank" rel="noopener">bases de los 41 Goya</a>. El premio se suma a la selección. <a href="goya-2027/">Los 215 festivales que cuentan, aquí.</a></div>
+        </aside>
+        <div class="timeline">
+          <div class="tl-head">
+            <div class="tl-title">Un año de festivales<small>Ejemplo con festivales genéricos</small></div>
+            <div class="score">
+              <div class="l">Puntos que cuentan</div>
+              <div class="n" id="score" aria-live="polite">29</div>
+              <div class="lost" id="lost"></div>
+            </div>
+          </div>
+          <div class="swipe">Desliza para ver el año</div>
+          <div class="months" id="months">
+            <div class="axis"></div>
+            <div class="gate" id="gate"></div>
+          </div>
+          <div class="tl-ctrl">
+            <label for="gateR">Pides la calificación en <output id="oGate">enero</output></label>
+            <input type="range" id="gateR" min="0" max="11" value="0" step="1">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="como">
+    <div class="sticky">
+      <div class="wrap head">
+        <h2>Cómo <span class="serif">lo hago.</span></h2>
+      </div>
+      <div class="strip" id="strip">
+        <div class="frame">
+          <span class="no">1</span>
+          <h3>Me cuentas <span class="serif">tu corto.</span></h3>
+          <p>Cuánto dura, qué género es, de qué país, cuándo lo terminaste y si ya ha pasado por algún festival. Si quieres, me pasas el enlace.</p>
+        </div>
+        <div class="frame">
+          <span class="no">2</span>
+          <h3>Leo las bases <span class="serif">por ti.</span></h3>
+          <p>De cada festival miro si pide estreno, la duración máxima, la cuota, cuándo cierra y si puntúa para los Goya o los Óscar.</p>
+        </div>
+        <div class="frame">
+          <span class="no">3</span>
+          <h3>Te mando <span class="serif">tu ruta.</span></h3>
+          <p>Un calendario con a cuáles mandarlo, en qué orden, cuánto vas a gastar y cuándo cierra cada uno.</p>
+        </div>
+        <div class="frame end">
+          <span class="no">Fin</span>
+          <h3>Y tú, a rodar <span class="serif">el siguiente.</span></h3>
+          <p>Te escribo antes de que cierre cada plazo, para que no se te pase ninguno.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="checks">
+    <div class="wrap">
+      <h2 class="rv">Lo que miro <span class="serif">de cada festival.</span></h2>
+      <div class="chips" id="chips">
+        <span class="chip">Si pide estreno</span>
+        <span class="chip">Duración máxima</span>
+        <span class="chip">Cuota</span>
+        <span class="chip">Fecha de cierre</span>
+        <span class="chip">Puntos Goya</span>
+        <span class="chip">Si califica para los Óscar</span>
+        <span class="chip">Género</span>
+        <span class="chip">País de producción</span>
+        <span class="chip">Subtítulos</span>
+        <span class="chip">Formato de proyección</span>
+        <span class="chip">Año de producción</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="get">
+    <div class="wrap get-grid">
+      <div class="rv">
+        <div class="doc">
+          <svg class="stamp" id="docStamp" viewBox="0 0 120 120"></svg>
+          <h4>Ruta de festivales</h4>
+          <div class="sub">«Tu corto» · ficción · 14 min · terminado en enero</div>
+          <table>
+            <tr><td>01 · Festival internacional destacado<span class="tag">ESTRENO</span></td><td>15 feb</td></tr>
+            <tr><td>02 · Festival nacional<span class="tag">GOYA</span></td><td>1 mar</td></tr>
+            <tr><td>03 · Festival internacional</td><td>20 mar</td></tr>
+            <tr><td>04 · Festival internacional<span class="tag">ÓSCAR</span></td><td>10 abr</td></tr>
+            <tr><td>05 · Festival nacional</td><td>2 may</td></tr>
+            <tr><td>Y 9 más, por orden</td><td></td></tr>
+          </table>
+          <div class="sum"><span>Cuotas previstas</span><span>186 €</span></div>
+          <div class="ex">Ejemplo. Las fechas son cierres de inscripción.</div>
+        </div>
+      </div>
+      <div class="rv">
+        <div class="price">19 €</div>
+        <div class="price-sub">por corto. Luego costará <s>39 €</s></div>
+        <ul>
+          <li>La ruta en PDF, con fechas y cuotas.</li>
+          <li>Un correo antes de que cierre cada plazo.</li>
+          <li>Si te seleccionan y cambia el plan, la rehago.</li>
+          <li>Los 30 primeros cortos, gratis. A cambio, me cuentas qué te ha parecido.</li>
+        </ul>
+        <a class="btn btn-gold" href="#apuntate">Quiero mi ruta <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="note">
+    <div class="wrap note-grid rv">
+      <div class="note-hi">Hola, soy <span class="serif">Vicente.</span></div>
+      <div class="note-body">
+        <p>Escribo cortos y estudio ingeniería de inteligencia artificial en la Universidad de Alicante. Antes de esto hice <a href="../">Slugline</a>, un programa que lee un guion y saca el plan de rodaje y el presupuesto.</p>
+        <p>Cuando un corto se termina empieza otra película: cientos de festivales, cada uno con sus bases, sus cuotas y sus plazos, y unas reglas de los Goya que casi nadie lee hasta que es tarde. Laurel es mi forma de ordenar eso.</p>
+        <p>Las primeras rutas las reviso yo, una a una. Si algo no te cuadra, me escribes y lo hablamos.</p>
+        <p class="sign">Vicente Pérez</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final" id="apuntate">
+    <div class="wrap">
+      <h2 class="rv">Los 30 primeros, <span class="serif">gratis.</span></h2>
+      <p class="lede rv">Déjame tu correo y el título del corto. Te escribo yo cuando tu ruta esté lista.</p>
+      <form class="wl rv" id="wl" novalidate>
+        <input class="full" type="email" name="email" placeholder="tu@correo.com" required autocomplete="email" aria-label="Correo electrónico">
+        <input type="text" name="titulo" placeholder="Título del corto" aria-label="Título del corto">
+        <select name="estado" aria-label="En qué punto está">
+          <option value="">¿En qué punto está?</option>
+          <option>Guion o preproducción</option>
+          <option>Rodando</option>
+          <option>En montaje</option>
+          <option>Terminado</option>
+          <option>Ya en festivales</option>
+        </select>
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <label class="consent full"><input type="checkbox" name="consent" required> Acepto que Laurel use mi correo para escribirme sobre mi ruta de festivales. Me puedo dar de baja cuando quiera. <a href="../legal.html#privacidad">Privacidad</a></label>
+        <button class="btn btn-gold full" type="submit" id="wlBtn">Apuntarme <span class="arrow">→</span></button>
+      </form>
+      <div class="wl-ok" id="wlOk" role="status">
+        <h3>Apuntado.</h3>
+        <p>Te escribiré a ese correo. Si quieres adelantar, contesta con la duración, el género y la fecha en que terminaste el corto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <details class="rv"><summary>¿Eres una distribuidora?</summary><p>No. Te doy el plan: a qué festivales, en qué orden y cuándo. Las inscripciones las haces tú, y por eso cuesta mucho menos.</p></details>
+      <details class="rv"><summary>¿Me aseguras que lo seleccionen?</summary><p>No, eso no lo puede asegurar nadie. Lo que sí puedo hacer es evitar que lo mandes donde no encaja, que pierdas el estreno o que te quedes sin puntos para los Goya por el orden.</p></details>
+      <details class="rv"><summary>¿Y si mi corto no es español?</summary><p>De momento hago rutas para cortos de España y Latinoamérica. Si el tuyo es de otro sitio, apúntate igual y te aviso.</p></details>
+      <details class="rv"><summary>¿Qué haces con los datos de mi corto?</summary><p>Solo los uso para tu ruta. No se los paso a nadie ni inscribo tu corto en ningún sitio sin que me lo pidas.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Laurel · <a href="mailto:hola@getslugline.com">hola@getslugline.com</a> · <a href="../legal.html#aviso-legal">Aviso legal</a> · <a href="../legal.html#privacidad">Privacidad</a></span>
+    <a class="by" href="../">Un proyecto de <img src="../img/icon.png" alt="" width="22" height="22"> Slugline</a>
+  </div>
+</footer>
+
+<script data-goatcounter="https://slugline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function track(name) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} }
+
+  /* ---------- laurel SVG ---------- */
+  function laurel(top, mid, bottom, color) {
+    color = color || "#f0c24b";
+    var leaves = "", cx = 60, cy = 60;
+    [-1, 1].forEach(function (side) {
+      for (var i = 0; i < 10; i++) {
+        var deg = 98 + i * 14.5, a = deg * Math.PI / 180, r = 44 + (i % 2 ? 3 : -3);
+        var x = side === -1 ? cx + Math.cos(a) * r : cx - Math.cos(a) * r;
+        var y = cy + Math.sin(a) * r;
+        var rot = side === -1 ? deg - 22 : -(deg - 22);
+        var sz = 1 - i * 0.035;
+        leaves += '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="' + (3.6 * sz).toFixed(2) + '" ry="' + (9 * sz).toFixed(2) + '" transform="rotate(' + rot.toFixed(1) + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')" fill="' + color + '"/>';
+      }
+    });
+    return '<svg class="laurel" viewBox="0 0 120 120">' + leaves +
+      '<text x="60" y="47" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="600" font-size="9" letter-spacing="1.5" fill="' + color + '">' + top + '</text>' +
+      '<text x="60" y="65" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="600" font-size="14" letter-spacing="1" fill="' + color + '">' + mid + '</text>' +
+      '<text x="60" y="79" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="600" font-size="8" letter-spacing="1.5" fill="' + color + '">' + bottom + '</text></svg>';
+  }
+
+  var pl = $("#posterLaurels");
+  pl.innerHTML = [
+    laurel("SELECCIÓN", "OFICIAL", "2027"),
+    laurel("ESTRENO", "MUNDIAL", "2027"),
+    laurel("SELECCIÓN", "OFICIAL", "2027")
+  ].join("");
+  $("#posterLaurels2").innerHTML = [
+    laurel("PREMIO", "JURADO", "2027"),
+    laurel("MEJOR", "CORTO", "2027")
+  ].join("");
+  $("#brandMark").innerHTML = laurel("", "", "").replace(/^<svg[^>]*>|<\/svg>$/g, "");
+  var stampSvg = laurel("TU", "RUTA", "2027", "#c8323c");
+  $("#docStamp").outerHTML = stampSvg.replace('class="laurel"', 'class="stamp"');
+
+  /* ---------- film leader ---------- */
+  var leader = $("#leader");
+  function start() {
+    document.body.classList.add("ready");
+    var laurels = $$(".poster .laurel");
+    laurels.forEach(function (l, i) { setTimeout(function () { l.classList.add("in"); }, 600 + i * 260); });
+    $$(".float-tag").forEach(function (t) { setTimeout(function () { t.classList.add("in"); }, +t.dataset.d); });
+  }
+  var seen = false;
+  try { seen = sessionStorage.getItem("fest-leader") === "1"; } catch (e) {}
+  if (reduce || seen) { leader.classList.add("gone"); start(); }
+  else {
+    try { sessionStorage.setItem("fest-leader", "1"); } catch (e) {}
+    var num = $(".num", leader), sweep = $(".sweep", leader), t0 = performance.now(), per = 520, done = false;
+    var finish = function () { if (done) return; done = true; leader.classList.add("gone"); start(); };
+    leader.addEventListener("click", finish);
+    window.addEventListener("wheel", finish, { once: true, passive: true });
+    window.addEventListener("keydown", finish, { once: true });
+    (function tick(now) {
+      if (done) return;
+      var e = now - t0, k = Math.floor(e / per);
+      if (k >= 3) return finish();
+      num.textContent = 3 - k;
+      sweep.style.setProperty("--a", ((e % per) / per * 360).toFixed(1) + "deg");
+      requestAnimationFrame(tick);
+    })(t0);
+  }
+
+  /* ---------- grain ---------- */
+  var cv = $("#grain"), ctx = cv.getContext("2d");
+  function sizeGrain() { cv.width = Math.ceil(innerWidth / 3); cv.height = Math.ceil(innerHeight / 3); }
+  sizeGrain(); addEventListener("resize", sizeGrain);
+  var lastG = 0;
+  (function grain(t) {
+    if (t - lastG > 70) {
+      lastG = t;
+      var w = cv.width, h = cv.height, img = ctx.createImageData(w, h), d = img.data;
+      for (var i = 0; i < d.length; i += 4) { var v = Math.random() * 255 | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
+      ctx.putImageData(img, 0, 0);
+    }
+    if (!reduce) requestAnimationFrame(grain);
+  })(0);
+
+
+  /* ---------- hero light + poster tilt ---------- */
+  var hero = $("#hero"), poster = $("#poster");
+  hero.addEventListener("pointermove", function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty("--mx", (e.clientX - r.left) + "px");
+    hero.style.setProperty("--my", (e.clientY - r.top) + "px");
+    var pr = poster.getBoundingClientRect(), dx = (e.clientX - (pr.left + pr.width / 2)) / innerWidth, dy = (e.clientY - (pr.top + pr.height / 2)) / innerHeight;
+    poster.style.setProperty("--ry", (dx * 22).toFixed(2) + "deg");
+    poster.style.setProperty("--rx", (-dy * 18).toFixed(2) + "deg");
+    poster.style.setProperty("--shine", (dx * 160).toFixed(0) + "%");
+  });
+
+  /* ---------- nav ---------- */
+  var nav = $("#nav");
+  addEventListener("scroll", function () { nav.classList.toggle("solid", scrollY > 40); }, { passive: true });
+
+  /* ---------- marquee ---------- */
+  var words = ["Selección oficial", "Estreno mundial", "Premio del jurado", "Puntos Goya", "Premio del público", "Mejor cortometraje"];
+  var html = words.map(function (w, i) { return '<span' + (i % 2 ? '' : ' class="g"') + '>' + w + '</span><span>/</span>'; }).join("");
+  $("#marquee").innerHTML = html + html;
+
+  /* ---------- reveals ---------- */
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } });
+  }, { threshold: .15 });
+  $$(".rv").forEach(function (el) { io.observe(el); });
+  var chips = $("#chips");
+  $$(".chip", chips).forEach(function (c, i) { c.style.transitionDelay = (i * 60) + "ms"; });
+  new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { chips.classList.add("on"); o.disconnect(); setTimeout(function () { $$(".chip", chips).forEach(function (c) { c.style.transitionDelay = "0ms"; }); }, 1400); } }, { threshold: .2 }).observe(chips);
+
+  /* ---------- big lines: words light up with scroll ---------- */
+  var lines = $$("#bigLines p");
+  lines.forEach(function (p) { p.innerHTML = p.textContent.split(" ").map(function (w) { return '<span class="w">' + w + '</span>'; }).join(" "); });
+  var allW = $$("#bigLines .w");
+  function lightWords() {
+    var box = $("#bigLines").getBoundingClientRect();
+    var prog = (innerHeight * .85 - box.top) / (box.height + innerHeight * .25);
+    prog = Math.max(0, Math.min(1, prog));
+    var n = Math.round(prog * allW.length);
+    allW.forEach(function (w, i) { w.classList.toggle("lit", i < n); });
+  }
+
+  /* ---------- fee calculator ---------- */
+  var nFest = $("#nFest"), fee = $("#fee"), hit = $("#hit"), tickets = $("#tickets"), totalEl = $("#total"), shown = 600;
+  function fill(r) { r.style.setProperty("--p", ((r.value - r.min) / (r.max - r.min) * 100) + "%"); }
+  function animateNum(el, from, to, fmt) {
+    var t0 = performance.now(), d = 450;
+    (function f(t) { var k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(Math.round(from + (to - from) * e)); if (k < 1) requestAnimationFrame(f); })(t0);
+  }
+  var euros = function (n) { return n.toLocaleString("es-ES") + " €"; };
+  function calc(changed) {
+    [nFest, fee, hit].forEach(fill);
+    if (+hit.value > +nFest.value) hit.value = nFest.value;
+    $("#oFest").textContent = nFest.value; $("#oFee").textContent = fee.value + " €"; $("#oHit").textContent = hit.value;
+    var tot = nFest.value * fee.value;
+    animateNum(totalEl, shown, tot, euros); shown = tot;
+    $("#perHit").textContent = +hit.value ? euros(Math.round(tot / hit.value)) + " por cada selección" : "y ninguna selección";
+    var have = tickets.children.length, want = +nFest.value;
+    if (changed !== "keep" && want !== have) {
+      if (want > have) for (var i = have; i < want; i++) { var t = document.createElement("i"); t.className = "ticket"; t.style.animationDelay = ((i - have) * 12) + "ms"; tickets.appendChild(t); }
+      else while (tickets.children.length > want) tickets.removeChild(tickets.lastChild);
+    }
+  }
+  [nFest, fee, hit].forEach(function (r) { r.addEventListener("input", function () { calc(); }); });
+  var calcSeen = false;
+  new IntersectionObserver(function (es, o) { if (es[0].isIntersecting && !calcSeen) { calcSeen = true; o.disconnect(); calc(); } }, { threshold: .3 }).observe(tickets);
+  [nFest, fee, hit].forEach(fill);
+  nFest.addEventListener("change", function () { track("festivales-calculadora"); }, { once: true });
+
+  /* ---------- goya timeline ---------- */
+  var MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+  var MONTHS_L = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  var FESTS = [
+    { m: 2, pts: 4, t: "Internacional destacado · selección", h: 140 },
+    { m: 3, pts: 4, t: "Nacional · selección y premio", h: 8 },
+    { m: 4, pts: 2, t: "Internacional · selección", h: 140 },
+    { m: 6, pts: 1, t: "Nacional · selección", h: 8 },
+    { m: 8, pts: 7, t: "Internacional · selección y premio", h: 140 },
+    { m: 9, pts: 11, t: "Internacional destacado · selección y premio", h: 20 }
+  ];
+  var monthsBox = $("#months"), gate = $("#gate"), gateR = $("#gateR"), scoreEl = $("#score"), lost = $("#lost");
+  var pos = function (m) { return (4 + m * (92 / 11)) + "%"; };
+  MONTHS.forEach(function (m, i) { var s = document.createElement("span"); s.className = "m"; s.style.left = pos(i); s.textContent = m.toUpperCase(); monthsBox.appendChild(s); });
+  var festEls = FESTS.map(function (f) {
+    var d = document.createElement("div"); d.className = "fest"; d.style.left = pos(f.m);
+    d.innerHTML = '<div class="card"><span class="pts">+' + f.pts + '</span><span class="t">' + f.t + '</span></div><div class="stem" style="--h:' + f.h + 'px"></div>';
+    monthsBox.appendChild(d); return d;
+  });
+  var lastScore = 29;
+  function goyaUpdate() {
+    var g = +gateR.value;
+    gateR.style.setProperty("--p", (g / 11 * 100) + "%");
+    gateR.style.background = "linear-gradient(90deg, var(--red) " + (g / 11 * 100) + "%, #2f2a36 " + (g / 11 * 100) + "%)";
+    gate.style.setProperty("--g", "calc(" + pos(g) + " - 2.5%)");
+    $("#oGate").textContent = MONTHS_L[g];
+    var sc = 0, gone = 0;
+    FESTS.forEach(function (f, i) { var out = f.m < g; festEls[i].classList.toggle("out", out); if (out) gone += f.pts; else sc += f.pts; });
+    if (sc !== lastScore) { scoreEl.classList.remove("bump"); void scoreEl.offsetWidth; scoreEl.classList.add("bump"); animateNum(scoreEl, lastScore, sc, String); lastScore = sc; }
+    lost.textContent = gone ? "−" + gone + " puntos perdidos" : "";
+  }
+  gateR.addEventListener("input", goyaUpdate);
+  gateR.addEventListener("change", function () { track("festivales-goya"); }, { once: true });
+  goyaUpdate();
+
+  /* ---------- film strip scroll ---------- */
+  var how = $("#como"), strip = $("#strip");
+  function stripMove() {
+    if (innerWidth <= 900) return;
+    var r = how.getBoundingClientRect(), total = how.offsetHeight - innerHeight;
+    var k = Math.max(0, Math.min(1, -r.top / total));
+    var max = strip.scrollWidth - innerWidth + 80;
+    strip.style.transform = "translateX(" + (40 - k * max).toFixed(1) + "px)";
+  }
+
+  var ticking = false;
+  addEventListener("scroll", function () {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () { lightWords(); stripMove(); ticking = false; });
+  }, { passive: true });
+  addEventListener("resize", stripMove);
+  lightWords(); stripMove();
+
+  /* ---------- waitlist ---------- */
+  var form = $("#wl"), btn = $("#wlBtn");
+  var ENDPOINT = "https://formsubmit.co/ajax/hola@getslugline.com";
+  function confetti() {
+    if (reduce) return;
+    for (var i = 0; i < 26; i++) {
+      var d = document.createElement("div"); d.className = "confetti";
+      d.innerHTML = laurel("", "★", "", i % 3 ? "#f0c24b" : "#e3344c");
+      d.style.left = (Math.random() * 100) + "vw";
+      d.style.setProperty("--r", (Math.random() * 720 - 360) + "deg");
+      d.style.animationDuration = (1.8 + Math.random() * 1.6) + "s";
+      d.style.animationDelay = (Math.random() * .4) + "s";
+      document.body.appendChild(d);
+      setTimeout(function (n) { return function () { n.remove(); }; }(d), 4200);
+    }
+  }
+  function ok() { form.style.display = "none"; $("#wlOk").style.display = "block"; confetti(); track("festivales-apuntado"); }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = form.email.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { form.email.focus(); form.email.style.borderColor = "var(--red)"; return; }
+    if (!form.consent.checked) { form.consent.focus(); form.consent.parentNode.style.color = "var(--red)"; return; }
+    if (form._honey.value) return;
+    btn.disabled = true; btn.firstChild.textContent = "Enviando… ";
+    var data = { email: email, titulo: form.titulo.value, estado: form.estado.value, _subject: "Laurel: nueva persona en la lista", _template: "table", _captcha: "false" };
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); ok(); })
+      .catch(function () {
+        var body = "Correo: " + email + "\nCorto: " + data.titulo + "\nEstado: " + data.estado;
+        location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Laurel: quiero mi ruta de festivales") + "&body=" + encodeURIComponent(body);
+        ok();
+      });
+  });
+  $$('a[href="#apuntate"]').forEach(function (a) { a.addEventListener("click", function () { track("festivales-cta"); }); });
+})();
+</script>
+</body>
+</html>

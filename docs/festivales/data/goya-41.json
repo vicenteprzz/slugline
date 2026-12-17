@@ -1,0 +1,1511 @@
+{
+ "edicion": "41 Premios Goya (2027)",
+ "fuente": "https://www.premiosgoya.com/pdfs/bases-de-los-41-premios-goya/",
+ "fuente_puntos": "https://www.premiosgoya.com/pdfs/criterios-de-puntuacion-para-cortometrajes-inscritos-en-los-41-premios-goya/",
+ "comprobado": "2026-12-17",
+ "puntos": {
+  "seleccion_nacional": 1,
+  "seleccion_internacional": 2,
+  "seleccion_destacado": 4,
+  "premio_nacional": 3,
+  "premio_internacional": 5,
+  "premio_destacado": 7
+ },
+ "nacionales": {
+  "ficcion": [
+   {
+    "festival": "Abycine - Festival Internacional de Cine de Albacete",
+    "premio": "Primer Premio Abycine Cortos"
+   },
+   {
+    "festival": "ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid",
+    "premio": "Primer Diamante"
+   },
+   {
+    "festival": "Avilés Acción Film Festival",
+    "premio": "Premio del Jurado en la Sección Oficial"
+   },
+   {
+    "festival": "Cerdanya Film Festival",
+    "premio": "Mejor Cortometraje de Ficción Español"
+   },
+   {
+    "festival": "Certamen de Cortometrajes de Bujaraloz",
+    "premio": "Premio al Mejor Cortometraje Nacional de Ficción"
+   },
+   {
+    "festival": "Certamen Nacional de Creación Audiovisual de Cabra",
+    "premio": "Premio Certamen Nacional de Creación Audiovisual de Cabra"
+   },
+   {
+    "festival": "Certamen Internacional de Cortos Ciudad de Soria",
+    "premio": "Premio al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Cortogenia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Curtas Festival do Imaxinario",
+    "premio": "Mejor Cortometraje Fantástico Nacional"
+   },
+   {
+    "festival": "Curtocircuíto. Festival Internacional de Cine",
+    "premio": "Premio Cosmos a Mejor Película"
+   },
+   {
+    "festival": "D’A - Festival de Cinema de Barcelona",
+    "premio": "Premio Un Impulso Colectivo - Cortometrajes"
+   },
+   {
+    "festival": "Festival de Cans",
+    "premio": "Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival de Cine de Alicante",
+    "premio": "Premio al Mejor Cortometraje de Ficción Nacional"
+   },
+   {
+    "festival": "Festival de Cine de Astorga",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival de Cine de Comedia de Tarazona y El Moncayo",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cine de l'Alfàs del Pi",
+    "premio": "Primer Premio Faro de Plata"
+   },
+   {
+    "festival": "Festival de Cine de La Almunia",
+    "premio": "Premio Especial del Jurado"
+   },
+   {
+    "festival": "Festival de Cine de Madrid FCM-PNR",
+    "premio": "Premio a Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival de Cine de Sant Joan d'Alacant",
+    "premio": "Ficus de Oro \"Sant Joan d'Alacant\" al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cine de Zaragoza",
+    "premio": "Premio Augusto del Jurado al Mejor Cortometraje Nacional de Ficción"
+   },
+   {
+    "festival": "Festival de Cine Iberoamericano de Huelva",
+    "premio": "Colón de Plata al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival de Cine Comprometido de Guadalajara",
+    "premio": "Primer Premio Picazo al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cinema Independent de Barcelona. L ́Alternativa",
+    "premio": "Premio Film Nacional de l'Alternativa Oficiales"
+   },
+   {
+    "festival": "Festival de Cortometrajes Cartagena Negra",
+    "premio": "Premio Cortonetraje Cartagena Negra"
+   },
+   {
+    "festival": "Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival de Cortometrajes K-Lidoscopi",
+    "premio": "Mejor Cortometraje Argumental"
+   },
+   {
+    "festival": "Festival de Cortometrajes del Masnou - Fascurt",
+    "premio": "Mejor cortometraje Ficción"
+   },
+   {
+    "festival": "Festival Europeo de Cortometrajes Villamayor de Cine",
+    "premio": "Premio Globalcaja-Jesús Guzmán, del Jurado al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival de Málaga. Cine en Español",
+    "premio": "Biznaga de Plata al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival Ibérico de Cinema de Badajoz",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almagro",
+    "premio": "Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Bueu (FICBUEU)",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Gáldar",
+    "premio": "Premio FIC Gáldar al Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Huesca",
+    "premio": "Primer premio \"Danzante Iberoamericano\" del Concurso Iberoamericano de Cortometrajes"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Lanzarote",
+    "premio": "Premio al Mejor Cortometraje Nacional de Ficción"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR",
+    "premio": "Premio Pilar al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Sax",
+    "premio": "Premio al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI",
+    "premio": "Gran Premio del Cine Español"
+   },
+   {
+    "festival": "Festival Internacional de Cine Independiente de Elche",
+    "premio": "Premio Fundación Mediterráneo al Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival Internacional de Cine y Derechos Humanos de València. Humans Fest",
+    "premio": "Premio a Mejor Cortometraje Internacional de Ficción"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Aguilar de Campoo",
+    "premio": "Premio Galleta Gullón de Oro al Mejor Cortometraje del Festival"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Torrelavega",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cortos y Videoclips Caostica",
+    "premio": "Premio Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Jóvenes Realizadores - Granada Film Fest",
+    "premio": "Premio Ciudad de Granada al Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Plasencia Encorto",
+    "premio": "Primer Premio Plasencia Encorto"
+   },
+   {
+    "festival": "FICVI (Festival Internacional de Curtmetratges de Vila-Seca)",
+    "premio": "Premio al Mejor Cortometraje Nacional de Ficción"
+   },
+   {
+    "festival": "Filmets. Badalona Film Festival",
+    "premio": "Venus de Badalona a Mejor Producción de España"
+   },
+   {
+    "festival": "Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones",
+    "premio": "Premio del Jurado Oficial al Mejor Corto Nacional"
+   },
+   {
+    "festival": "Ibicine. Festival de Cine de Ibiza - Premios Astarté",
+    "premio": "Premio Astarté a Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Ibizacinefest",
+    "premio": "Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Intersección. Festival de Arte Audiovisual Contemporáneo",
+    "premio": "Premio del Jurado al Cortometraje Español"
+   },
+   {
+    "festival": "Korterraza",
+    "premio": "Premio “Álex Angulo” Saria al Mejor Cortometraje de la Selección Oficial"
+   },
+   {
+    "festival": "QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Maniatic. Festival Internacional de Cine Fantástico de Valencia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona",
+    "premio": "Premio Videolab al Mejor Cortometraje de Producción Española"
+   },
+   {
+    "festival": "Mequinenza International Film Festival (MIFF)",
+    "premio": "Mejor Cortometraje de la Sección de Ficción"
+   },
+   {
+    "festival": "Mostra de Curtas Vila de Noia",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Mostra Curts de Moscatell",
+    "premio": "Premio Temática Libre"
+   },
+   {
+    "festival": "Muestra de Cine Internacional de Palencia",
+    "premio": "Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"
+   },
+   {
+    "festival": "NIFF. Navarra International Film Festival",
+    "premio": "Premio NIFF de Oro al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Notodofilmfest",
+    "premio": "Gran Premio a la Mejor Película"
+   },
+   {
+    "festival": "Octubre Corto. Festival de Cine de Arnedo en La Rioja",
+    "premio": "Premio \"Aborigen\" al Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina",
+    "premio": "Premio a Mejor Película Nacional"
+   },
+   {
+    "festival": "Semana de Cine de Medina del Campo",
+    "premio": "Premio Especial del Jurado “Roel de Oro”"
+   },
+   {
+    "festival": "Skyline Benidorm Film Festival",
+    "premio": "Premio Mejor Cortometraje Nacional Ficción"
+   },
+   {
+    "festival": "Semana del Cortometraje de la Comunidad de Madrid",
+    "premio": "Premio al Mejor Cortometraje de la Semana del Corto"
+   },
+   {
+    "festival": "Seminci. Semana Internacional de Cine de Valladolid",
+    "premio": "Premio “La Noche del Corto Español”"
+   },
+   {
+    "festival": "Tiempo Sur Festival",
+    "premio": "Premio Tiempo Sur al Mejor Cortometraje Nacional de Ficción"
+   }
+  ],
+  "documental": [
+   {
+    "festival": "Abycine - Festival Internacional de Cine de Albacete",
+    "premio": "Primer Premio Abycine Cortos"
+   },
+   {
+    "festival": "Alcances. Festival de Cine Documental",
+    "premio": "Premio Caracola-Alcances al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid",
+    "premio": "Primer Diamante"
+   },
+   {
+    "festival": "Avilés Acción Film Festival",
+    "premio": "Premio del Jurado en la Sección Documental"
+   },
+   {
+    "festival": "Cerdanya Film Festival",
+    "premio": "Mejor Cortometraje Documental Español"
+   },
+   {
+    "festival": "Certamen Internacional de Cortos Ciudad de Soria",
+    "premio": "Premio al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Certamen Nacional de Creación Audiovisual de Cabra",
+    "premio": "Premio Certamen Nacional de Creación Audiovisual de Cabra"
+   },
+   {
+    "festival": "Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Cortogenia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Curtocircuíto. Festival Internacional de Cine",
+    "premio": "Premio Cosmos a Mejor Película"
+   },
+   {
+    "festival": "D’A - Festival de Cinema de Barcelona",
+    "premio": "Premio Un Impulso Colectivo - Cortometrajes"
+   },
+   {
+    "festival": "DocsBarcelona. Festival Internacional de Cine Documental de Barcelona",
+    "premio": "Premio Docs al Mejor Cortometraje"
+   },
+   {
+    "festival": "DocumentaMadrid - Festival Internacional de Documentales de Madrid",
+    "premio": "Premio del Jurado a la Mejor Película de la competición nacional"
+   },
+   {
+    "festival": "Festival de Cans",
+    "premio": "Mellor Curtametraxe de Non Ficción (Sección Furacáns)"
+   },
+   {
+    "festival": "Festival de Cortometrajes K-Lidoscopi",
+    "premio": "Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival de Cine de Alicante",
+    "premio": "Premio al Mejor Cortometraje Nacional Documental"
+   },
+   {
+    "festival": "Festival de Cine de Madrid FCM-PNR",
+    "premio": "Premio a Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival de Cine de Sant Joan d'Alacant",
+    "premio": "Ficus de Oro \"Sant Joan d'Alacant\" al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cine Iberoamericano de Huelva",
+    "premio": "Colón de Plata al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival de Cine de La Almunia",
+    "premio": "Premio al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival de Cine Comprometido de Guadalajara",
+    "premio": "Primer Premio Picazo al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cinema Independent de Barcelona. L ́Alternativa",
+    "premio": "Premio Film Nacional de l'Alternativa Oficiales"
+   },
+   {
+    "festival": "Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival Europeo de Cortometrajes Villamayor de Cine",
+    "premio": "Premio del Jurado al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival de Málaga. Cine en Español",
+    "premio": "Biznaga de Plata al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival In-Edit Barcelona",
+    "premio": "Premio In-Edit al Mejor Cortometraje Documental Musical Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almagro",
+    "premio": "Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Bueu (FICBUEU)",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Gáldar",
+    "premio": "Premio FIC Gáldar al Mejor cortometraje Español"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Huesca",
+    "premio": "Primer Premio Danzante Documental"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Lanzarote",
+    "premio": "Premio al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR",
+    "premio": "Premio Pilar al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Sax",
+    "premio": "Premio al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI",
+    "premio": "Gran Premio del Cine Español"
+   },
+   {
+    "festival": "Festival Internacional de Cine Independiente de Elche",
+    "premio": "Premio Fundación Mediterráneo al Cortometraje Documental"
+   },
+   {
+    "festival": "Festival Internacional de Cine y Derechos Humanos de València. Humans Fest",
+    "premio": "Premio a Mejor Cortometraje Internacional Documental"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Aguilar de Campoo",
+    "premio": "Premio Galleta Gullón de Oro al mejor Cortometraje del Festival"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Torrelavega",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional MiradasDoc",
+    "premio": "Premio al Mejor Documental Español"
+   },
+   {
+    "festival": "Festival Jóvenes Realizadores - Granada Film Fest",
+    "premio": "Premio Ciudad de Granada al Mejor Cortometraje Español"
+   },
+   {
+    "festival": "FICVI (Festival Internacional de Curtmetratges de Vila-Seca)",
+    "premio": "Premio al Mejor Cortometraje Nacional Documental"
+   },
+   {
+    "festival": "Filmets. Badalona Film Festival",
+    "premio": "Venus de Badalona a Mejor Producción de España"
+   },
+   {
+    "festival": "Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones",
+    "premio": "Premio del Jurado Oficial al Mejor Corto Nacional"
+   },
+   {
+    "festival": "Ibicine. Festival de Cine de Ibiza - Premios Astarté",
+    "premio": "Premio Astarté a Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Ibizacinefest",
+    "premio": "Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Intersección. Festival de Arte Audiovisual Contemporáneo",
+    "premio": "Premio del Jurado al Cortometraje Español"
+   },
+   {
+    "festival": "QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Maniatic. Festival Internacional de Cine Fantástico de Valencia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona",
+    "premio": "Premio Videolab al Mejor Cortometraje de Producción Española"
+   },
+   {
+    "festival": "Mequinenza International Film Festival (MIFF)",
+    "premio": "Mejor Cortometraje de la sección de Documental"
+   },
+   {
+    "festival": "Mostra Curts de Moscatell",
+    "premio": "Premio Temática Libre"
+   },
+   {
+    "festival": "Muestra de Cine Internacional de Palencia",
+    "premio": "Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"
+   },
+   {
+    "festival": "NIFF. Navarra International Film Festival",
+    "premio": "Premio NIFF de Oro al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Notodofilmfest",
+    "premio": "Premio al Mejor Corto Documental"
+   },
+   {
+    "festival": "Octubre Corto. Festival de Cine de Arnedo en La Rioja",
+    "premio": "Premio \"Aborigen\" al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina",
+    "premio": "Premio a Mejor Película Nacional"
+   },
+   {
+    "festival": "Semana de Cine de Medina del Campo",
+    "premio": "Premio del Jurado al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "Semana del Cortometraje de la Comunidad de Madrid",
+    "premio": "Premio al Mejor Cortometraje de la Semana del Corto"
+   },
+   {
+    "festival": "Skyline Benidorm Film Festival",
+    "premio": "Premio Mejor Cortometraje Nacional Documental"
+   },
+   {
+    "festival": "Tiempo Sur Festival",
+    "premio": "Premio Tiempo Sur al Mejor Cortometraje Documental"
+   }
+  ],
+  "animacion": [
+   {
+    "festival": "Abycine - Festival Internacional de Cine de Albacete",
+    "premio": "Primer Premio Abycine Cortos"
+   },
+   {
+    "festival": "Alcances. Festival de Cine Documental",
+    "premio": "Premio Caracola - Alcances al Mejor Cortometraje Documental"
+   },
+   {
+    "festival": "ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid",
+    "premio": "Primer Diamante"
+   },
+   {
+    "festival": "Animayo",
+    "premio": "Gran Premio del Jurado"
+   },
+   {
+    "festival": "Avilés Acción Film Festival",
+    "premio": "Premio del Jurado en la Sección Oficial"
+   },
+   {
+    "festival": "Cerdanya Film Festival",
+    "premio": "Mejor Cortometraje de Animación Español"
+   },
+   {
+    "festival": "Certamen de Cortometrajes de Bujaraloz",
+    "premio": "Premio al Mejor Cortometraje Nacional de Animación"
+   },
+   {
+    "festival": "Certamen Nacional de Creación Audiovisual de Cabra",
+    "premio": "Premio Antonio Espinar al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Certamen Internacional de Cortos Ciudad de Soria",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Cortogenia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Curtocircuíto. Festival Internacional de Cine",
+    "premio": "Premio Cosmos a Mejor Película"
+   },
+   {
+    "festival": "D’A - Festival de Cinema de Barcelona",
+    "premio": "Premio Un Impulso Colectivo - Cortometrajes"
+   },
+   {
+    "festival": "DocumentaMadrid - Festival Internacional de Documentales de Madrid",
+    "premio": "Premio del Jurado a la Mejor Película de la competición nacional"
+   },
+   {
+    "festival": "Festival de Cans",
+    "premio": "Mellor Curtametraxe de Animación"
+   },
+   {
+    "festival": "Festival de Cine de Alicante",
+    "premio": "Premio al Mejor Cortometraje de Animación Nacional"
+   },
+   {
+    "festival": "Festival de Cine de Comedia de Tarazona y El Moncayo",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cine de La Almunia",
+    "premio": "Premio al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival de Cine de Madrid FCM-PNR",
+    "premio": "Premio a Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Festival de Cine de Sant Joan d'Alacant",
+    "premio": "Ficus de Oro \"Sant Joan d'Alacant\""
+   },
+   {
+    "festival": "Festival de Cine de Zaragoza",
+    "premio": "Augusto del Jurado al Mejor Cortometraje Internacional de Animación"
+   },
+   {
+    "festival": "Festival de Cine Iberoamericano de Huelva",
+    "premio": "Colón de Plata al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival de Cine Comprometido de Guadalajara",
+    "premio": "Primer Premio Picazo al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival de Cinema Independent de Barcelona. L ́Alternativa",
+    "premio": "Premio Film Nacional de l'Alternativa Oficiales"
+   },
+   {
+    "festival": "Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival de Cortometrajes del Masnou - Fascurt",
+    "premio": "Mejor cortometraje Animación"
+   },
+   {
+    "festival": "Festival de Cortometrajes K-Lidoscopi",
+    "premio": "Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival de Málaga. Cine en Español",
+    "premio": "Biznaga de Plata al Mejor Cortometraje Animazine"
+   },
+   {
+    "festival": "Festival Ibérico de Cinema de Badajoz",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almagro",
+    "premio": "Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Bueu (FICBUEU)",
+    "premio": "Primer Premio"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Gáldar",
+    "premio": "Premio FIC Gáldar al Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Huesca",
+    "premio": "Primer Premio \"Danzante Iberoamericano\" del Concurso Iberoamericano de Cortometrajes"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Lanzarote",
+    "premio": "Premio al Mejor Cortometraje Nacional de Ficción"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR",
+    "premio": "Premio Pilar al Mejor Cortometraje"
+   },
+   {
+    "festival": "Festival Internacional de Cine de Sax",
+    "premio": "Premio al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI",
+    "premio": "Premio Mikeldi al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival Internacional de Cine Independiente de Elche",
+    "premio": "Premio al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Aguilar de Campoo",
+    "premio": "Premio Galleta Gullón de Oro al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival Internacional de Cortometrajes de Torrelavega",
+    "premio": "Premio al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Festival Internacional de Cortos y Videoclips Caostica",
+    "premio": "Premio Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Internacional MiradasDoc",
+    "premio": "Premio al Mejor Documental Español"
+   },
+   {
+    "festival": "Festival Jóvenes Realizadores - Granada Film Fest",
+    "premio": "Premio Ciudad de Granada al Mejor Cortometraje Español"
+   },
+   {
+    "festival": "Festival Plasencia Encorto",
+    "premio": "Premio al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "FICVI (Festival Internacional de Curtmetratges de Vila-Seca)",
+    "premio": "Premio al mejor cortometraje nacional de animación"
+   },
+   {
+    "festival": "Filmets. Badalona Film Festival",
+    "premio": "Venus de Badalona a Mejor Producción de España"
+   },
+   {
+    "festival": "Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones",
+    "premio": "Premio del Jurado Oficial al Mejor Corto Nacional"
+   },
+   {
+    "festival": "Ibicine. Festival de Cine de Ibiza - Premios Astarté",
+    "premio": "Premio Astarté a Mejor Cortometraje de Ficción"
+   },
+   {
+    "festival": "Ibizacinefest",
+    "premio": "Mejor cortometraje nacional"
+   },
+   {
+    "festival": "Intersección. Festival de Arte Audiovisual Contemporáneo",
+    "premio": "Premio del Jurado al Cortometraje Español"
+   },
+   {
+    "festival": "Korterraza",
+    "premio": "Premio “Álex Angulo” Saria al mejor cortometraje de la Selección Oficial"
+   },
+   {
+    "festival": "QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "Maniatic. Festival Internacional de Cine Fantástico de Valencia",
+    "premio": "Premio al Mejor Cortometraje Nacional"
+   },
+   {
+    "festival": "MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona",
+    "premio": "Gran Premio Animación"
+   },
+   {
+    "festival": "Mequinenza International Film Festival (MIFF)",
+    "premio": "Mejor Cortometraje de la sección de Animación"
+   },
+   {
+    "festival": "Mostra de Curtas Vila de Noia",
+    "premio": "Premio al Mejor Cortometraje"
+   },
+   {
+    "festival": "Mostra Curts de Moscatell",
+    "premio": "Premio Temática Libre"
+   },
+   {
+    "festival": "Muestra de Cine Internacional de Palencia",
+    "premio": "Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"
+   },
+   {
+    "festival": "NIFF. Navarra International Film Festival",
+    "premio": "NIFF de Oro al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Notodofilmfest",
+    "premio": "Premio Animación"
+   },
+   {
+    "festival": "Octubre Corto. Festival de Cine de Arnedo en La Rioja",
+    "premio": "Premio Aborigen al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina",
+    "premio": "Premio a Mejor Película de Animación"
+   },
+   {
+    "festival": "Semana de Cine de Medina del Campo",
+    "premio": "Premio del Jurado al Mejor Cortometraje de Animación"
+   },
+   {
+    "festival": "Skyline Benidorm Film Festival",
+    "premio": "Premio al Mejor Cortometraje Nacional de Animación"
+   },
+   {
+    "festival": "Semana del Cortometraje de la Comunidad de Madrid",
+    "premio": "Premio al Mejor Cortometraje de la Semana del Corto"
+   },
+   {
+    "festival": "Seminci. Semana Internacional de Cine de Valladolid",
+    "premio": "Premio “La Noche del Corto Español”"
+   }
+  ]
+ },
+ "internacionales": [
+  {
+   "festival": "AFI Fest + AFI Docs",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Anifilm – International Festival of Animated Films",
+   "pais": "República Checa",
+   "destacado": false
+  },
+  {
+   "festival": "Anima, the Brussels Animation Film Festival",
+   "pais": "Bélgica",
+   "destacado": false
+  },
+  {
+   "festival": "Anima Mundi",
+   "pais": "Brasil",
+   "destacado": false
+  },
+  {
+   "festival": "Animafest Zagreb. World Festival of Animated Film",
+   "pais": "Croacia",
+   "destacado": false
+  },
+  {
+   "festival": "Animation Dingle",
+   "pais": "Irlanda",
+   "destacado": false
+  },
+  {
+   "festival": "Animator International Animated Film Festival",
+   "pais": "Polonia",
+   "destacado": false
+  },
+  {
+   "festival": "Anim’Est. International Animation Film Festival",
+   "pais": "Rumanía",
+   "destacado": false
+  },
+  {
+   "festival": "Ann Arbor Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Annecy International Animation Film Festival",
+   "pais": "Francia",
+   "destacado": true
+  },
+  {
+   "festival": "Aspen ShortFest",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Athens International Film and Video Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Atlanta Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Austin Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "BAFICI. Buenos Aires International Film Festival",
+   "pais": "Argentina",
+   "destacado": false
+  },
+  {
+   "festival": "Bengaluru International Short Film Festival",
+   "pais": "India",
+   "destacado": false
+  },
+  {
+   "festival": "Berlin International Film Festival",
+   "pais": "Alemania",
+   "destacado": true
+  },
+  {
+   "festival": "Bermuda International Film Festival",
+   "pais": "Bermudas",
+   "destacado": false
+  },
+  {
+   "festival": "Big Sky Documentary Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "BFI Flare Film Festival",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Bogotá Short Film Festival – Bogoshorts",
+   "pais": "Colombia",
+   "destacado": false
+  },
+  {
+   "festival": "Brussels Short Film Festival",
+   "pais": "Bélgica",
+   "destacado": false
+  },
+  {
+   "festival": "Busan International Short Film Festival",
+   "pais": "Corea del Sur",
+   "destacado": false
+  },
+  {
+   "festival": "Cairo International Film Festival",
+   "pais": "Egipto",
+   "destacado": true
+  },
+  {
+   "festival": "Calgary International Film Festival",
+   "pais": "Canadá",
+   "destacado": false
+  },
+  {
+   "festival": "Camden International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Camera Image",
+   "pais": "Polonia",
+   "destacado": false
+  },
+  {
+   "festival": "Cannes International Film Festival",
+   "pais": "Francia",
+   "destacado": true
+  },
+  {
+   "festival": "Cartagena International Film Festival",
+   "pais": "Colombia",
+   "destacado": false
+  },
+  {
+   "festival": "Chicago Internacional Children’s Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Chicago International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Chilemonos International Animation Festival",
+   "pais": "Chile",
+   "destacado": false
+  },
+  {
+   "festival": "Cinamina International Animated Film Festival",
+   "pais": "Portugal",
+   "destacado": false
+  },
+  {
+   "festival": "Cinequest Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Clermont-Ferrand International Short Film Festival",
+   "pais": "Francia",
+   "destacado": true
+  },
+  {
+   "festival": "Cleveland International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Cork Film Festival",
+   "pais": "Irlanda",
+   "destacado": false
+  },
+  {
+   "festival": "Curtas Vila do Conde",
+   "pais": "Portugal",
+   "destacado": false
+  },
+  {
+   "festival": "Doc NYC",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "DocAviv. Tel Aviv International Documentary Film Festival",
+   "pais": "Israel",
+   "destacado": false
+  },
+  {
+   "festival": "Doclisboa International Film Festival",
+   "pais": "Portugal",
+   "destacado": false
+  },
+  {
+   "festival": "Documentary Edge Festival",
+   "pais": "Nueva Zelanda",
+   "destacado": false
+  },
+  {
+   "festival": "Durban International Film Festival",
+   "pais": "Sudáfrica",
+   "destacado": false
+  },
+  {
+   "festival": "Edinburgh International Film Festival",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Edmonton International Film Festival",
+   "pais": "Canadá",
+   "destacado": false
+  },
+  {
+   "festival": "Encounters Short Film Festival",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Cinematográfico Internacional del Uruguay",
+   "pais": "Uruguay",
+   "destacado": false
+  },
+  {
+   "festival": "Festival de Cine Global de Santo Domingo",
+   "pais": "República Dominicana",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cine de Gijón",
+   "pais": "España",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cine de Lebú",
+   "pais": "Chile",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cine de Valencia – Cinema Jove",
+   "pais": "España",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cine Documental \"Encuentros del Otro Cine\"",
+   "pais": "Ecuador",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cine Fantástico de Sitges",
+   "pais": "España",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Cortometrajes Cine a la Calle (FICICA)",
+   "pais": "Colombia",
+   "destacado": false
+  },
+  {
+   "festival": "Festival Internacional de Curtas de São Paulo - Curta Kinoforum",
+   "pais": "Brasil",
+   "destacado": false
+  },
+  {
+   "festival": "FlickerFest International Short Film Festival",
+   "pais": "Australia",
+   "destacado": false
+  },
+  {
+   "festival": "Florida Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Foyle Film Festival",
+   "pais": "Irlanda",
+   "destacado": false
+  },
+  {
+   "festival": "Full Frame Documentary Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Galway Film Fleadh",
+   "pais": "Irlanda",
+   "destacado": false
+  },
+  {
+   "festival": "Gent Film Fest",
+   "pais": "Bélgica",
+   "destacado": false
+  },
+  {
+   "festival": "Go Short International Short Film Festival Nijmegen",
+   "pais": "Países Bajos",
+   "destacado": false
+  },
+  {
+   "festival": "Guadalajara International Film Festival",
+   "pais": "México",
+   "destacado": false
+  },
+  {
+   "festival": "Guanajuato International Film Festival",
+   "pais": "México",
+   "destacado": false
+  },
+  {
+   "festival": "Hamptons International Film Festiva",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Heartland Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Hollyshorts Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Hong Kong International Film Festival",
+   "pais": "Hong Kong",
+   "destacado": false
+  },
+  {
+   "festival": "Hot Docs Canadian International Documentary Film Festival",
+   "pais": "Canadá",
+   "destacado": true
+  },
+  {
+   "festival": "Hot Springs Documentary Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "IN THE PALACE International Short Film Festival",
+   "pais": "Bulgaria",
+   "destacado": false
+  },
+  {
+   "festival": "Interfilm. Berlin International Short Film Festival",
+   "pais": "Alemania",
+   "destacado": false
+  },
+  {
+   "festival": "International Documentary Filmfestival Amsterdam - IDFA",
+   "pais": "Países Bajos",
+   "destacado": true
+  },
+  {
+   "festival": "International Short Film Festival in Drama",
+   "pais": "Grecia",
+   "destacado": false
+  },
+  {
+   "festival": "ITFF – International TrickFilm Festival",
+   "pais": "Alemania",
+   "destacado": false
+  },
+  {
+   "festival": "It's All True - International Documentary Film Festival",
+   "pais": "Brasil",
+   "destacado": false
+  },
+  {
+   "festival": "Izmir International Short Film Festival",
+   "pais": "Turquía",
+   "destacado": false
+  },
+  {
+   "festival": "Jihlava International Documentary Film Festival",
+   "pais": "República Checa",
+   "destacado": false
+  },
+  {
+   "festival": "Kerala International Documentary and Short Film Festival",
+   "pais": "India",
+   "destacado": false
+  },
+  {
+   "festival": "Krakow Film Festival",
+   "pais": "Polonia",
+   "destacado": false
+  },
+  {
+   "festival": "Leeds International Film Festival",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Leipzig Internation Festival for Documentary and Animated Film",
+   "pais": "Alemania",
+   "destacado": false
+  },
+  {
+   "festival": "Leuven International Short Film Festival",
+   "pais": "Bélgica",
+   "destacado": false
+  },
+  {
+   "festival": "Locarno International Film Festival",
+   "pais": "Suiza",
+   "destacado": true
+  },
+  {
+   "festival": "Los Angeles Shorts Fest",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Melbourne International Film Festival",
+   "pais": "Australia",
+   "destacado": false
+  },
+  {
+   "festival": "Miami Film Festival. MFF",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Montreal Festival du Nouveau Cinema",
+   "pais": "Canadá",
+   "destacado": false
+  },
+  {
+   "festival": "Nashville Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "New Directors / New Films Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "New Hampshire Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "New Orleans Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "New York International Children's Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Norwegian Short Film Festival",
+   "pais": "Noruega",
+   "destacado": false
+  },
+  {
+   "festival": "Oberhausen International Short Film Festival",
+   "pais": "Alemania",
+   "destacado": false
+  },
+  {
+   "festival": "Odense International Short Film Festival",
+   "pais": "Dinamarca",
+   "destacado": false
+  },
+  {
+   "festival": "Ottawa International Animation Film Festival",
+   "pais": "Canadá",
+   "destacado": false
+  },
+  {
+   "festival": "Out on film. Atlanta’s International LGBTQ Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Outfest Los Angeles",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Palm Springs International Short Fest",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "PÖFF. Tallinn Black Nights Film Festival",
+   "pais": "Estonia",
+   "destacado": true
+  },
+  {
+   "festival": "Premios de la Academia de Hollywood – Premios Oscar",
+   "pais": "EEUU",
+   "destacado": true
+  },
+  {
+   "festival": "Punto de vista. Festival Internacional del Cine Documental de Navarra",
+   "pais": "España",
+   "destacado": false
+  },
+  {
+   "festival": "Quinzaine des Réalisateurs",
+   "pais": "Francia",
+   "destacado": false
+  },
+  {
+   "festival": "Raindance Film Festival",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Regard – Saguenay International Film Festival",
+   "pais": "Canadá",
+   "destacado": false
+  },
+  {
+   "festival": "Rhode Island International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Rio de Janeiro International Short Film Festival",
+   "pais": "Brasil",
+   "destacado": false
+  },
+  {
+   "festival": "Riverrun International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Rotterdam International Film Festival",
+   "pais": "Países Bajos",
+   "destacado": false
+  },
+  {
+   "festival": "San Francisco International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Santa Barbara International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Sapporo International Short Film Festival & Market",
+   "pais": "Japón",
+   "destacado": false
+  },
+  {
+   "festival": "Sarajevo Film Festival",
+   "pais": "Bosnia-Herzegovina",
+   "destacado": false
+  },
+  {
+   "festival": "Seattle International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Sebastopol Documentary Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Semaine de la Critique du Festival de Cannes",
+   "pais": "Francia",
+   "destacado": true
+  },
+  {
+   "festival": "Seminci. Semana Internacional de Cine de Valladolid (Sección oficial y Tiempo de historia)",
+   "pais": "España",
+   "destacado": false
+  },
+  {
+   "festival": "Shanghai International Film Festival",
+   "pais": "China",
+   "destacado": true
+  },
+  {
+   "festival": "Sheffield Doc / Fest",
+   "pais": "Reino Unido",
+   "destacado": false
+  },
+  {
+   "festival": "Shorts Shorts Film Festival",
+   "pais": "Japón",
+   "destacado": false
+  },
+  {
+   "festival": "Show me Shorts Film Festival",
+   "pais": "Nueva Zelanda",
+   "destacado": false
+  },
+  {
+   "festival": "Slamdance",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "South by Southwest",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "St. Louis International Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Sundance Film Festival",
+   "pais": "EEUU",
+   "destacado": true
+  },
+  {
+   "festival": "Tampere Film Festival Finlandia",
+   "pais": "Finlandia",
+   "destacado": false
+  },
+  {
+   "festival": "Tehran International Short Film Festival",
+   "pais": "Irán",
+   "destacado": false
+  },
+  {
+   "festival": "TIFF. Toronto International Film Festival",
+   "pais": "Canadá",
+   "destacado": true
+  },
+  {
+   "festival": "Tirana International Film Festival",
+   "pais": "Albania",
+   "destacado": false
+  },
+  {
+   "festival": "Traverse City Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Tribeca Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Uppsala International Short Film Festival",
+   "pais": "Suecia",
+   "destacado": false
+  },
+  {
+   "festival": "Urban World Film Festival",
+   "pais": "EEUU",
+   "destacado": false
+  },
+  {
+   "festival": "Venice International Film Festival",
+   "pais": "Italia",
+   "destacado": true
+  },
+  {
+   "festival": "Vienna Shorts",
+   "pais": "Austria",
+   "destacado": false
+  },
+  {
+   "festival": "Visions du Réel",
+   "pais": "Suiza",
+   "destacado": false
+  },
+  {
+   "festival": "Warsaw Film Festival",
+   "pais": "Polonia",
+   "destacado": true
+  },
+  {
+   "festival": "Winterthur International Short Film Festival",
+   "pais": "Suiza",
+   "destacado": false
+  }
+ ]
+}
