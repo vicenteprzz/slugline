@@ -800,7 +800,9 @@
 
   /* ---------- waitlist ---------- */
   var form = $("#wl"), btn = $("#wlBtn");
-  var ENDPOINT = "https://formsubmit.co/ajax/hola@getslugline.com";
+  // Web3Forms access key (public by design; it only lets the form send mail to hola@).
+  var W3F_KEY = "";
+  var ENDPOINT = W3F_KEY ? "https://api.web3forms.com/submit" : "https://formsubmit.co/ajax/hola@getslugline.com";
   function confetti() {
     if (reduce) return;
     for (var i = 0; i < 26; i++) {
@@ -822,16 +824,25 @@
     if (!form.consent.checked) { form.consent.focus(); form.consent.parentNode.style.color = "var(--red)"; return; }
     if (form._honey.value) return;
     btn.disabled = true; btn.firstChild.textContent = "Enviando… ";
-    var data = { email: email, titulo: form.titulo.value, estado: form.estado.value, _subject: "Laurel: nueva persona en la lista", _template: "table", _captcha: "false" };
-    var ctl = window.AbortController ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 12000);
-    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data), signal: ctl ? ctl.signal : undefined })
-      .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error(r.status); ok(); })
+    var data = W3F_KEY
+      ? { access_key: W3F_KEY, subject: "Laurel: nueva persona en la lista", from_name: "Laurel", email: email, titulo: form.titulo.value, estado: form.estado.value }
+      : { email: email, titulo: form.titulo.value, estado: form.estado.value, _subject: "Laurel: nueva persona en la lista", _template: "table", _captcha: "false" };
+    // The form service can take over a minute to answer, so the visitor is not kept
+    // waiting: after 3 s we thank them and the request (keepalive) carries on even if
+    // they close the tab. Only an error that comes back quickly opens their email.
+    var done = false;
+    function fallback() {
+      track("festivales-fallo-form");
+      var body = "Correo: " + email + "\nCorto: " + data.titulo + "\nEstado: " + data.estado;
+      location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Laurel: quiero mi ruta de festivales") + "&body=" + encodeURIComponent(body);
+    }
+    function finish() { if (!done) { done = true; ok(); } }
+    setTimeout(finish, 3000);
+    // A form-encoded body keeps it a "simple" request (no preflight), which keepalive needs.
+    fetch(ENDPOINT, { method: "POST", keepalive: true, headers: { "Accept": "application/json" }, body: new URLSearchParams(data) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); finish(); })
       .catch(function () {
-        clearTimeout(timer); track("festivales-fallo-form");
-        var body = "Correo: " + email + "\nCorto: " + data.titulo + "\nEstado: " + data.estado;
-        location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Laurel: quiero mi ruta de festivales") + "&body=" + encodeURIComponent(body);
-        ok();
+        if (!done) { fallback(); finish(); } else track("festivales-fallo-form-tarde");
       });
   });
   $$('a[href="#apuntate"]').forEach(function (a) { a.addEventListener("click", function () { track("festivales-cta"); }); });
