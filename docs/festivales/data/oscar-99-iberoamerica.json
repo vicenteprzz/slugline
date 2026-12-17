@@ -1,0 +1,221 @@
+{
+ "edicion": "99 Premios Óscar (2027)",
+ "fuente": "https://www.oscars.org/sites/oscars/files/2026-05/99AA_Shorts%20Qualifying%20Festivals.pdf",
+ "fuente_reglas": "https://www.oscars.org/oscars/rules-eligibility",
+ "comprobado": "2026-12-17",
+ "total_festivales_lista": 172,
+ "festivales": [
+  {
+   "festival": "ALCINE · Festival de Cine de Alcalá de Henares",
+   "ciudad": "Alcalá de Henares",
+   "pais": "España",
+   "premios": [
+    "First Prize National Competition",
+    "First Prize European Competition"
+   ],
+   "web": "https://www.alcine.org"
+  },
+  {
+   "festival": "Animayo",
+   "ciudad": "Gran Canaria",
+   "pais": "España",
+   "premios": [
+    "Grand Jury Award",
+    "Best Short Film from a Spanish-Speaking Country"
+   ],
+   "web": "https://www.animayo.com"
+  },
+  {
+   "festival": "FICX · Festival Internacional de Cine de Gijón",
+   "ciudad": "Gijón",
+   "pais": "España",
+   "premios": [
+    "Principality of Asturias Award for Best Short Film"
+   ],
+   "web": "https://www.gijonfilmfestival.com"
+  },
+  {
+   "festival": "Festival Internacional de Cine de Huesca",
+   "ciudad": "Huesca",
+   "pais": "España",
+   "premios": [
+    "1st Prize - International Danzante Award",
+    "1st Prize - Ibero-American Danzante Award",
+    "1st prize - Documentary Danzante Award"
+   ],
+   "web": "https://www.huesca-filmfestival.com"
+  },
+  {
+   "festival": "Premios Goya (Academia de Cine)",
+   "ciudad": "Madrid",
+   "pais": "España",
+   "premios": [
+    "Best Animated Short Film",
+    "Best Documentary Short Film",
+    "Best Fiction Short Film"
+   ],
+   "web": "https://www.premiosgoya.com/"
+  },
+  {
+   "festival": "Sitges · Festival Internacional de Cine Fantástico de Cataluña",
+   "ciudad": "Sitges",
+   "pais": "España",
+   "premios": [
+    "SOFC Best Short Film Award",
+    "Best Animated Short Film"
+   ],
+   "web": "https://www.sitgesfilmfestival.com"
+  },
+  {
+   "festival": "ZINEBI · Festival de Bilbao",
+   "ciudad": "Bilbao",
+   "pais": "España",
+   "premios": [
+    "ZINEBI Grand Prize: International Short Film Competition",
+    "Mikeldi for Best Documentary Short Film"
+   ],
+   "web": "https://zinebi.eus"
+  },
+  {
+   "festival": "Cinanima · Festival de Espinho",
+   "ciudad": "Espinho",
+   "pais": "Portugal",
+   "premios": [
+    "Grand Prize – City of Espinho Award"
+   ],
+   "web": "https://www.cinanima.pt"
+  },
+  {
+   "festival": "Curtas Vila do Conde",
+   "ciudad": "Vila do Conde",
+   "pais": "Portugal",
+   "premios": [
+    "Grand Prix – International Competition",
+    "Best Short Film Prize – Portuguese Competition"
+   ],
+   "web": "https://www.festival.curtas.pt"
+  },
+  {
+   "festival": "Doclisboa",
+   "ciudad": "Lisboa",
+   "pais": "Portugal",
+   "premios": [
+    "Best Short Film"
+   ],
+   "web": "https://www.doclisboa.org"
+  },
+  {
+   "festival": "Festival Internacional de Cine de Morelia",
+   "ciudad": "Morelia",
+   "pais": "México",
+   "premios": [
+    "Ojo for Best Mexican Animated Short Film",
+    "Ojo for Best Mexican Documentary Short Film",
+    "Ojo for Best Mexican Fiction Short Film"
+   ],
+   "web": "https://www.moreliafilmfest.com"
+  },
+  {
+   "festival": "Festival Internacional de Cine en Guadalajara",
+   "ciudad": "Guadalajara",
+   "pais": "México",
+   "premios": [
+    "Best Ibero-American Short Film",
+    "Rigo Mora Award for Best International Animated Short Film"
+   ],
+   "web": "https://www.ficg.mx"
+  },
+  {
+   "festival": "Guanajuato International Film Festival (GIFF)",
+   "ciudad": "Guanajuato",
+   "pais": "México",
+   "premios": [
+    "Best Short Animation",
+    "Best Short Documentary International",
+    "Best Short Fiction International",
+    "Best Mexican Short Documentary"
+   ],
+   "web": "https://www.giff.mx"
+  },
+  {
+   "festival": "Bogoshorts · Bogotá Short Film Festival",
+   "ciudad": "Bogotá",
+   "pais": "Colombia",
+   "premios": [
+    "Santa Lucia for Best Animation Short Film (National Competition)",
+    "Santa Lucia for Best Documentary Short Film (National Competition)",
+    "Santa Lucia for Best Fiction Short Film (National Competition)"
+   ],
+   "web": "https://www.bogoshorts.com"
+  },
+  {
+   "festival": "FICCI · Festival de Cine de Cartagena de Indias",
+   "ciudad": "Cartagena de Indias",
+   "pais": "Colombia",
+   "premios": [
+    "Best Short Film"
+   ],
+   "web": "https://www.ficcifestival.com"
+  },
+  {
+   "festival": "Chilemonos · Festival Internacional de Animación",
+   "ciudad": "Santiago",
+   "pais": "Chile",
+   "premios": [
+    "Latin American Animated Short Film Competition",
+    "International Animated Short Film Competition"
+   ],
+   "web": "https://www.chilemonos.com"
+  },
+  {
+   "festival": "Cinelebu · Festival Internacional de Cine de Lebu",
+   "ciudad": "Lebu",
+   "pais": "Chile",
+   "premios": [
+    "Best Short Film, International Fiction",
+    "Best Short Film, National Fiction",
+    "Best Short Film, International Animation"
+   ],
+   "web": "https://www.cinelebu.cl"
+  },
+  {
+   "festival": "Bitbang · Festival Internacional de Animación",
+   "ciudad": "Buenos Aires",
+   "pais": "Argentina",
+   "premios": [
+    "International Animated Short Film",
+    "Latin American Animated Short Film"
+   ],
+   "web": "https://www.bitbangclub.com"
+  },
+  {
+   "festival": "Curta Cinema · Festival de Río de Janeiro",
+   "ciudad": "Río de Janeiro",
+   "pais": "Brasil",
+   "premios": [
+    "National Grand Prize",
+    "International Great Prize"
+   ],
+   "web": "https://www.curtacinema.com.br"
+  },
+  {
+   "festival": "É Tudo Verdade · It’s All True",
+   "ciudad": "São Paulo y Río de Janeiro",
+   "pais": "Brasil",
+   "premios": [
+    "Best Documentary of the International Short Film Competition",
+    "Best Documentary of the Brazilian Short Film Competition"
+   ],
+   "web": "https://www.etudoverdade.com.br"
+  },
+  {
+   "festival": "José Ignacio International Film Festival",
+   "ciudad": "José Ignacio",
+   "pais": "Uruguay",
+   "premios": [
+    "December Award – Best Short Film"
+   ],
+   "web": "https://www.joseignaciofilmfestival.com"
+  }
+ ]
+}
