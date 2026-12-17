@@ -823,9 +823,12 @@
     if (form._honey.value) return;
     btn.disabled = true; btn.firstChild.textContent = "Enviando… ";
     var data = { email: email, titulo: form.titulo.value, estado: form.estado.value, _subject: "Laurel: nueva persona en la lista", _template: "table", _captcha: "false" };
-    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); ok(); })
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 12000);
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data), signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error(r.status); ok(); })
       .catch(function () {
+        clearTimeout(timer); track("festivales-fallo-form");
         var body = "Correo: " + email + "\nCorto: " + data.titulo + "\nEstado: " + data.estado;
         location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Laurel: quiero mi ruta de festivales") + "&body=" + encodeURIComponent(body);
         ok();
