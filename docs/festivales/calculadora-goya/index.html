@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Puede ir tu corto a los Goya? Calculadora de puntos · Laurel</title>
+<meta name="description" content="Marca los festivales en los que han seleccionado o premiado tu cortometraje y te digo si cumple los requisitos de los Goya, cuántos puntos suma y qué le falta. Con el listado oficial de la Academia.">
+<link rel="canonical" href="https://getslugline.com/festivales/calculadora-goya/">
+<meta property="og:title" content="¿Puede ir tu corto a los Goya? Haz la cuenta en un minuto">
+<meta property="og:description" content="Marca los festivales donde ha estado tu corto y te dice si entra, cuántos puntos lleva y qué le falta. Con el listado oficial.">
+<meta property="og:url" content="https://getslugline.com/festivales/calculadora-goya/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0a0d">
+<link rel="icon" href="../../img/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuántos puntos hacen falta para ser finalista en los Goya de cortometraje?", "acceptedAnswer": {"@type": "Answer", "text": "No hay una cifra fija. De todos los cortos que cumplen los requisitos, la Academia se queda con los 15 que más puntos suman en cada categoría, así que el corte depende de cada año."}}, {"@type": "Question", "name": "¿Qué cuenta como selección?", "acceptedAnswer": {"@type": "Answer", "text": "Que el corto esté en la programación de un festival del listado. En los festivales nacionales tiene que ser en el listado de su categoría: ficción, documental o animación."}}, {"@type": "Question", "name": "¿Cualquier premio de un festival nacional suma?", "acceptedAnswer": {"@type": "Answer", "text": "No. En los festivales nacionales solo cuenta el premio que nombra el listado para cada categoría. Un premio del público o una mención, si no es ese, no suma los 3 puntos."}}, {"@type": "Question", "name": "¿Cuentan los festivales en los que estuve antes de pedir la calificación?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo cuentan los festivales que empiezan el día en que se pide la calificación o después, y el certificado de nacionalidad tiene que estar solicitado antes del festival que da el premio o la primera selección."}}]}</script>
+<style>
+  @font-face { font-family: "Oswald"; src: url("../../fonts/oswald-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Playfair"; src: url("../../fonts/playfair-700i.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../../fonts/cp-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  :root {
+    --bg: #0b0a0d; --bg2: #121016; --card: #19161f; --line: #2b2632;
+    --text: #f4efe4; --muted: #a49dac; --dim: #6c6574; --gold: #f0c24b; --gold-2: #ffe08f; --red: #e3344c;
+    --display: "Oswald", "Arial Narrow", Impact, sans-serif; --serif: "Playfair", Georgia, serif;
+    --mono: "Courier Prime", ui-monospace, Menlo, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  ::selection { background: var(--gold); color: #000; }
+  .wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
+  .serif { font-family: var(--serif); font-style: italic; font-weight: 700; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,10,13,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 20px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; }
+  .brand svg { width: 32px; height: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 12px 22px; font: 600 14px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; background: var(--gold); color: #120f08; white-space: nowrap; }
+  .btn:hover { background: var(--gold-2); }
+  .btn-sm { padding: 10px 16px; font-size: 12px; }
+  header { padding: 90px 0 50px; }
+  h1 { font: 600 clamp(40px, 6.4vw, 82px)/.98 var(--display); text-transform: uppercase; margin: 0; max-width: 15ch; }
+  h1 .serif { text-transform: none; color: var(--gold); }
+  .lede { font-size: 21px; color: var(--muted); max-width: 60ch; margin: 26px 0 0; }
+  .meta { margin-top: 22px; font: 14px var(--mono); color: var(--dim); }
+  .meta a { color: var(--muted); }
+  .stats { display: flex; gap: 40px; flex-wrap: wrap; margin-top: 44px; padding-top: 30px; border-top: 1px solid var(--line); }
+  .stats div { font: 14px var(--sans); color: var(--muted); }
+  .stats b { display: block; font: 600 46px/1 var(--display); color: var(--gold); margin-bottom: 6px; }
+  .calc-link { margin: 30px 0 0; }
+  .calc-link a { display: inline-block; border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 12px 20px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .calc-link a:hover { background: var(--gold); color: #120f08; }
+  section { padding: 60px 0; border-top: 1px solid var(--line); }
+  h2 { font: 600 clamp(30px, 4vw, 48px)/1 var(--display); text-transform: uppercase; margin: 0 0 14px; }
+  h2 .serif { text-transform: none; color: var(--gold); }
+  .sub { color: var(--muted); max-width: 64ch; margin: 0 0 30px; }
+  .rules { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; }
+  .rules ol { margin: 0; padding: 0 0 0 22px; color: var(--muted); }
+  .rules li { margin-bottom: 16px; }
+  .rules li b { color: var(--text); font-weight: 600; }
+  .pts { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; align-self: start; }
+  .pts h3 { font: 600 15px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 14px; color: var(--gold); }
+  .pts table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .pts th, .pts td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .pts th { font: 13px var(--mono); color: var(--dim); font-weight: 400; }
+  .pts td + td, .pts th + th { text-align: right; font: 600 22px/1 var(--display); color: var(--gold); }
+  .pts th + th { font: 13px var(--mono); color: var(--dim); }
+  .pts p { margin: 14px 0 0; font-size: 13px; color: var(--dim); }
+  .top { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .top li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 16px 16px; min-height: 130px; }
+  .top svg { width: 34px; height: 34px; display: block; margin-bottom: 10px; }
+  .top b { display: block; font-weight: 600; font-size: 15px; line-height: 1.3; }
+  .top span { font: 13px var(--mono); color: var(--dim); }
+  .tools { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .tabs { display: flex; gap: 6px; background: var(--bg2); border: 1px solid var(--line); border-radius: 999px; padding: 5px; }
+  .tab { border: 0; background: none; color: var(--muted); font: 600 14px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; cursor: pointer; }
+  .tab span { font: 12px var(--mono); opacity: .7; margin-left: 4px; }
+  .tab.on { background: var(--gold); color: #120f08; }
+  .search { flex: 1; min-width: 220px; max-width: 360px; background: var(--bg2); border: 1px solid var(--line); border-radius: 999px; color: var(--text); padding: 12px 18px; font: 16px var(--sans); }
+  .search:focus { outline: none; border-color: var(--gold); }
+  .panel { display: none; }
+  .panel.on { display: block; }
+  table.list { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.list th { text-align: left; font: 13px var(--mono); color: var(--dim); font-weight: 400; padding: 0 12px 10px 0; border-bottom: 1px solid var(--line); }
+  table.list td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.list td:first-child { width: 50%; font-weight: 600; }
+  table.list td:last-child { color: var(--muted); }
+  table.list tr.hide, .intl li.hide { display: none; }
+  .intl { columns: 3 280px; column-gap: 34px; list-style: none; margin: 0; padding: 0; }
+  .intl li { break-inside: avoid; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .intl li span { font: 12px var(--mono); color: var(--dim); }
+  .empty { display: none; color: var(--dim); font: 14px var(--mono); padding: 16px 0; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 40px; display: grid; grid-template-columns: 1.3fr auto; gap: 30px; align-items: center; }
+  .cta h2 { margin-bottom: 10px; }
+  .cta p { margin: 0; color: var(--muted); max-width: 56ch; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; list-style: none; padding: 20px 0; font: 600 19px/1.3 var(--display); text-transform: uppercase; display: flex; justify-content: space-between; gap: 20px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--gold); }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 0 0 22px; color: var(--muted); max-width: 70ch; }
+  .dl { font: 14px var(--mono); color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 34px 0 50px; font-size: 14px; color: var(--dim); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+  footer .by { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--muted); }
+  footer .by img { border-radius: 5px; }
+  @media (max-width: 860px) {
+    .rules, .cta { grid-template-columns: 1fr; }
+    .top { grid-template-columns: repeat(2, 1fr); }
+    table.list td:first-child { width: auto; }
+  }
+  @media (max-width: 520px) {
+    header { padding-top: 60px; }
+    .stats { gap: 26px; }
+    .stats b { font-size: 38px; }
+    .tab { padding: 9px 11px; font-size: 12px; }
+    .cta { padding: 26px; }
+    table.list thead { display: none; }
+    table.list td { display: block; width: auto; padding: 0; border: 0; }
+    table.list tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.list td:last-child { font-size: 14px; margin-top: 4px; }
+  }
+
+  .calc { display: grid; grid-template-columns: 1.25fr .75fr; gap: 28px; align-items: start; }
+  .step { font: 13px var(--mono); color: var(--dim); margin: 0 0 10px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+  .box + .box { margin-top: 18px; }
+  .finder { position: relative; }
+  .finder .search { max-width: none; width: 100%; }
+  .sugg { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 5; list-style: none; margin: 0; padding: 6px; background: var(--bg2); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 40px rgba(0,0,0,.5); max-height: 340px; overflow: auto; display: none; }
+  .sugg.on { display: block; }
+  .sugg li { padding: 10px 12px; border-radius: 9px; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+  .sugg li:hover, .sugg li.act { background: var(--card); }
+  .sugg li span { font: 12px var(--mono); color: var(--dim); white-space: nowrap; }
+  .sugg li.none { cursor: default; color: var(--dim); font: 14px var(--mono); }
+  .picked { list-style: none; margin: 18px 0 0; padding: 0; }
+  .picked li { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line); }
+  .picked li.off { opacity: .45; }
+  .picked b { font-weight: 600; font-size: 15px; display: block; line-height: 1.3; }
+  .picked small { font: 12px var(--mono); color: var(--dim); display: block; margin-top: 4px; }
+  .picked small.gold { color: var(--gold); }
+  .seg { display: flex; background: var(--bg2); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+  .seg button { border: 0; background: none; color: var(--muted); font: 600 12px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 8px 11px; border-radius: 999px; cursor: pointer; }
+  .seg button.on { background: var(--gold); color: #120f08; }
+  .x { border: 0; background: none; color: var(--dim); font-size: 22px; line-height: 1; cursor: pointer; padding: 4px 6px; }
+  .x:hover { color: var(--red); }
+  .hint { color: var(--dim); font: 14px var(--mono); margin: 16px 0 0; }
+  .res { position: sticky; top: 84px; }
+  .verdict { font: 600 40px/1 var(--display); text-transform: uppercase; margin: 4px 0 6px; }
+  .verdict.yes { color: var(--gold); }
+  .why { color: var(--muted); margin: 0 0 20px; font-size: 15px; }
+  .score { display: flex; align-items: baseline; gap: 10px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .score b { font: 600 56px/1 var(--display); color: var(--gold); }
+  .score span { color: var(--muted); font-size: 15px; }
+  .routes { list-style: none; margin: 16px 0 0; padding: 0; }
+  .routes li { margin-bottom: 12px; font-size: 14px; color: var(--muted); }
+  .routes li div { display: flex; justify-content: space-between; gap: 14px; }
+  .routes li div span + span { white-space: nowrap; }
+  .routes li.done { color: var(--text); }
+  .bar { height: 6px; border-radius: 6px; background: var(--bg2); margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--gold); border-radius: 6px; transition: width .3s; }
+  .fine { font-size: 13px; color: var(--dim); margin: 14px 0 0; }
+  .share { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn-ghost { background: none; border: 1px solid var(--line); color: var(--text); }
+  .btn-ghost:hover { background: var(--bg2); border-color: var(--gold); }
+  .lead h3 { font: 600 20px/1.2 var(--display); text-transform: uppercase; margin: 0 0 8px; }
+  .lead p { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+  .lead form { display: grid; gap: 10px; }
+  .lead input[type=email], .lead input[type=text] { width: 100%; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; color: var(--text); padding: 13px 14px; font: 16px var(--sans); }
+  .lead input:focus { outline: none; border-color: var(--gold); }
+  .lead label { font-size: 13px; color: var(--dim); display: block; }
+  .lead label input { margin: 0 6px 0 0; vertical-align: -2px; }
+  .lead .btn { justify-content: center; }
+  .lead label a { color: var(--muted); }
+  .lead .ok { display: none; color: var(--text); }
+  .lead .err { color: var(--red); font-size: 13px; min-height: 1em; margin: 0; }
+  @media (max-width: 860px) { .calc { grid-template-columns: 1fr; } .res { position: static; } .picked li { grid-template-columns: 1fr auto; } .picked .seg { grid-column: 1 / -1; justify-self: start; } .picked .x { grid-row: 1; grid-column: 2; align-self: start; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="54.3" cy="100.6" rx="3.60" ry="9.00" transform="rotate(76.0 54.3 100.6)" fill="#f0c24b"/><ellipse cx="42.0" cy="103.4" rx="3.47" ry="8.69" transform="rotate(90.5 42.0 103.4)" fill="#f0c24b"/><ellipse cx="35.3" cy="92.7" rx="3.35" ry="8.37" transform="rotate(105.0 35.3 92.7)" fill="#f0c24b"/><ellipse cx="23.2" cy="89.3" rx="3.22" ry="8.05" transform="rotate(119.5 23.2 89.3)" fill="#f0c24b"/><ellipse cx="22.5" cy="76.7" rx="3.10" ry="7.74" transform="rotate(134.0 22.5 76.7)" fill="#f0c24b"/><ellipse cx="13.6" cy="67.8" rx="2.97" ry="7.42" transform="rotate(148.5 13.6 67.8)" fill="#f0c24b"/><ellipse cx="19.2" cy="56.4" rx="2.84" ry="7.11" transform="rotate(163.0 19.2 56.4)" fill="#f0c24b"/><ellipse cx="15.7" cy="44.3" rx="2.72" ry="6.79" transform="rotate(177.5 15.7 44.3)" fill="#f0c24b"/><ellipse cx="26.0" cy="37.1" rx="2.59" ry="6.48" transform="rotate(192.0 26.0 37.1)" fill="#f0c24b"/><ellipse cx="28.9" cy="24.8" rx="2.47" ry="6.16" transform="rotate(206.5 28.9 24.8)" fill="#f0c24b"/><ellipse cx="65.7" cy="100.6" rx="3.60" ry="9.00" transform="rotate(-76.0 65.7 100.6)" fill="#f0c24b"/><ellipse cx="78.0" cy="103.4" rx="3.47" ry="8.69" transform="rotate(-90.5 78.0 103.4)" fill="#f0c24b"/><ellipse cx="84.7" cy="92.7" rx="3.35" ry="8.37" transform="rotate(-105.0 84.7 92.7)" fill="#f0c24b"/><ellipse cx="96.8" cy="89.3" rx="3.22" ry="8.05" transform="rotate(-119.5 96.8 89.3)" fill="#f0c24b"/><ellipse cx="97.5" cy="76.7" rx="3.10" ry="7.74" transform="rotate(-134.0 97.5 76.7)" fill="#f0c24b"/><ellipse cx="106.4" cy="67.8" rx="2.97" ry="7.42" transform="rotate(-148.5 106.4 67.8)" fill="#f0c24b"/><ellipse cx="100.8" cy="56.4" rx="2.84" ry="7.11" transform="rotate(-163.0 100.8 56.4)" fill="#f0c24b"/><ellipse cx="104.3" cy="44.3" rx="2.72" ry="6.79" transform="rotate(-177.5 104.3 44.3)" fill="#f0c24b"/><ellipse cx="94.0" cy="37.1" rx="2.59" ry="6.48" transform="rotate(-192.0 94.0 37.1)" fill="#f0c24b"/><ellipse cx="91.1" cy="24.8" rx="2.47" ry="6.16" transform="rotate(-206.5 91.1 24.8)" fill="#f0c24b"/></svg>Laurel</a>
+  <a class="btn btn-sm" href="../#apuntate">Quiero mi ruta</a>
+</div></nav>
+
+<header class="wrap" style="padding-bottom:30px">
+  <h1>¿Puede ir tu corto <span class="serif">a los Goya?</span></h1>
+  <p class="lede">Marca los festivales en los que lo han seleccionado o premiado. Te digo si cumple los requisitos, cuántos puntos suma y qué le falta.</p>
+  <p class="meta">Con el listado y la tabla de puntos de las <a href="https://www.premiosgoya.com/pdfs/bases-de-los-41-premios-goya/" target="_blank" rel="noopener">bases de los 41 Premios Goya</a>. Comprobado el 17 de diciembre de 2026.</p>
+</header>
+
+<section style="border-top:0;padding-top:10px">
+  <div class="wrap calc">
+    <div>
+      <p class="step">1 · Categoría</p>
+      <div class="tabs" role="tablist" id="cats" style="display:inline-flex;margin-bottom:26px">
+        <button type="button" class="tab on" data-c="ficcion" aria-selected="true">Ficción</button>
+        <button type="button" class="tab" data-c="documental" aria-selected="false">Documental</button>
+        <button type="button" class="tab" data-c="animacion" aria-selected="false">Animación</button>
+      </div>
+      <p class="step">2 · Festivales en los que ha estado</p>
+      <div class="box">
+        <div class="finder">
+          <input class="search" id="q" type="search" placeholder="Escribe un festival: Huesca, Alcine, Clermont…" autocomplete="off" aria-label="Buscar festival" aria-controls="sugg">
+          <ul class="sugg" id="sugg" role="listbox"></ul>
+        </div>
+        <ul class="picked" id="picked"></ul>
+        <p class="hint" id="hint">Si un festival no sale en el buscador, no está en el listado y no cuenta para los Goya.</p>
+      </div>
+    </div>
+
+    <aside class="res">
+      <div class="box" aria-live="polite">
+        <p class="step" style="margin:0">Resultado</p>
+        <p class="verdict" id="verdict">Todavía no</p>
+        <p class="why" id="why">Añade los festivales en los que ha estado el corto.</p>
+        <div class="score"><b id="pts">0</b><span>puntos para la clasificación</span></div>
+        <ul class="routes" id="routes"></ul>
+        <p class="fine">Solo cuentan los festivales que empiezan desde el día en que pides la calificación. Luego, la Academia se queda con los 15 cortos con más puntos de cada categoría.</p>
+        <div class="share">
+          <button type="button" class="btn btn-sm btn-ghost" id="share">Compartir resultado</button>
+        </div>
+      </div>
+      <div class="box lead">
+        <h3 id="leadT">¿Qué te falta y en qué orden?</h3>
+        <p>Te mando a qué festivales presentarlo para sumar lo que le falta, con plazos y fechas. Gratis para los 30 primeros cortos.</p>
+        <form id="lf" novalidate>
+          <input type="email" name="email" placeholder="tu@correo.com" required autocomplete="email" aria-label="Correo electrónico">
+          <input type="text" name="titulo" placeholder="Título del corto (opcional)" aria-label="Título del corto">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <label><input type="checkbox" name="consent" required> Acepto que Laurel use mi correo para escribirme sobre mi ruta de festivales. <a href="../../legal.html#privacidad">Privacidad</a></label>
+          <p class="err" id="lfErr"></p>
+          <button class="btn" type="submit">Mándamela →</button>
+        </form>
+        <p class="ok" id="lfOk">Apuntado. Te escribo en unos días desde hola@getslugline.com con la ruta. Si no lo ves, mira en promociones o spam.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Preguntas</h2>
+    <details><summary>¿Cuántos puntos hacen falta para ser finalista en los Goya de cortometraje?</summary><p>No hay una cifra fija. De todos los cortos que cumplen los requisitos, la Academia se queda con los 15 que más puntos suman en cada categoría, así que el corte depende de cada año.</p></details><details><summary>¿Qué cuenta como selección?</summary><p>Que el corto esté en la programación de un festival del listado. En los festivales nacionales tiene que ser en el listado de su categoría: ficción, documental o animación.</p></details><details><summary>¿Cualquier premio de un festival nacional suma?</summary><p>No. En los festivales nacionales solo cuenta el premio que nombra el listado para cada categoría. Un premio del público o una mención, si no es ese, no suma los 3 puntos.</p></details><details><summary>¿Cuentan los festivales en los que estuve antes de pedir la calificación?</summary><p>No. Solo cuentan los festivales que empiezan el día en que se pide la calificación o después, y el certificado de nacionalidad tiene que estar solicitado antes del festival que da el premio o la primera selección.</p></details>
+    <p class="dl" style="margin-top:24px">El listado completo, con buscador: <a href="../goya-2027/">los 215 festivales que cuentan para los Goya</a> · <a href="../oscar/">Festivales que dan acceso a los Óscar</a></p>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© 2026 Laurel · <a href="mailto:hola@getslugline.com">hola@getslugline.com</a> · <a href="../../legal.html#privacidad">Privacidad</a></span>
+  <a class="by" href="../../">Un proyecto de <img src="../../img/icon.png" alt="" width="22" height="22"> Slugline</a>
+</div></footer>
+
+<script>
+(function () {
+  var D = {"pts":{"seleccion_nacional":1,"seleccion_internacional":2,"seleccion_destacado":4,"premio_nacional":3,"premio_internacional":5,"premio_destacado":7},"nac":{"ficcion":[["Abycine - Festival Internacional de Cine de Albacete","Primer Premio Abycine Cortos"],["ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid","Primer Diamante"],["Avilés Acción Film Festival","Premio del Jurado en la Sección Oficial"],["Cerdanya Film Festival","Mejor Cortometraje de Ficción Español"],["Certamen de Cortometrajes de Bujaraloz","Premio al Mejor Cortometraje Nacional de Ficción"],["Certamen Nacional de Creación Audiovisual de Cabra","Premio Certamen Nacional de Creación Audiovisual de Cabra"],["Certamen Internacional de Cortos Ciudad de Soria","Premio al Mejor Cortometraje de Ficción"],["Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”","Primer Premio"],["Cortogenia","Premio al Mejor Cortometraje Nacional"],["Curtas Festival do Imaxinario","Mejor Cortometraje Fantástico Nacional"],["Curtocircuíto. Festival Internacional de Cine","Premio Cosmos a Mejor Película"],["D’A - Festival de Cinema de Barcelona","Premio Un Impulso Colectivo - Cortometrajes"],["Festival de Cans","Mejor Cortometraje de Ficción"],["Festival de Cine de Alicante","Premio al Mejor Cortometraje de Ficción Nacional"],["Festival de Cine de Astorga","Primer Premio"],["Festival de Cine de Comedia de Tarazona y El Moncayo","Premio al Mejor Cortometraje"],["Festival de Cine de l'Alfàs del Pi","Primer Premio Faro de Plata"],["Festival de Cine de La Almunia","Premio Especial del Jurado"],["Festival de Cine de Madrid FCM-PNR","Premio a Mejor Cortometraje de Ficción"],["Festival de Cine de Sant Joan d'Alacant","Ficus de Oro \"Sant Joan d'Alacant\" al Mejor Cortometraje"],["Festival de Cine de Zaragoza","Premio Augusto del Jurado al Mejor Cortometraje Nacional de Ficción"],["Festival de Cine Iberoamericano de Huelva","Colón de Plata al Mejor Cortometraje Nacional"],["Festival de Cine Comprometido de Guadalajara","Primer Premio Picazo al Mejor Cortometraje"],["Festival de Cinema Independent de Barcelona. L ́Alternativa","Premio Film Nacional de l'Alternativa Oficiales"],["Festival de Cortometrajes Cartagena Negra","Premio Cortonetraje Cartagena Negra"],["Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género","Primer Premio"],["Festival de Cortometrajes K-Lidoscopi","Mejor Cortometraje Argumental"],["Festival de Cortometrajes del Masnou - Fascurt","Mejor cortometraje Ficción"],["Festival Europeo de Cortometrajes Villamayor de Cine","Premio Globalcaja-Jesús Guzmán, del Jurado al Mejor Cortometraje de Ficción"],["Festival de Málaga. Cine en Español","Biznaga de Plata al Mejor Cortometraje de Ficción"],["Festival Ibérico de Cinema de Badajoz","Premio al Mejor Cortometraje"],["Festival Internacional de Cine de Almagro","Mejor Cortometraje Nacional"],["Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"","Premio al Mejor Cortometraje Nacional"],["Festival Internacional de Cine de Bueu (FICBUEU)","Primer Premio"],["Festival Internacional de Cine de Gáldar","Premio FIC Gáldar al Mejor Cortometraje Español"],["Festival Internacional de Cine de Huesca","Primer premio \"Danzante Iberoamericano\" del Concurso Iberoamericano de Cortometrajes"],["Festival Internacional de Cine de Lanzarote","Premio al Mejor Cortometraje Nacional de Ficción"],["Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR","Premio Pilar al Mejor Cortometraje"],["Festival Internacional de Cine de Sax","Premio al Mejor Cortometraje de Ficción"],["Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI","Gran Premio del Cine Español"],["Festival Internacional de Cine Independiente de Elche","Premio Fundación Mediterráneo al Cortometraje de Ficción"],["Festival Internacional de Cine y Derechos Humanos de València. Humans Fest","Premio a Mejor Cortometraje Internacional de Ficción"],["Festival Internacional de Cortometrajes de Aguilar de Campoo","Premio Galleta Gullón de Oro al Mejor Cortometraje del Festival"],["Festival Internacional de Cortometrajes de Torrelavega","Premio al Mejor Cortometraje"],["Festival Internacional de Cortos y Videoclips Caostica","Premio Mejor Cortometraje Español"],["Festival Jóvenes Realizadores - Granada Film Fest","Premio Ciudad de Granada al Mejor Cortometraje Español"],["Festival Plasencia Encorto","Primer Premio Plasencia Encorto"],["FICVI (Festival Internacional de Curtmetratges de Vila-Seca)","Premio al Mejor Cortometraje Nacional de Ficción"],["Filmets. Badalona Film Festival","Venus de Badalona a Mejor Producción de España"],["Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones","Premio del Jurado Oficial al Mejor Corto Nacional"],["Ibicine. Festival de Cine de Ibiza - Premios Astarté","Premio Astarté a Mejor Cortometraje de Ficción"],["Ibizacinefest","Mejor Cortometraje Nacional"],["Intersección. Festival de Arte Audiovisual Contemporáneo","Premio del Jurado al Cortometraje Español"],["Korterraza","Premio “Álex Angulo” Saria al Mejor Cortometraje de la Selección Oficial"],["QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid","Premio al Mejor Cortometraje Nacional"],["Maniatic. Festival Internacional de Cine Fantástico de Valencia","Premio al Mejor Cortometraje Nacional"],["MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona","Premio Videolab al Mejor Cortometraje de Producción Española"],["Mequinenza International Film Festival (MIFF)","Mejor Cortometraje de la Sección de Ficción"],["Mostra de Curtas Vila de Noia","Premio al Mejor Cortometraje"],["Mostra Curts de Moscatell","Premio Temática Libre"],["Muestra de Cine Internacional de Palencia","Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"],["NIFF. Navarra International Film Festival","Premio NIFF de Oro al Mejor Cortometraje de Ficción"],["Notodofilmfest","Gran Premio a la Mejor Película"],["Octubre Corto. Festival de Cine de Arnedo en La Rioja","Premio \"Aborigen\" al Mejor Cortometraje de Ficción"],["Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina","Premio a Mejor Película Nacional"],["Semana de Cine de Medina del Campo","Premio Especial del Jurado “Roel de Oro”"],["Skyline Benidorm Film Festival","Premio Mejor Cortometraje Nacional Ficción"],["Semana del Cortometraje de la Comunidad de Madrid","Premio al Mejor Cortometraje de la Semana del Corto"],["Seminci. Semana Internacional de Cine de Valladolid","Premio “La Noche del Corto Español”"],["Tiempo Sur Festival","Premio Tiempo Sur al Mejor Cortometraje Nacional de Ficción"]],"documental":[["Abycine - Festival Internacional de Cine de Albacete","Primer Premio Abycine Cortos"],["Alcances. Festival de Cine Documental","Premio Caracola-Alcances al Mejor Cortometraje Documental"],["ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid","Primer Diamante"],["Avilés Acción Film Festival","Premio del Jurado en la Sección Documental"],["Cerdanya Film Festival","Mejor Cortometraje Documental Español"],["Certamen Internacional de Cortos Ciudad de Soria","Premio al Mejor Cortometraje Documental"],["Certamen Nacional de Creación Audiovisual de Cabra","Premio Certamen Nacional de Creación Audiovisual de Cabra"],["Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”","Primer Premio"],["Cortogenia","Premio al Mejor Cortometraje Nacional"],["Curtocircuíto. Festival Internacional de Cine","Premio Cosmos a Mejor Película"],["D’A - Festival de Cinema de Barcelona","Premio Un Impulso Colectivo - Cortometrajes"],["DocsBarcelona. Festival Internacional de Cine Documental de Barcelona","Premio Docs al Mejor Cortometraje"],["DocumentaMadrid - Festival Internacional de Documentales de Madrid","Premio del Jurado a la Mejor Película de la competición nacional"],["Festival de Cans","Mellor Curtametraxe de Non Ficción (Sección Furacáns)"],["Festival de Cortometrajes K-Lidoscopi","Mejor Cortometraje Documental"],["Festival de Cine de Alicante","Premio al Mejor Cortometraje Nacional Documental"],["Festival de Cine de Madrid FCM-PNR","Premio a Mejor Cortometraje Documental"],["Festival de Cine de Sant Joan d'Alacant","Ficus de Oro \"Sant Joan d'Alacant\" al Mejor Cortometraje"],["Festival de Cine Iberoamericano de Huelva","Colón de Plata al Mejor Cortometraje Nacional"],["Festival de Cine de La Almunia","Premio al Mejor Cortometraje Documental"],["Festival de Cine Comprometido de Guadalajara","Primer Premio Picazo al Mejor Cortometraje"],["Festival de Cinema Independent de Barcelona. L ́Alternativa","Premio Film Nacional de l'Alternativa Oficiales"],["Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género","Primer Premio"],["Festival Europeo de Cortometrajes Villamayor de Cine","Premio del Jurado al Mejor Cortometraje Documental"],["Festival de Málaga. Cine en Español","Biznaga de Plata al Mejor Cortometraje Documental"],["Festival In-Edit Barcelona","Premio In-Edit al Mejor Cortometraje Documental Musical Nacional"],["Festival Internacional de Cine de Almagro","Mejor Cortometraje Nacional"],["Festival Internacional de Cine de Bueu (FICBUEU)","Primer Premio"],["Festival Internacional de Cine de Gáldar","Premio FIC Gáldar al Mejor cortometraje Español"],["Festival Internacional de Cine de Huesca","Primer Premio Danzante Documental"],["Festival Internacional de Cine de Lanzarote","Premio al Mejor Cortometraje Documental"],["Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR","Premio Pilar al Mejor Cortometraje"],["Festival Internacional de Cine de Sax","Premio al Mejor Cortometraje Documental"],["Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI","Gran Premio del Cine Español"],["Festival Internacional de Cine Independiente de Elche","Premio Fundación Mediterráneo al Cortometraje Documental"],["Festival Internacional de Cine y Derechos Humanos de València. Humans Fest","Premio a Mejor Cortometraje Internacional Documental"],["Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"","Premio al Mejor Cortometraje Nacional"],["Festival Internacional de Cortometrajes de Aguilar de Campoo","Premio Galleta Gullón de Oro al mejor Cortometraje del Festival"],["Festival Internacional de Cortometrajes de Torrelavega","Premio al Mejor Cortometraje"],["Festival Internacional MiradasDoc","Premio al Mejor Documental Español"],["Festival Jóvenes Realizadores - Granada Film Fest","Premio Ciudad de Granada al Mejor Cortometraje Español"],["FICVI (Festival Internacional de Curtmetratges de Vila-Seca)","Premio al Mejor Cortometraje Nacional Documental"],["Filmets. Badalona Film Festival","Venus de Badalona a Mejor Producción de España"],["Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones","Premio del Jurado Oficial al Mejor Corto Nacional"],["Ibicine. Festival de Cine de Ibiza - Premios Astarté","Premio Astarté a Mejor Cortometraje Documental"],["Ibizacinefest","Mejor Cortometraje Nacional"],["Intersección. Festival de Arte Audiovisual Contemporáneo","Premio del Jurado al Cortometraje Español"],["QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid","Premio al Mejor Cortometraje Nacional"],["Maniatic. Festival Internacional de Cine Fantástico de Valencia","Premio al Mejor Cortometraje Nacional"],["MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona","Premio Videolab al Mejor Cortometraje de Producción Española"],["Mequinenza International Film Festival (MIFF)","Mejor Cortometraje de la sección de Documental"],["Mostra Curts de Moscatell","Premio Temática Libre"],["Muestra de Cine Internacional de Palencia","Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"],["NIFF. Navarra International Film Festival","Premio NIFF de Oro al Mejor Cortometraje Documental"],["Notodofilmfest","Premio al Mejor Corto Documental"],["Octubre Corto. Festival de Cine de Arnedo en La Rioja","Premio \"Aborigen\" al Mejor Cortometraje Documental"],["Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina","Premio a Mejor Película Nacional"],["Semana de Cine de Medina del Campo","Premio del Jurado al Mejor Cortometraje Documental"],["Semana del Cortometraje de la Comunidad de Madrid","Premio al Mejor Cortometraje de la Semana del Corto"],["Skyline Benidorm Film Festival","Premio Mejor Cortometraje Nacional Documental"],["Tiempo Sur Festival","Premio Tiempo Sur al Mejor Cortometraje Documental"]],"animacion":[["Abycine - Festival Internacional de Cine de Albacete","Primer Premio Abycine Cortos"],["Alcances. Festival de Cine Documental","Premio Caracola - Alcances al Mejor Cortometraje Documental"],["ALCINE. Festival de cine de Alcalá de Henares/Comunidad de Madrid","Primer Diamante"],["Animayo","Gran Premio del Jurado"],["Avilés Acción Film Festival","Premio del Jurado en la Sección Oficial"],["Cerdanya Film Festival","Mejor Cortometraje de Animación Español"],["Certamen de Cortometrajes de Bujaraloz","Premio al Mejor Cortometraje Nacional de Animación"],["Certamen Nacional de Creación Audiovisual de Cabra","Premio Antonio Espinar al Mejor Cortometraje de Animación"],["Certamen Internacional de Cortos Ciudad de Soria","Premio al Mejor Cortometraje Nacional"],["Concurso Iberoamericano de Cortometrajes “Versión Española / SGAE”","Primer Premio"],["Cortogenia","Premio al Mejor Cortometraje Nacional"],["Curtocircuíto. Festival Internacional de Cine","Premio Cosmos a Mejor Película"],["D’A - Festival de Cinema de Barcelona","Premio Un Impulso Colectivo - Cortometrajes"],["DocumentaMadrid - Festival Internacional de Documentales de Madrid","Premio del Jurado a la Mejor Película de la competición nacional"],["Festival de Cans","Mellor Curtametraxe de Animación"],["Festival de Cine de Alicante","Premio al Mejor Cortometraje de Animación Nacional"],["Festival de Cine de Comedia de Tarazona y El Moncayo","Premio al Mejor Cortometraje"],["Festival de Cine de La Almunia","Premio al Mejor Cortometraje de Animación"],["Festival de Cine de Madrid FCM-PNR","Premio a Mejor Cortometraje de Ficción"],["Festival de Cine de Sant Joan d'Alacant","Ficus de Oro \"Sant Joan d'Alacant\""],["Festival de Cine de Zaragoza","Augusto del Jurado al Mejor Cortometraje Internacional de Animación"],["Festival de Cine Iberoamericano de Huelva","Colón de Plata al Mejor Cortometraje Nacional"],["Festival de Cine Comprometido de Guadalajara","Primer Premio Picazo al Mejor Cortometraje"],["Festival de Cinema Independent de Barcelona. L ́Alternativa","Premio Film Nacional de l'Alternativa Oficiales"],["Festival de Cortometrajes de la Diputación de Jaén contra la Violencia de Género","Primer Premio"],["Festival de Cortometrajes del Masnou - Fascurt","Mejor cortometraje Animación"],["Festival de Cortometrajes K-Lidoscopi","Mejor Cortometraje de Animación"],["Festival de Málaga. Cine en Español","Biznaga de Plata al Mejor Cortometraje Animazine"],["Festival Ibérico de Cinema de Badajoz","Premio al Mejor Cortometraje"],["Festival Internacional de Cine de Almagro","Mejor Cortometraje Nacional"],["Festival Internacional de Cine de Almería. Certamen Internacional de Cortometrajes \"Almería en Corto\"","Premio al Mejor Cortometraje Nacional"],["Festival Internacional de Cine de Bueu (FICBUEU)","Primer Premio"],["Festival Internacional de Cine de Gáldar","Premio FIC Gáldar al Mejor Cortometraje Español"],["Festival Internacional de Cine de Huesca","Primer Premio \"Danzante Iberoamericano\" del Concurso Iberoamericano de Cortometrajes"],["Festival Internacional de Cine de Lanzarote","Premio al Mejor Cortometraje Nacional de Ficción"],["Festival Internacional de Cine de Pilar de la Horadada. CORTOPILAR","Premio Pilar al Mejor Cortometraje"],["Festival Internacional de Cine de Sax","Premio al Mejor Cortometraje de Animación"],["Festival Internacional de Cine Documental y Cortometraje de Bilbao. ZINEBI","Premio Mikeldi al Mejor Cortometraje de Animación"],["Festival Internacional de Cine Independiente de Elche","Premio al Mejor Cortometraje de Animación"],["Festival Internacional de Cortometrajes de Aguilar de Campoo","Premio Galleta Gullón de Oro al Mejor Cortometraje de Animación"],["Festival Internacional de Cortometrajes de Torrelavega","Premio al Mejor Cortometraje de Animación"],["Festival Internacional de Cortos y Videoclips Caostica","Premio Mejor Cortometraje Español"],["Festival Internacional MiradasDoc","Premio al Mejor Documental Español"],["Festival Jóvenes Realizadores - Granada Film Fest","Premio Ciudad de Granada al Mejor Cortometraje Español"],["Festival Plasencia Encorto","Premio al Mejor Cortometraje de Animación"],["FICVI (Festival Internacional de Curtmetratges de Vila-Seca)","Premio al mejor cortometraje nacional de animación"],["Filmets. Badalona Film Festival","Venus de Badalona a Mejor Producción de España"],["Galapán Film Festival. Festival Internacional de Cortometrajes de Santiago - Pontones","Premio del Jurado Oficial al Mejor Corto Nacional"],["Ibicine. Festival de Cine de Ibiza - Premios Astarté","Premio Astarté a Mejor Cortometraje de Ficción"],["Ibizacinefest","Mejor cortometraje nacional"],["Intersección. Festival de Arte Audiovisual Contemporáneo","Premio del Jurado al Cortometraje Español"],["Korterraza","Premio “Álex Angulo” Saria al mejor cortometraje de la Selección Oficial"],["QueerCineMad. Festival Internacional de Cine LGBTIAQ+ de Madrid","Premio al Mejor Cortometraje Nacional"],["Maniatic. Festival Internacional de Cine Fantástico de Valencia","Premio al Mejor Cortometraje Nacional"],["MECAL. Festival Internacional de Cortometrajes y Animación de Barcelona","Gran Premio Animación"],["Mequinenza International Film Festival (MIFF)","Mejor Cortometraje de la sección de Animación"],["Mostra de Curtas Vila de Noia","Premio al Mejor Cortometraje"],["Mostra Curts de Moscatell","Premio Temática Libre"],["Muestra de Cine Internacional de Palencia","Premio del Jurado “Milagros Alcalde” al Mejor Cortometraje"],["NIFF. Navarra International Film Festival","NIFF de Oro al Mejor Cortometraje de Animación"],["Notodofilmfest","Premio Animación"],["Octubre Corto. Festival de Cine de Arnedo en La Rioja","Premio Aborigen al Mejor Cortometraje de Animación"],["Premios Pávez. Festival Nacional de Cortometrajes de Talavera de la Reina","Premio a Mejor Película de Animación"],["Semana de Cine de Medina del Campo","Premio del Jurado al Mejor Cortometraje de Animación"],["Skyline Benidorm Film Festival","Premio al Mejor Cortometraje Nacional de Animación"],["Semana del Cortometraje de la Comunidad de Madrid","Premio al Mejor Cortometraje de la Semana del Corto"],["Seminci. Semana Internacional de Cine de Valladolid","Premio “La Noche del Corto Español”"]]},"int":[["AFI Fest + AFI Docs","EEUU",0],["Anifilm – International Festival of Animated Films","República Checa",0],["Anima, the Brussels Animation Film Festival","Bélgica",0],["Anima Mundi","Brasil",0],["Animafest Zagreb. World Festival of Animated Film","Croacia",0],["Animation Dingle","Irlanda",0],["Animator International Animated Film Festival","Polonia",0],["Anim’Est. International Animation Film Festival","Rumanía",0],["Ann Arbor Film Festival","EEUU",0],["Annecy International Animation Film Festival","Francia",1],["Aspen ShortFest","EEUU",0],["Athens International Film and Video Festival","EEUU",0],["Atlanta Film Festival","EEUU",0],["Austin Film Festival","EEUU",0],["BAFICI. Buenos Aires International Film Festival","Argentina",0],["Bengaluru International Short Film Festival","India",0],["Berlin International Film Festival","Alemania",1],["Bermuda International Film Festival","Bermudas",0],["Big Sky Documentary Film Festival","EEUU",0],["BFI Flare Film Festival","Reino Unido",0],["Bogotá Short Film Festival – Bogoshorts","Colombia",0],["Brussels Short Film Festival","Bélgica",0],["Busan International Short Film Festival","Corea del Sur",0],["Cairo International Film Festival","Egipto",1],["Calgary International Film Festival","Canadá",0],["Camden International Film Festival","EEUU",0],["Camera Image","Polonia",0],["Cannes International Film Festival","Francia",1],["Cartagena International Film Festival","Colombia",0],["Chicago Internacional Children’s Film Festival","EEUU",0],["Chicago International Film Festival","EEUU",0],["Chilemonos International Animation Festival","Chile",0],["Cinamina International Animated Film Festival","Portugal",0],["Cinequest Film Festival","EEUU",0],["Clermont-Ferrand International Short Film Festival","Francia",1],["Cleveland International Film Festival","EEUU",0],["Cork Film Festival","Irlanda",0],["Curtas Vila do Conde","Portugal",0],["Doc NYC","EEUU",0],["DocAviv. Tel Aviv International Documentary Film Festival","Israel",0],["Doclisboa International Film Festival","Portugal",0],["Documentary Edge Festival","Nueva Zelanda",0],["Durban International Film Festival","Sudáfrica",0],["Edinburgh International Film Festival","Reino Unido",0],["Edmonton International Film Festival","Canadá",0],["Encounters Short Film Festival","Reino Unido",0],["Festival Cinematográfico Internacional del Uruguay","Uruguay",0],["Festival de Cine Global de Santo Domingo","República Dominicana",0],["Festival Internacional de Cine de Gijón","España",0],["Festival Internacional de Cine de Lebú","Chile",0],["Festival Internacional de Cine de Valencia – Cinema Jove","España",0],["Festival Internacional de Cine Documental \"Encuentros del Otro Cine\"","Ecuador",0],["Festival Internacional de Cine Fantástico de Sitges","España",0],["Festival Internacional de Cortometrajes Cine a la Calle (FICICA)","Colombia",0],["Festival Internacional de Curtas de São Paulo - Curta Kinoforum","Brasil",0],["FlickerFest International Short Film Festival","Australia",0],["Florida Film Festival","EEUU",0],["Foyle Film Festival","Irlanda",0],["Full Frame Documentary Film Festival","EEUU",0],["Galway Film Fleadh","Irlanda",0],["Gent Film Fest","Bélgica",0],["Go Short International Short Film Festival Nijmegen","Países Bajos",0],["Guadalajara International Film Festival","México",0],["Guanajuato International Film Festival","México",0],["Hamptons International Film Festiva","EEUU",0],["Heartland Film Festival","EEUU",0],["Hollyshorts Film Festival","EEUU",0],["Hong Kong International Film Festival","Hong Kong",0],["Hot Docs Canadian International Documentary Film Festival","Canadá",1],["Hot Springs Documentary Film Festival","EEUU",0],["IN THE PALACE International Short Film Festival","Bulgaria",0],["Interfilm. Berlin International Short Film Festival","Alemania",0],["International Documentary Filmfestival Amsterdam - IDFA","Países Bajos",1],["International Short Film Festival in Drama","Grecia",0],["ITFF – International TrickFilm Festival","Alemania",0],["It's All True - International Documentary Film Festival","Brasil",0],["Izmir International Short Film Festival","Turquía",0],["Jihlava International Documentary Film Festival","República Checa",0],["Kerala International Documentary and Short Film Festival","India",0],["Krakow Film Festival","Polonia",0],["Leeds International Film Festival","Reino Unido",0],["Leipzig Internation Festival for Documentary and Animated Film","Alemania",0],["Leuven International Short Film Festival","Bélgica",0],["Locarno International Film Festival","Suiza",1],["Los Angeles Shorts Fest","EEUU",0],["Melbourne International Film Festival","Australia",0],["Miami Film Festival. MFF","EEUU",0],["Montreal Festival du Nouveau Cinema","Canadá",0],["Nashville Film Festival","EEUU",0],["New Directors / New Films Festival","EEUU",0],["New Hampshire Film Festival","EEUU",0],["New Orleans Film Festival","EEUU",0],["New York International Children's Film Festival","EEUU",0],["Norwegian Short Film Festival","Noruega",0],["Oberhausen International Short Film Festival","Alemania",0],["Odense International Short Film Festival","Dinamarca",0],["Ottawa International Animation Film Festival","Canadá",0],["Out on film. Atlanta’s International LGBTQ Film Festival","EEUU",0],["Outfest Los Angeles","EEUU",0],["Palm Springs International Short Fest","EEUU",0],["PÖFF. Tallinn Black Nights Film Festival","Estonia",1],["Premios de la Academia de Hollywood – Premios Oscar","EEUU",1],["Punto de vista. Festival Internacional del Cine Documental de Navarra","España",0],["Quinzaine des Réalisateurs","Francia",0],["Raindance Film Festival","Reino Unido",0],["Regard – Saguenay International Film Festival","Canadá",0],["Rhode Island International Film Festival","EEUU",0],["Rio de Janeiro International Short Film Festival","Brasil",0],["Riverrun International Film Festival","EEUU",0],["Rotterdam International Film Festival","Países Bajos",0],["San Francisco International Film Festival","EEUU",0],["Santa Barbara International Film Festival","EEUU",0],["Sapporo International Short Film Festival & Market","Japón",0],["Sarajevo Film Festival","Bosnia-Herzegovina",0],["Seattle International Film Festival","EEUU",0],["Sebastopol Documentary Film Festival","EEUU",0],["Semaine de la Critique du Festival de Cannes","Francia",1],["Seminci. Semana Internacional de Cine de Valladolid (Sección oficial y Tiempo de historia)","España",0],["Shanghai International Film Festival","China",1],["Sheffield Doc / Fest","Reino Unido",0],["Shorts Shorts Film Festival","Japón",0],["Show me Shorts Film Festival","Nueva Zelanda",0],["Slamdance","EEUU",0],["South by Southwest","EEUU",0],["St. Louis International Film Festival","EEUU",0],["Sundance Film Festival","EEUU",1],["Tampere Film Festival Finlandia","Finlandia",0],["Tehran International Short Film Festival","Irán",0],["TIFF. Toronto International Film Festival","Canadá",1],["Tirana International Film Festival","Albania",0],["Traverse City Film Festival","EEUU",0],["Tribeca Film Festival","EEUU",0],["Uppsala International Short Film Festival","Suecia",0],["Urban World Film Festival","EEUU",0],["Venice International Film Festival","Italia",1],["Vienna Shorts","Austria",0],["Visions du Réel","Suiza",0],["Warsaw Film Festival","Polonia",1],["Winterthur International Short Film Festival","Suiza",0]]};
+  var NEED = {
+    ficcion: { nac: 7, int: 3, dest: 1 },
+    documental: { nac: 3, int: 1 },
+    animacion: { any: 1 }
+  };
+  var CAT_NAME = { ficcion: "ficción", documental: "documental", animacion: "animación" };
+  var cat = "ficcion", picked = [];   // picked: { k: "n"|"i", name, prize: 0|1 }
+  var $ = function (s) { return document.querySelector(s); };
+  function track(name) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {} }
+  function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  // Every festival once, for the search: national names from all three lists.
+  var NAT = {};
+  Object.keys(D.nac).forEach(function (c) { D.nac[c].forEach(function (f) { (NAT[f[0]] = NAT[f[0]] || {})[c] = f[1]; }); });
+  var INT = {};
+  D.int.forEach(function (f) { INT[f[0]] = { pais: f[1], dest: f[2] }; });
+  var ALL = Object.keys(NAT).map(function (n) { return { k: "n", name: n, s: norm(n) }; })
+    .concat(Object.keys(INT).map(function (n) { return { k: "i", name: n, s: norm(n + " " + INT[n].pais) }; }));
+
+  function counts() {
+    var r = { nac: 0, nacP: 0, int: 0, intP: 0, dest: 0, destP: 0, off: 0 };
+    picked.forEach(function (p) {
+      if (p.k === "n") {
+        if (!(NAT[p.name] || {})[cat]) { r.off++; return; }
+        r.nac++; if (p.prize) r.nacP++;
+      } else if (INT[p.name].dest) { r.dest++; if (p.prize) r.destP++; }
+      else { r.int++; if (p.prize) r.intP++; }
+    });
+    r.pts = r.nac * D.pts.seleccion_nacional + r.nacP * D.pts.premio_nacional
+      + r.int * D.pts.seleccion_internacional + r.intP * D.pts.premio_internacional
+      + r.dest * D.pts.seleccion_destacado + r.destP * D.pts.premio_destacado;
+    return r;
+  }
+
+  function routes(r) {
+    var intl = r.int + r.dest, out = [];
+    out.push({ t: "Un premio de los del listado en un festival nacional", have: r.nacP, need: 1, prize: 1, one: "un premio de los del listado en un festival nacional" });
+    if (cat === "ficcion") {
+      out.push({ t: "Selecciones nacionales", have: r.nac, need: 7, one: "1 selección nacional más", many: "selecciones nacionales más" });
+      out.push({ t: "Selecciones internacionales", have: intl, need: 3, one: "1 selección internacional más", many: "selecciones internacionales más" });
+      out.push({ t: "Selección en un internacional destacado", have: r.dest, need: 1, one: "una selección en un internacional destacado" });
+    } else if (cat === "documental") {
+      out.push({ t: "Selecciones nacionales", have: r.nac, need: 3, one: "1 selección nacional más", many: "selecciones nacionales más" });
+      out.push({ t: "Selección internacional", have: intl, need: 1, one: "una selección internacional" });
+    } else {
+      out.push({ t: "Una selección en cualquier festival del listado", have: r.nac + intl, need: 1, one: "una selección en cualquier festival del listado" });
+    }
+    return out;
+  }
+
+  function render() {
+    var r = counts(), rs = routes(r);
+    var ok = rs.some(function (x) { return x.have >= x.need; });
+    $("#pts").textContent = r.pts;
+    var v = $("#verdict");
+    v.textContent = ok ? "Cumple" : "Todavía no";
+    v.className = "verdict" + (ok ? " yes" : "");
+    // Selections are easier to get than a jury prize, so on a tie they go first.
+    var near = rs.filter(function (x) { return x.have < x.need; })
+      .sort(function (a, b) { return (a.need - a.have + (a.prize ? .5 : 0)) - (b.need - b.have + (b.prize ? .5 : 0)); }).slice(0, 2);
+    if (!picked.length) $("#why").textContent = "Añade los festivales en los que ha estado el corto.";
+    else if (ok) $("#why").textContent = "Tu corto de " + CAT_NAME[cat] + " cumple los requisitos para inscribirse. Ahora cuentan los puntos: cuantos más sume, más cerca de los 15 finalistas.";
+    else {
+      var miss = near.map(function (x) { var left = x.need - x.have; return left === 1 ? x.one : left + " " + x.many; });
+      $("#why").textContent = "Para cumplir los requisitos te falta " + miss.join(" o ") + ".";
+    }
+    $("#routes").innerHTML = rs.map(function (x) {
+      var pct = Math.min(100, Math.round(100 * x.have / x.need));
+      return '<li class="' + (x.have >= x.need ? "done" : "") + '"><div><span>' + esc(x.t) + '</span><span>' + Math.min(x.have, x.need) + " de " + x.need + '</span></div><div class="bar"><i style="width:' + pct + '%"></i></div></li>';
+    }).join("");
+    $("#picked").innerHTML = picked.map(function (p, i) {
+      var tag, prizeNote = "", off = false;
+      if (p.k === "n") {
+        var pr = (NAT[p.name] || {})[cat];
+        if (!pr) { off = true; tag = "Nacional · no está en el listado de " + CAT_NAME[cat]; }
+        else { tag = "Nacional"; prizeNote = p.prize ? '<small class="gold">Cuenta si es el «' + esc(pr) + '»</small>' : ""; }
+      } else tag = (INT[p.name].dest ? "Internacional destacado · " : "Internacional · ") + INT[p.name].pais;
+      return '<li class="' + (off ? "off" : "") + '"><div><b>' + esc(p.name) + '</b><small>' + esc(tag) + '</small>' + prizeNote + '</div>'
+        + '<div class="seg" role="group" aria-label="Resultado en ' + esc(p.name) + '"><button type="button" data-i="' + i + '" data-p="0" class="' + (p.prize ? "" : "on") + '">Seleccionado</button><button type="button" data-i="' + i + '" data-p="1" class="' + (p.prize ? "on" : "") + '">Premiado</button></div>'
+        + '<button type="button" class="x" data-x="' + i + '" aria-label="Quitar ' + esc(p.name) + '">×</button></li>';
+    }).join("");
+    $("#hint").style.display = picked.length ? "none" : "block";
+    $("#leadT").textContent = !picked.length ? "¿Qué te falta y en qué orden?" : ok ? "Ahora, a sumar puntos." : "Te falta poco. ¿Por dónde sigo?";
+    saveHash();
+  }
+
+  // Search
+  var q = $("#q"), sugg = $("#sugg"), act = -1, shown = [];
+  function showSugg() {
+    var s = norm(q.value.trim());
+    if (!s) { sugg.classList.remove("on"); return; }
+    var have = {}; picked.forEach(function (p) { have[p.k + p.name] = 1; });
+    shown = ALL.filter(function (f) { return f.s.indexOf(s) > -1 && !have[f.k + f.name]; })
+      .sort(function (a, b) { return (a.s.indexOf(s) === 0 ? 0 : 1) - (b.s.indexOf(s) === 0 ? 0 : 1); }).slice(0, 8);
+    act = shown.length ? 0 : -1;
+    sugg.innerHTML = shown.length ? shown.map(function (f, i) {
+      var where = f.k === "n" ? "Nacional" : (INT[f.name].dest ? "Destacado · " : "") + INT[f.name].pais;
+      return '<li role="option" data-s="' + i + '" class="' + (i === act ? "act" : "") + '">' + esc(f.name) + '<span>' + esc(where) + '</span></li>';
+    }).join("") : '<li class="none">No está en el listado de los Goya.</li>';
+    sugg.classList.add("on");
+  }
+  function add(i) {
+    var f = shown[i]; if (!f) return;
+    picked.push({ k: f.k, name: f.name, prize: 0 });
+    q.value = ""; sugg.classList.remove("on"); q.focus();
+    if (picked.length === 1) track("calc-goya-usa");
+    render();
+  }
+  q.addEventListener("input", showSugg);
+  q.addEventListener("focus", showSugg);
+  q.addEventListener("keydown", function (e) {
+    if (!sugg.classList.contains("on") || !shown.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault(); act = (act + (e.key === "ArrowDown" ? 1 : shown.length - 1)) % shown.length;
+      [].forEach.call(sugg.children, function (li, j) { li.classList.toggle("act", j === act); });
+    } else if (e.key === "Enter") { e.preventDefault(); add(act); }
+    else if (e.key === "Escape") sugg.classList.remove("on");
+  });
+  sugg.addEventListener("mousedown", function (e) { var li = e.target.closest("li[data-s]"); if (li) { e.preventDefault(); add(+li.dataset.s); } });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".finder")) sugg.classList.remove("on"); });
+
+  $("#picked").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.x !== undefined) picked.splice(+b.dataset.x, 1);
+    else picked[+b.dataset.i].prize = +b.dataset.p;
+    render();
+  });
+  [].forEach.call(document.querySelectorAll("#cats .tab"), function (t) {
+    t.addEventListener("click", function () {
+      cat = t.dataset.c;
+      [].forEach.call(document.querySelectorAll("#cats .tab"), function (x) { x.classList.toggle("on", x === t); x.setAttribute("aria-selected", x === t); });
+      render();
+    });
+  });
+
+  // The result lives in the link, so it can be sent to the rest of the team.
+  var NAMES = Object.keys(NAT), INAMES = Object.keys(INT);
+  function saveHash() {
+    var s = picked.map(function (p) { return p.k + (p.k === "n" ? NAMES : INAMES).indexOf(p.name) + (p.prize ? "p" : ""); }).join(".");
+    history.replaceState(null, "", picked.length || cat !== "ficcion" ? "#" + cat + (s ? "/" + s : "") : location.pathname);
+  }
+  function loadHash() {
+    var m = /^#(ficcion|documental|animacion)(?:\/(.*))?$/.exec(location.hash); if (!m) return;
+    cat = m[1];
+    [].forEach.call(document.querySelectorAll("#cats .tab"), function (x) { x.classList.toggle("on", x.dataset.c === cat); x.setAttribute("aria-selected", x.dataset.c === cat); });
+    (m[2] || "").split(".").forEach(function (t) {
+      var mm = /^([ni])(\d+)(p?)$/.exec(t); if (!mm) return;
+      var name = (mm[1] === "n" ? NAMES : INAMES)[+mm[2]];
+      if (name) picked.push({ k: mm[1], name: name, prize: mm[3] ? 1 : 0 });
+    });
+    if (picked.length) track("calc-goya-enlace");
+  }
+  $("#share").addEventListener("click", function () {
+    var r = counts(), text = "Mi corto suma " + r.pts + " puntos para los Goya. Haz la cuenta con el tuyo:";
+    track("calc-goya-comparte");
+    if (navigator.share) { navigator.share({ title: "¿Puede ir tu corto a los Goya?", text: text, url: location.href }).catch(function () {}); return; }
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText(location.href) : Promise.reject()).then(function () { b.textContent = "Enlace copiado"; }, function () { prompt("Copia el enlace:", location.href); });
+    setTimeout(function () { b.textContent = "Compartir resultado"; }, 2500);
+  });
+
+  // Lead form: same inbox as the waitlist. FormSubmit can take over a minute to
+  // answer, so the thank-you shows at 3 s and the request carries on with keepalive.
+  var form = $("#lf");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = form.email.value.trim();
+    if (form._honey.value) return;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { $("#lfErr").textContent = "Revisa el correo."; return; }
+    if (!form.consent.checked) { $("#lfErr").textContent = "Marca la casilla para que pueda escribirte."; return; }
+    $("#lfErr").textContent = "";
+    var r = counts(), ok = routes(r).some(function (x) { return x.have >= x.need; });
+    var fests = picked.map(function (p) { return p.name + (p.prize ? " (premio)" : ""); }).join("; ");
+    var data = { email: email, titulo: form.titulo.value.trim(), origen: "calculadora Goya", categoria: CAT_NAME[cat],
+      puntos: r.pts, cumple: ok ? "sí" : "no", festivales: fests || "(ninguno)", enlace: location.href,
+      _subject: "Laurel: calculadora Goya, nueva persona", _template: "table", _captcha: "false" };
+    var done = false;
+    function finish() { if (done) return; done = true; form.style.display = "none"; $("#lfOk").style.display = "block"; track("calc-goya-apuntado"); }
+    form.querySelector("button").textContent = "Enviando…";
+    setTimeout(finish, 3000);
+    fetch("https://formsubmit.co/ajax/hola@getslugline.com", { method: "POST", keepalive: true, headers: { "Accept": "application/json" }, body: new URLSearchParams(data) })
+      .then(function (res) { if (!res.ok) throw new Error(res.status); finish(); })
+      .catch(function () {
+        if (done) { track("calc-goya-fallo-tarde"); return; }
+        track("calc-goya-fallo");
+        location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Laurel: mi corto y los Goya") + "&body=" + encodeURIComponent("Categoría: " + data.categoria + "\nPuntos: " + data.puntos + "\nFestivales: " + data.festivales + "\n" + data.enlace);
+        finish();
+      });
+  });
+
+  loadHash();
+  render();
+})();
+</script>
+<script data-goatcounter="https://slugline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
