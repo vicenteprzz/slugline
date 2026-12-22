@@ -1,0 +1,2839 @@
+{
+ "edition": "99th Academy Awards (2027)",
+ "list": "Short Films Qualifying Festival List (combined list for all three short film categories)",
+ "window": "Films that win a qualifying award between October 1, 2025 and September 30, 2026 may be eligible.",
+ "updated": "2026-04-10",
+ "source": "https://www.oscars.org/sites/oscars/files/2026-05/99AA_Shorts%20Qualifying%20Festivals.pdf",
+ "rules": "https://www.oscars.org/oscars/rules-eligibility",
+ "checked": "2026-12-23",
+ "festivals": [
+  {
+   "name": "Goya Awards (Spanish Academy of Cinematographic Arts and Sciences)",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Fiction Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.premiosgoya.com"
+  },
+  {
+   "name": "César Awards (French Academy of Cinema)",
+   "country": "France",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Fiction Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.academie-cinema.org"
+  },
+  {
+   "name": "AFI Fest",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Grand Jury Prize – Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Prize – Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Grand Jury Prize – Live Action Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://fest.afi.com"
+  },
+  {
+   "name": "ALCINE – Festival de Cine de Alcalá de Henares",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "First Prize National Competition",
+     "category": "any"
+    },
+    {
+     "award": "First Prize European Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.alcine.org"
+  },
+  {
+   "name": "Alexandria Short Film Festival",
+   "country": "Egypt",
+   "state": "",
+   "awards": [
+    {
+     "award": "Hypatia Award (Live Action Fiction)",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.alex-sff.com"
+  },
+  {
+   "name": "AmDocs – American Documentary and Animation Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.amdocfilmfest.com"
+  },
+  {
+   "name": "American Black Film Festival",
+   "country": "USA",
+   "state": "Florida",
+   "awards": [
+    {
+     "award": "Best Short Film Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.abff.com"
+  },
+  {
+   "name": "Anifilm – International Festival of Animated Films",
+   "country": "Czech Republic",
+   "state": "",
+   "awards": [
+    {
+     "award": "International Short Films Competition: Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.anifilm.cz"
+  },
+  {
+   "name": "Anima – The Brussels Animation Film Festival",
+   "country": "Belgium",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix Anima for Best International Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.animafestival.be/en"
+  },
+  {
+   "name": "Animation Dingle",
+   "country": "Ireland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Irish Professional Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.animationdingle.com"
+  },
+  {
+   "name": "Animator International Animated Film Festival",
+   "country": "Poland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Jury Prize – The Golden Pegasus",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.animator-festival.com"
+  },
+  {
+   "name": "Animayo – Summit & International Film Festival of Animation, Visual Effects and Video Games",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Jury Award",
+     "category": "any"
+    },
+    {
+     "award": "Best Short Film from a Spanish-Speaking Country",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.animayo.com"
+  },
+  {
+   "name": "Animest International Animation Film Festival",
+   "country": "Romania",
+   "state": "",
+   "awards": [
+    {
+     "award": "Animest Trophy",
+     "category": "any"
+    },
+    {
+     "award": "Best Romanian Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.animest.ro"
+  },
+  {
+   "name": "Ann Arbor Film Festival",
+   "country": "USA",
+   "state": "Michigan",
+   "awards": [
+    {
+     "award": "Ken Burns Award for Best of the Festival",
+     "category": "any"
+    },
+    {
+     "award": "Chris Frayne Award for Best Animated Film",
+     "category": "animated"
+    },
+    {
+     "award": "Lawrence Kasdan Award for Best Narrative Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.aafilmfest.org"
+  },
+  {
+   "name": "Annecy International Animation Film Festival",
+   "country": "France",
+   "state": "",
+   "awards": [
+    {
+     "award": "Cristal for a Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Jury Award – Short Films Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.annecyfestival.com/en"
+  },
+  {
+   "name": "Aspen Shortsfest",
+   "country": "USA",
+   "state": "Colorado",
+   "awards": [
+    {
+     "award": "Best Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Comedy",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Drama",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Short (under 10 minutes)",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.aspenfilm.org"
+  },
+  {
+   "name": "Athens International Film + Video Festival",
+   "country": "USA",
+   "state": "Ohio",
+   "awards": [
+    {
+     "award": "1st Prize Animation Short",
+     "category": "animated"
+    },
+    {
+     "award": "1st Prize Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.athensfest.org"
+  },
+  {
+   "name": "Atlanta Film Festival",
+   "country": "USA",
+   "state": "Georgia",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.atlantafilmfestival.com"
+  },
+  {
+   "name": "Austin Film Festival",
+   "country": "USA",
+   "state": "Texas",
+   "awards": [
+    {
+     "award": "Animated Short Jury Award",
+     "category": "animated"
+    },
+    {
+     "award": "Documentary Short Jury Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Narrative Short Jury Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.austinfilmfestival.com"
+  },
+  {
+   "name": "Bali International Film Festival",
+   "country": "Indonesia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.balinale.com"
+  },
+  {
+   "name": "Beirut Shorts International Film Festival",
+   "country": "Lebanon",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Live Action (Fiction)",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Short Animation",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.beirutshorts.com"
+  },
+  {
+   "name": "Bengaluru International Short Film Festival",
+   "country": "India",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Film in International Competition Section",
+     "category": "any"
+    },
+    {
+     "award": "Best Film in Indian Competition Section",
+     "category": "any"
+    },
+    {
+     "award": "Best Film in Animated Section",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.bisff.in"
+  },
+  {
+   "name": "Berlin International Film Festival (Berlinale)",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Bear for Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.berlinale.de"
+  },
+  {
+   "name": "Big Sky Documentary Film Festival",
+   "country": "USA",
+   "state": "Montana",
+   "awards": [
+    {
+     "award": "Best Short Competition",
+     "category": "any"
+    },
+    {
+     "award": "Best Mini-Doc Competition",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.bigskyfilmfest.org"
+  },
+  {
+   "name": "BitBang International Animation Festival",
+   "country": "Argentina",
+   "state": "",
+   "awards": [
+    {
+     "award": "International Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Latin American Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.bitbangclub.com"
+  },
+  {
+   "name": "BlackStar Film Festival",
+   "country": "USA",
+   "state": "Pennsylvania",
+   "awards": [
+    {
+     "award": "Short Documentary Jury Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Short Narrative Jury Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.blackstarfest.org"
+  },
+  {
+   "name": "Bogoshorts – Bogotá Short Film Festival",
+   "country": "Colombia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Santa Lucia for Best Animation Short Film (National Competition)",
+     "category": "animated"
+    },
+    {
+     "award": "Santa Lucia for Best Documentary Short Film (National Competition)",
+     "category": "documentary"
+    },
+    {
+     "award": "Santa Lucia for Best Fiction Short Film (National Competition)",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.bogoshorts.com"
+  },
+  {
+   "name": "BAFTA (British Academy of Film and Television Arts)",
+   "country": "UK",
+   "state": "",
+   "awards": [
+    {
+     "award": "British Short Film",
+     "category": "any"
+    },
+    {
+     "award": "British Short Animation",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.bafta.org"
+  },
+  {
+   "name": "BronzeLens Film Festival",
+   "country": "USA",
+   "state": "Georgia",
+   "awards": [
+    {
+     "award": "Best Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.bronzelens.com"
+  },
+  {
+   "name": "Brussels Short Film Festival",
+   "country": "Belgium",
+   "state": "",
+   "awards": [
+    {
+     "award": "International Grand Prize",
+     "category": "any"
+    },
+    {
+     "award": "National Grand Prize",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.bsff.be"
+  },
+  {
+   "name": "Bucheon International Animation Festival",
+   "country": "South Korea",
+   "state": "",
+   "awards": [
+    {
+     "award": "BIAF Grand Prize",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.bifan.kr"
+  },
+  {
+   "name": "Busan International Short Film Festival",
+   "country": "South Korea",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix in International Competition",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prix in Korean Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.bisff.org"
+  },
+  {
+   "name": "Cairo International Film Festival",
+   "country": "Egypt",
+   "state": "",
+   "awards": [
+    {
+     "award": "Youssef Chahine Award for Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.ciff.org.eg"
+  },
+  {
+   "name": "Calgary International Film Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Jury Prize – Best Overall Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.ciffcalgary.ca"
+  },
+  {
+   "name": "Camden International Film Festival",
+   "country": "USA",
+   "state": "Maine",
+   "awards": [
+    {
+     "award": "Best Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://pointsnorthinstitute.org/ciff"
+  },
+  {
+   "name": "Canadian Screen Awards (Academy of Canadian Cinema & Television)",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Live Action Short Drama",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.academy.ca"
+  },
+  {
+   "name": "Cannes International Film Festival",
+   "country": "France",
+   "state": "",
+   "awards": [
+    {
+     "award": "Palme d’Or – Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.festival-cannes.com"
+  },
+  {
+   "name": "Cartagena de Indias International Film Festival – FICCI",
+   "country": "Colombia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.ficcifestival.com"
+  },
+  {
+   "name": "Chicago International Children's Film Festival",
+   "country": "USA",
+   "state": "Illinois",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Live Action Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.facets.org/cicff"
+  },
+  {
+   "name": "Chicago International Film Festival",
+   "country": "USA",
+   "state": "Illinois",
+   "awards": [
+    {
+     "award": "Gold Hugo – Animated Short Film Competition",
+     "category": "animated"
+    },
+    {
+     "award": "Gold Hugo – Documentary Short Film Competition",
+     "category": "documentary"
+    },
+    {
+     "award": "Gold Hugo – Live Action Short Film Competition",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.chicagofilmfestival.com"
+  },
+  {
+   "name": "Chilemonos International Animation Festival",
+   "country": "Chile",
+   "state": "",
+   "awards": [
+    {
+     "award": "Latin American Animated Short Film Competition",
+     "category": "animated"
+    },
+    {
+     "award": "International Animated Short Film Competition",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.chilemonos.com"
+  },
+  {
+   "name": "Cinanima – International Animated Film Festival of Espinho",
+   "country": "Portugal",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize – City of Espinho Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.cinanima.pt"
+  },
+  {
+   "name": "Cinequest Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Short Animated Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Narrative Film Comedy",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Narrative Film Drama",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.cinequest.org"
+  },
+  {
+   "name": "Clermont-Ferrand International Short Film Festival",
+   "country": "France",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix (International)",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prix (National – French Competition)",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.clermont-filmfest.org"
+  },
+  {
+   "name": "Cleveland International Film Festival",
+   "country": "USA",
+   "state": "Ohio",
+   "awards": [
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Live Action Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.clevelandfilm.org"
+  },
+  {
+   "name": "Cork International Film Festival",
+   "country": "Ireland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix International Short",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prix Irish Short",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prix Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.corkfilmfest.org"
+  },
+  {
+   "name": "Curtas Vila do Conde – International Film Festival",
+   "country": "Portugal",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix – International Competition",
+     "category": "any"
+    },
+    {
+     "award": "Best Short Film Prize – Portuguese Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.festival.curtas.pt"
+  },
+  {
+   "name": "Dallas International Film Festival",
+   "country": "USA",
+   "state": "Texas",
+   "awards": [
+    {
+     "award": "Grand Jury Prize – Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Prize – Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Grand Jury Prize – Best Narrative Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.dallasfilm.org/diff"
+  },
+  {
+   "name": "deadCenter Film Festival",
+   "country": "USA",
+   "state": "Oklahoma",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Live Action Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.deadcenterfilm.org"
+  },
+  {
+   "name": "Doc Edge Festival",
+   "country": "New Zealand",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best International Short",
+     "category": "any"
+    },
+    {
+     "award": "Best New Zealand Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.docedge.nz"
+  },
+  {
+   "name": "DOC NYC",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "DOC NYC Shorts Grand Jury Prize",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.docnyc.net"
+  },
+  {
+   "name": "Docaviv International Documentary Film Festival",
+   "country": "Israel",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.docaviv.co.il"
+  },
+  {
+   "name": "Doclisboa International Film Festival",
+   "country": "Portugal",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.doclisboa.org"
+  },
+  {
+   "name": "Drama International Short Film Festival",
+   "country": "Greece",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Dionysus – National Competition",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prix – International Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.dramafilmfestival.gr/en"
+  },
+  {
+   "name": "Durban International Film Festival",
+   "country": "South Africa",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.ccadiff.ukzn.ac.za"
+  },
+  {
+   "name": "Edmonton International Film Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Jury Award for Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Award for Best Live Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Grand Jury Award for Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.edmontonfilmfest.com"
+  },
+  {
+   "name": "EnergaCamerimage International Film Festival",
+   "country": "Poland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Frog for Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.camerimage.pl"
+  },
+  {
+   "name": "Fantoche International Animation Film Festival",
+   "country": "Switzerland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Film – International Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.fantoche.ch/en"
+  },
+  {
+   "name": "Fest Anča International Animation Festival",
+   "country": "Slovakia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Slovak Animated Short",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.festanca.sk/en"
+  },
+  {
+   "name": "FESPACO – Pan African Film and Television Festival of Ouagadougou",
+   "country": "Burkina Faso",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Foal – Documentary Short Category",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://fespaco.bf"
+  },
+  {
+   "name": "Festival du Nouveau Cinéma",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film – International Competition - Loup Argenté",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.nouveaucinema.ca"
+  },
+  {
+   "name": "Festival Internacional de Cine de Lebu – Cinelebu",
+   "country": "Chile",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film, International Fiction",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Film, National Fiction",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Film, International Animation",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.cinelebu.cl"
+  },
+  {
+   "name": "FICX – Gijón International Film Festival",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "Principality of Asturias Award for Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.gijonfilmfestival.com"
+  },
+  {
+   "name": "Flickerfest International Short Film Festival",
+   "country": "Australia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best International Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Australian Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Yoram Gross Award for Best International Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.flickerfest.com.au"
+  },
+  {
+   "name": "Florida Film Festival",
+   "country": "USA",
+   "state": "Florida",
+   "awards": [
+    {
+     "award": "Grand Jury Award: Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Award: Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Grand Jury Award: Best Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.floridafilmfestival.com"
+  },
+  {
+   "name": "Foyle Film Festival",
+   "country": "Northern Ireland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best International Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Irish Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.foylefilmfestival.org"
+  },
+  {
+   "name": "Friss Hús Budapest International Short Film Festival",
+   "country": "Hungary",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Hungarian Live-Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Hungarian Animation",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.frisshusbudapest.com/en"
+  },
+  {
+   "name": "Full Frame Documentary Film Festival",
+   "country": "USA",
+   "state": "North Carolina",
+   "awards": [
+    {
+     "award": "Full Frame Jury Award for Best Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.fullframefest.org"
+  },
+  {
+   "name": "Galway Film Fleadh",
+   "country": "Ireland",
+   "state": "",
+   "awards": [
+    {
+     "award": "James Horgan Award for the Best Animation Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Tiernan McBride Award for Best Fiction Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.galwayfilmfleadh.com"
+  },
+  {
+   "name": "German Short Film Award",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Animated Film (1 min. – 30 min.)",
+     "category": "animated"
+    },
+    {
+     "award": "Documentary Film (1 min. – 30 min.)",
+     "category": "documentary"
+    },
+    {
+     "award": "Live Action (1 min. – 10 min.)",
+     "category": "live action"
+    },
+    {
+     "award": "Live Action (10 min. – 30 min.)",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.deutscher-kurzfilmpreis.de"
+  },
+  {
+   "name": "Go Short – International Short Film Festival Nijmegen",
+   "country": "Netherlands",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best European Short Animation Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best European Short Documentary Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best European Short Fiction Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Dutch Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.goshort.nl"
+  },
+  {
+   "name": "Göteborg Film Festival",
+   "country": "Sweden",
+   "state": "",
+   "awards": [
+    {
+     "award": "Dragon Award Best Swedish Short",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.goteborgfilmfestival.se"
+  },
+  {
+   "name": "Guadalajara International Film Festival",
+   "country": "Mexico",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Ibero-American Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Rigo Mora Award for Best International Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.ficg.mx"
+  },
+  {
+   "name": "Guanajuato International Film Festival",
+   "country": "Mexico",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Documentary International",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Short Fiction International",
+     "category": "live action"
+    },
+    {
+     "award": "Best Mexican Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.giff.mx"
+  },
+  {
+   "name": "Haifa International Film Festival",
+   "country": "Israel",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Independent Film Award (Israeli Short Film Competition)",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.haifaff.co.il"
+  },
+  {
+   "name": "Hamptons International Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Best Narrative Short",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.hamptonsfilmfest.org"
+  },
+  {
+   "name": "Hawaii International Film Festival",
+   "country": "USA",
+   "state": "Hawaii",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Made in Hawaii Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.hiff.org"
+  },
+  {
+   "name": "Hiroshima Animation Season",
+   "country": "Japan",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.animation.hiroshimafest.org/en"
+  },
+  {
+   "name": "HollyShorts Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Short Film Grand Prize",
+     "category": "any"
+    },
+    {
+     "award": "Best Animation Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Live Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.hollyshorts.com"
+  },
+  {
+   "name": "Hong Kong International Film Festival",
+   "country": "Hong Kong",
+   "state": "",
+   "awards": [
+    {
+     "award": "Short Film Competition – Firebird Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.hkiff.org.hk"
+  },
+  {
+   "name": "Hot Docs Canadian International Documentary Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best International Short Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Betty Youson Award for Best Canadian Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.hotdocs.ca"
+  },
+  {
+   "name": "Hot Springs Documentary Film Festival",
+   "country": "USA",
+   "state": "Arkansas",
+   "awards": [
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.hsdfi.org"
+  },
+  {
+   "name": "Huesca International Film Festival",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "1st Prize - International Danzante Award",
+     "category": "any"
+    },
+    {
+     "award": "1st Prize - Ibero-American Danzante Award",
+     "category": "any"
+    },
+    {
+     "award": "1st prize - Documentary Danzante Award",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.huesca-filmfestival.com"
+  },
+  {
+   "name": "IDFA – International Documentary Film Festival Amsterdam",
+   "country": "Netherlands",
+   "state": "",
+   "awards": [
+    {
+     "award": "IDFA Award for Best Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.idfa.nl"
+  },
+  {
+   "name": "Imaginaria Film Festival",
+   "country": "Italy",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.imaginaria.eu"
+  },
+  {
+   "name": "imagineNATIVE Film + Media Arts Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Live Action Short Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.imaginenative.org"
+  },
+  {
+   "name": "In the Palace International Short Film Festival",
+   "country": "Bulgaria",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Fiction",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Best National Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.inthepalace.com"
+  },
+  {
+   "name": "Indy Shorts International Film Festival",
+   "country": "USA",
+   "state": "Indiana",
+   "awards": [
+    {
+     "award": "Animated Grand Prize",
+     "category": "animated"
+    },
+    {
+     "award": "Documentary Grand Prize",
+     "category": "documentary"
+    },
+    {
+     "award": "Narrative Grand Prize",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.heartlandfilm.org"
+  },
+  {
+   "name": "Interfilm International Short Film Festival Berlin",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Animation, International Competition",
+     "category": "animated"
+    },
+    {
+     "award": "Best Live Action, International Competition",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.interfilm.de"
+  },
+  {
+   "name": "International Documentary and Short Film Festival of Kerala",
+   "country": "India",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://idsffk.in"
+  },
+  {
+   "name": "Sheffield DocFest – International Documentary Festival Sheffield",
+   "country": "UK",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film: International Short Film Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.sheffdocfest.com"
+  },
+  {
+   "name": "ZINEBI – International Festival of Documentaries and Short Films of Bilbao",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "ZINEBI Grand Prize: International Short Film Competition",
+     "category": "any"
+    },
+    {
+     "award": "Mikeldi for Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://zinebi.eus"
+  },
+  {
+   "name": "DOK Leipzig – International Leipzig Festival for Documentary and Animated Film",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Dove – International Competition Short Animated Film",
+     "category": "animated"
+    },
+    {
+     "award": "Golden Dove – International Short Documentary Competition",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.dok-leipzig.de"
+  },
+  {
+   "name": "International Short Film Festival Oberhausen",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize of the City of Oberhausen",
+     "category": "any"
+    },
+    {
+     "award": "Grand Prize of the German Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.kurzfilmtage.de"
+  },
+  {
+   "name": "Internationale Kurzfilmtage Winterthur",
+   "country": "Switzerland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize for the International Competition",
+     "category": "any"
+    },
+    {
+     "award": "Prize for the Best Swiss Film",
+     "category": "any"
+    },
+    {
+     "award": "Promotional Award - International Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.kurzfilmtage.ch"
+  },
+  {
+   "name": "Irish Film & Television Awards",
+   "country": "Ireland",
+   "state": "",
+   "awards": [
+    {
+     "award": "IFTA Award for Live Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "IFTA Award for Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.ifta.ie"
+  },
+  {
+   "name": "Ophir Awards – The Israel Film Academy",
+   "country": "Israel",
+   "state": "",
+   "awards": [
+    {
+     "award": "Ophir Awards – Short Film competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://israelfilmacademy.co.il"
+  },
+  {
+   "name": "It's All True – International Documentary Film Festival",
+   "country": "Brazil",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Documentary of the International Short Film Competition",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Documentary of the Brazilian Short Film Competition",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.etudoverdade.com.br"
+  },
+  {
+   "name": "Izmir International Short Film Festival",
+   "country": "Turkey",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best National Short Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best National Short Fiction Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.izmirkisafilm.org"
+  },
+  {
+   "name": "Jerusalem Film Festival",
+   "country": "Israel",
+   "state": "",
+   "awards": [
+    {
+     "award": "The Diamond Award for Best Narrative Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.jff.org.il"
+  },
+  {
+   "name": "JIIFF – José Ignacio International Film Festival",
+   "country": "Uruguay",
+   "state": "",
+   "awards": [
+    {
+     "award": "December Award – Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.joseignaciofilmfestival.com"
+  },
+  {
+   "name": "Kaboom Animation Festival",
+   "country": "Netherlands",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Dutch Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.kaboomfestival.nl"
+  },
+  {
+   "name": "Krakow Film Festival",
+   "country": "Poland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Golden Dragon for Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Silver Dragon for Best Short Animated Film",
+     "category": "animated"
+    },
+    {
+     "award": "Silver Dragon for Best Short Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Silver Dragon for Best Short Fiction Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.krakowfilmfestival.pl"
+  },
+  {
+   "name": "LA Shorts International Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best of Fest",
+     "category": "any"
+    },
+    {
+     "award": "Best Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Best International",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.lashortsfest.com"
+  },
+  {
+   "name": "Leeds International Film Festival",
+   "country": "UK",
+   "state": "",
+   "awards": [
+    {
+     "award": "Louis le Prince International Short Film Competition (Grand Prize)",
+     "category": "any"
+    },
+    {
+     "award": "World Animation Competition (Grand Prize)",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.leedsfilm.com"
+  },
+  {
+   "name": "Leuven International Short Film Festival",
+   "country": "Belgium",
+   "state": "",
+   "awards": [
+    {
+     "award": "Jury Award Best European Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Jury Award Best Flemish Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.kortfilmfestival.be"
+  },
+  {
+   "name": "Locarno International Film Festival",
+   "country": "Switzerland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Pardino d’Oro Swiss Life for the Best Swiss Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Pardino d’Oro SRG SSR for the Best International Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.locarnofestival.ch/home.html"
+  },
+  {
+   "name": "Los Angeles Asian Pacific Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Golden Reel Award for Narrative Short",
+     "category": "live action"
+    },
+    {
+     "award": "Golden Reel Award for Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.vcmedia.org/festival"
+  },
+  {
+   "name": "Los Angeles Latino International Film Festival (LALIFF)",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best US Latino Live Action Short Award",
+     "category": "live action"
+    },
+    {
+     "award": "Best US Latino Animated Short Award",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.laliff.org"
+  },
+  {
+   "name": "Manchester Animation Festival",
+   "country": "UK",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.manchesteranimationfestival.co.uk"
+  },
+  {
+   "name": "Melbourne International Film Festival",
+   "country": "Australia",
+   "state": "",
+   "awards": [
+    {
+     "award": "City of Melbourne Grand Prix for Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "VicScreen Erwin Rado Award for Best Australian Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Animation Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.miff.com.au"
+  },
+  {
+   "name": "Morelia International Film Festival",
+   "country": "Mexico",
+   "state": "",
+   "awards": [
+    {
+     "award": "Ojo for Best Mexican Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Ojo for Best Mexican Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Ojo for Best Mexican Fiction Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.moreliafilmfest.com"
+  },
+  {
+   "name": "Mountainfilm",
+   "country": "USA",
+   "state": "Colorado",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.mountainfilm.org"
+  },
+  {
+   "name": "Nashville Film Festival",
+   "country": "USA",
+   "state": "Tennessee",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.nashvillefilmfestival.org"
+  },
+  {
+   "name": "New Hampshire Film Festival",
+   "country": "USA",
+   "state": "New Hampshire",
+   "awards": [
+    {
+     "award": "Shorts Jury Award, Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Shorts Jury Award, Live Action",
+     "category": "live action"
+    },
+    {
+     "award": "Shorts Jury Award, Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.nhfilmfestival.com"
+  },
+  {
+   "name": "New Orleans Film Festival",
+   "country": "USA",
+   "state": "Louisiana",
+   "awards": [
+    {
+     "award": "Helen Hill Animated Short Jury Award",
+     "category": "animated"
+    },
+    {
+     "award": "Documentary Short Film Jury Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Narrative Short Jury Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.neworleansfilmfestival.org"
+  },
+  {
+   "name": "New York International Children's Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Jury Award, Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Jury Award, Best Live Action Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.nyicff.org"
+  },
+  {
+   "name": "Nordisk Panorama Film Festival",
+   "country": "Five Nordic Countries",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Nordic Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://nordiskpanorama.com/en/festival"
+  },
+  {
+   "name": "The Norwegian Short Film Festival",
+   "country": "Norway",
+   "state": "",
+   "awards": [
+    {
+     "award": "The Golden Chair for Best International Short Film",
+     "category": "any"
+    },
+    {
+     "award": "The Golden Chair for Best Norwegian Short Film",
+     "category": "any"
+    },
+    {
+     "award": "The Golden Chair for Best Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.kortfilmfestivalen.no"
+  },
+  {
+   "name": "OFF – Odense International Film Festival",
+   "country": "Denmark",
+   "state": "",
+   "awards": [
+    {
+     "award": "H.C. Andersen Award (International Competition)",
+     "category": "any"
+    },
+    {
+     "award": "Best Danish Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Børge Ring Award (Animation Competition)",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.filmfestival.dk"
+  },
+  {
+   "name": "Ottawa International Animation Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize for Best Short Animated Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.animationfestival.ca"
+  },
+  {
+   "name": "Out On Film – Atlanta's International LGBTQ Film Festival",
+   "country": "USA",
+   "state": "Georgia",
+   "awards": [
+    {
+     "award": "Best Drama Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.outonfilm.org"
+  },
+  {
+   "name": "Palm Springs International ShortFest",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best of the Festival Award",
+     "category": "any"
+    },
+    {
+     "award": "Best Animation Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Live Action Short 15 minutes and under",
+     "category": "live action"
+    },
+    {
+     "award": "Best Live Action Short over 15 minutes",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.psfilmfest.org"
+  },
+  {
+   "name": "Pan African Film & Arts Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Short Narrative Film Award",
+     "category": "live action"
+    },
+    {
+     "award": "Best Short Documentary Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.paff.org"
+  },
+  {
+   "name": "David di Donatello Awards",
+   "country": "Italy",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.daviddidonatello.it"
+  },
+  {
+   "name": "Provincetown International Film Festival",
+   "country": "USA",
+   "state": "Massachusetts",
+   "awards": [
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Narrative Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Queer Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.provincetownfilm.org"
+  },
+  {
+   "name": "Raindance Film Festival",
+   "country": "UK",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Live Action Short",
+     "category": "live action"
+    },
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.raindance.org"
+  },
+  {
+   "name": "Reel Sisters of the Diaspora Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Reel Sisters Best Narrative Short Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.reelsisters.org"
+  },
+  {
+   "name": "REGARD – Saguenay International Film Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize",
+     "category": "any"
+    },
+    {
+     "award": "Canadian Grand Prize",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.festivalregard.com"
+  },
+  {
+   "name": "Rio de Janeiro International Short Film Festival – Curta Cinema",
+   "country": "Brazil",
+   "state": "",
+   "awards": [
+    {
+     "award": "National Grand Prize",
+     "category": "any"
+    },
+    {
+     "award": "International Great Prize",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.curtacinema.com.br"
+  },
+  {
+   "name": "Riverrun International Film Festival",
+   "country": "USA",
+   "state": "North Carolina",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.riverrunfilm.com"
+  },
+  {
+   "name": "Run&Shoot Filmworks – Martha's Vineyard African American Film Festival",
+   "country": "USA",
+   "state": "Massachusetts",
+   "awards": [
+    {
+     "award": "Best of the Best Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.mvaaff.com"
+  },
+  {
+   "name": "St Kilda Film Festival",
+   "country": "Australia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Documentary",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.stkildafilmfestival.com.au"
+  },
+  {
+   "name": "St. Louis International Film Festival",
+   "country": "USA",
+   "state": "Missouri",
+   "awards": [
+    {
+     "award": "Best of Fest",
+     "category": "any"
+    },
+    {
+     "award": "Best Animated",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Live Action",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.cinemastlouis.org"
+  },
+  {
+   "name": "San Francisco International Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Golden Gate Award for Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Golden Gate Award for Best Documentary Short",
+     "category": "documentary"
+    },
+    {
+     "award": "Golden Gate Award for Best Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.sffilm.org"
+  },
+  {
+   "name": "San Francisco Jewish Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Documentary Short Award",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.jfi.org"
+  },
+  {
+   "name": "San Jose International Short Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best of the Fest",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.sjsff.com"
+  },
+  {
+   "name": "San Luis Obispo International Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.slofilmfest.org"
+  },
+  {
+   "name": "Santa Barbara International Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Live Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://sbiff.org"
+  },
+  {
+   "name": "Santa Fe International Film Festival",
+   "country": "USA",
+   "state": "New Mexico",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Narrative Short",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.santafe.film"
+  },
+  {
+   "name": "Sarajevo Film Festival",
+   "country": "Bosnia & Herzegovina",
+   "state": "",
+   "awards": [
+    {
+     "award": "Heart of Sarajevo for the Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best European Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.sff.ba"
+  },
+  {
+   "name": "Seattle International Film Festival",
+   "country": "USA",
+   "state": "Washington",
+   "awards": [
+    {
+     "award": "Grand Jury Prize for Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Prize for Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Grand Jury Prize for Live Action Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.siff.net"
+  },
+  {
+   "name": "Sebastopol Documentary Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Franklin J. Schaffner Jury Award for Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Franklin J. Schaffner Jury Award for Mini-Doc",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.sebastopolfilmfestival.org"
+  },
+  {
+   "name": "Short Shorts Film Festival",
+   "country": "Japan",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short – International",
+     "category": "any"
+    },
+    {
+     "award": "Best Short – Asia International",
+     "category": "any"
+    },
+    {
+     "award": "Best Short – Japan",
+     "category": "any"
+    },
+    {
+     "award": "Best Short – Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short – Non-fiction",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.shortshorts.org"
+  },
+  {
+   "name": "Show Me Shorts Film Festival",
+   "country": "New Zealand",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best NZ Film",
+     "category": "any"
+    },
+    {
+     "award": "Best International Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.showmeshorts.co.nz"
+  },
+  {
+   "name": "SIGGRAPH",
+   "country": "USA and Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best in Show",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.siggraph.org"
+  },
+  {
+   "name": "Singapore International Film Festival",
+   "country": "Singapore",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Southeast Asian Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.sgiff.com"
+  },
+  {
+   "name": "Sitges International Fantastic Film Festival of Catalonia",
+   "country": "Spain",
+   "state": "",
+   "awards": [
+    {
+     "award": "SOFC Best Short Film Award",
+     "category": "any"
+    },
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.sitgesfilmfestival.com"
+  },
+  {
+   "name": "Slamdance Film Festival",
+   "country": "USA",
+   "state": "California",
+   "awards": [
+    {
+     "award": "Grand Jury Award for Animation Short",
+     "category": "animated"
+    },
+    {
+     "award": "Grand Jury Award for Narrative Short",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.slamdance.com"
+  },
+  {
+   "name": "South by Southwest (SXSW)",
+   "country": "USA",
+   "state": "Texas",
+   "awards": [
+    {
+     "award": "Animated Shorts Competition Jury Award",
+     "category": "animated"
+    },
+    {
+     "award": "Documentary Shorts Competition Jury Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Narrative Shorts Competition Jury Award",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.sxsw.com"
+  },
+  {
+   "name": "Spark Animation",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best in Show",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.sparkcg.org"
+  },
+  {
+   "name": "Stuttgart Festival of Animated Film",
+   "country": "Germany",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix International Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.itfs.de"
+  },
+  {
+   "name": "Sundance Film Festival",
+   "country": "USA",
+   "state": "Utah",
+   "awards": [
+    {
+     "award": "Short Film Grand Jury Prize",
+     "category": "any"
+    },
+    {
+     "award": "Short Film Jury Award: International Fiction",
+     "category": "live action"
+    },
+    {
+     "award": "Short Film Jury Award: US Fiction",
+     "category": "live action"
+    },
+    {
+     "award": "Short Film Jury Award: Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Short Film Jury Award: Nonfiction",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://www.sundance.org"
+  },
+  {
+   "name": "Sydney Film Festival",
+   "country": "Australia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Dendy Award - Best Australian Short Film – Live Action",
+     "category": "live action"
+    },
+    {
+     "award": "Yoram Gross Animation Award",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.sff.org.au"
+  },
+  {
+   "name": "Taipei Golden Horse Film Festival (Golden Horse Awards)",
+   "country": "Taiwan",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Live Action Short Film",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    }
+   ],
+   "web": "https://www.goldenhorse.org.tw"
+  },
+  {
+   "name": "Tallinn Black Nights Film Festival",
+   "country": "Estonia",
+   "state": "",
+   "awards": [
+    {
+     "award": "PÖFF Shorts - International Live Action Competition",
+     "category": "live action"
+    },
+    {
+     "award": "PÖFF Shorts: Best Animation Short",
+     "category": "animated"
+    },
+    {
+     "award": "PÖFF Shorts: National Competition",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.poff.ee"
+  },
+  {
+   "name": "Tampere Film Festival",
+   "country": "Finland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix (International Competition)",
+     "category": "any"
+    },
+    {
+     "award": "Best Fiction (International Competition)",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary (International Competition)",
+     "category": "documentary"
+    },
+    {
+     "award": "Main Prize (National Competition under 30 minutes)",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.tamperefilmfestival.fi"
+  },
+  {
+   "name": "Tasveer Film Festival",
+   "country": "USA",
+   "state": "Washington",
+   "awards": [
+    {
+     "award": "Tasveer Grand Jury Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.tasveerfestival.org"
+  },
+  {
+   "name": "Tehran International Short Film Festival",
+   "country": "Iran",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prize",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.tisff.ir"
+  },
+  {
+   "name": "Thomas Edison Film Festival",
+   "country": "USA",
+   "state": "Various states",
+   "awards": [
+    {
+     "award": "Stellar Award for Animation",
+     "category": "animated"
+    },
+    {
+     "award": "Stellar Award for Experimental",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.tefilmfest.org"
+  },
+  {
+   "name": "Tirana International Film Festival",
+   "country": "Albania",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://tiranafilmfest.org"
+  },
+  {
+   "name": "Toronto International Film Festival",
+   "country": "Canada",
+   "state": "",
+   "awards": [
+    {
+     "award": "Best International Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Canadian Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.tiff.net"
+  },
+  {
+   "name": "Tribeca Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Best Animated Short Film Award",
+     "category": "animated"
+    },
+    {
+     "award": "Best Short Documentary Award",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Narrative Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.tribecafilm.com"
+  },
+  {
+   "name": "Uppsala International Short Film Festival",
+   "country": "Sweden",
+   "state": "",
+   "awards": [
+    {
+     "award": "Uppsala Grand Prix",
+     "category": "any"
+    },
+    {
+     "award": "Best Swedish Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.shortfilmfestival.com"
+  },
+  {
+   "name": "Urbanworld Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Best Narrative Short (U.S.)",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.urbanworld.org"
+  },
+  {
+   "name": "Venice International Film Festival",
+   "country": "Italy",
+   "state": "",
+   "awards": [
+    {
+     "award": "Orizzonti Award for Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.labiennale.org/cinema"
+  },
+  {
+   "name": "Vienna Shorts – International Film Festival",
+   "country": "Austria",
+   "state": "",
+   "awards": [
+    {
+     "award": "Vienna Short Film Award",
+     "category": "any"
+    },
+    {
+     "award": "ASIFA Austria Award",
+     "category": "animated"
+    },
+    {
+     "award": "Austrian Short Film Award",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.viennashorts.com"
+  },
+  {
+   "name": "Vilnius Short Film Festival",
+   "country": "Lithuania",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix",
+     "category": "any"
+    }
+   ],
+   "web": "https://filmshorts.lt"
+  },
+  {
+   "name": "Visions du Réel International Film Festival",
+   "country": "Switzerland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Jury Prize for Best Short Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.visionsdureel.ch"
+  },
+  {
+   "name": "Warsaw International Film Festival",
+   "country": "Poland",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix for Best Short Film",
+     "category": "any"
+    },
+    {
+     "award": "Best Animated Short Film",
+     "category": "animated"
+    },
+    {
+     "award": "Best Documentary Short Film",
+     "category": "documentary"
+    },
+    {
+     "award": "Best Live Action Short Film",
+     "category": "live action"
+    }
+   ],
+   "web": "https://www.wff.pl"
+  },
+  {
+   "name": "Woodstock Film Festival",
+   "country": "USA",
+   "state": "New York",
+   "awards": [
+    {
+     "award": "Best Animated Short",
+     "category": "animated"
+    },
+    {
+     "award": "Best Narrative Short",
+     "category": "live action"
+    },
+    {
+     "award": "Best Documentary Short",
+     "category": "documentary"
+    }
+   ],
+   "web": "https://woodstockfilmfestival.org"
+  },
+  {
+   "name": "Animafest Zagreb – World Festival of Animated Film",
+   "country": "Croatia",
+   "state": "",
+   "awards": [
+    {
+     "award": "Grand Prix",
+     "category": "any"
+    },
+    {
+     "award": "Best Croatian Film",
+     "category": "any"
+    }
+   ],
+   "web": "https://www.animafest.hr"
+  }
+ ]
+}
