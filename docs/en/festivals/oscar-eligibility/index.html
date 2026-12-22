@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is my short film eligible for the Oscars? Free checker · Laurel</title>
+<meta name="description" content="Check whether your short film qualifies for the Academy Awards: running time, festival wins, theatrical run, the two-year rule and which Awards year it counts for. From the Academy&#x27;s rules, free.">
+<link rel="canonical" href="https://getslugline.com/en/festivals/oscar-eligibility/">
+<meta property="og:title" content="Is my short film eligible for the Oscars? Free checker">
+<meta property="og:description" content="Check whether your short film qualifies for the Academy Awards: running time, festival wins, theatrical run, the two-year rule and which Awards year it counts for. From the Academy&#x27;s rules, free.">
+<meta property="og:url" content="https://getslugline.com/en/festivals/oscar-eligibility/">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#0b0a0d">
+<link rel="icon" href="../../../img/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can a short film qualify for the Oscars without a theatrical release?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Winning one of the awards on the Academy's Short Films Qualifying Festival List qualifies it, regardless of any earlier non-theatrical exhibition. A Gold, Silver or Bronze medal at the Student Academy Awards also qualifies it."}}, {"@type": "Question", "name": "Can my short be on YouTube or Vimeo and still qualify for the Oscars?", "acceptedAnswer": {"@type": "Answer", "text": "Through a qualifying festival award or a Student Academy Award medal, yes. Through a theatrical run, no: a short that qualifies with a run can't be shown outside cinemas before it, beyond 15% of its running time."}}, {"@type": "Question", "name": "How long after finishing a short can it qualify for the Oscars?", "acceptedAnswer": {"@type": "Answer", "text": "The qualification has to take place within two years of the film's completion date."}}, {"@type": "Question", "name": "What counts as a qualifying theatrical run for a short?", "acceptedAnswer": {"@type": "Answer", "text": "At least seven consecutive days in the same commercial cinema, with at least one screening a day for paid admission, in Los Angeles County, New York City, the Bay Area, Chicago (Cook County), Dallas-Fort Worth or Atlanta (Fulton County). Student films can't qualify this way."}}, {"@type": "Question", "name": "When are the deadlines for the 100th Academy Awards?", "acceptedAnswer": {"@type": "Answer", "text": "The Academy hadn't published the 100th Awards rules when we checked (December 23, 2026). For the 99th Awards, shorts that qualified from October 1, 2025 to June 30, 2026 had to be submitted by August 13, 2026, and those that qualified from July 1 to September 30, 2026 by October 8, 2026."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Oscar eligibility checker for short films", "url": "https://getslugline.com/en/festivals/oscar-eligibility/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+  @font-face { font-family: "Oswald"; src: url("../../../fonts/oswald-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Playfair"; src: url("../../../fonts/playfair-700i.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../../../fonts/cp-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  :root {
+    --bg: #0b0a0d; --bg2: #121016; --card: #19161f; --line: #2b2632;
+    --text: #f4efe4; --muted: #a49dac; --dim: #6c6574; --gold: #f0c24b; --gold-2: #ffe08f; --red: #e3344c;
+    --display: "Oswald", "Arial Narrow", Impact, sans-serif; --serif: "Playfair", Georgia, serif;
+    --mono: "Courier Prime", ui-monospace, Menlo, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  ::selection { background: var(--gold); color: #000; }
+  .wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
+  .serif { font-family: var(--serif); font-style: italic; font-weight: 700; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,10,13,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 600 20px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; }
+  .brand svg { width: 32px; height: 32px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 12px 22px; font: 600 14px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; background: var(--gold); color: #120f08; white-space: nowrap; }
+  .btn:hover { background: var(--gold-2); }
+  .btn-sm { padding: 10px 16px; font-size: 12px; }
+  header { padding: 90px 0 50px; }
+  h1 { font: 600 clamp(40px, 6.4vw, 82px)/.98 var(--display); text-transform: uppercase; margin: 0; max-width: 15ch; }
+  h1 .serif { text-transform: none; color: var(--gold); }
+  .lede { font-size: 21px; color: var(--muted); max-width: 60ch; margin: 26px 0 0; }
+  .meta { margin-top: 22px; font: 14px var(--mono); color: var(--dim); }
+  .meta a { color: var(--muted); }
+  .stats { display: flex; gap: 40px; flex-wrap: wrap; margin-top: 44px; padding-top: 30px; border-top: 1px solid var(--line); }
+  .stats div { font: 14px var(--sans); color: var(--muted); }
+  .stats b { display: block; font: 600 46px/1 var(--display); color: var(--gold); margin-bottom: 6px; }
+  .calc-link { margin: 30px 0 0; }
+  .calc-link a { display: inline-block; border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 12px 20px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .calc-link a:hover { background: var(--gold); color: #120f08; }
+  section { padding: 60px 0; border-top: 1px solid var(--line); }
+  h2 { font: 600 clamp(30px, 4vw, 48px)/1 var(--display); text-transform: uppercase; margin: 0 0 14px; }
+  h2 .serif { text-transform: none; color: var(--gold); }
+  .sub { color: var(--muted); max-width: 64ch; margin: 0 0 30px; }
+  .rules { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; }
+  .rules ol { margin: 0; padding: 0 0 0 22px; color: var(--muted); }
+  .rules li { margin-bottom: 16px; }
+  .rules li b { color: var(--text); font-weight: 600; }
+  .pts { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; align-self: start; }
+  .pts h3 { font: 600 15px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 14px; color: var(--gold); }
+  .pts table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .pts th, .pts td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .pts th { font: 13px var(--mono); color: var(--dim); font-weight: 400; }
+  .pts td + td, .pts th + th { text-align: right; font: 600 22px/1 var(--display); color: var(--gold); }
+  .pts th + th { font: 13px var(--mono); color: var(--dim); }
+  .pts p { margin: 14px 0 0; font-size: 13px; color: var(--dim); }
+  .top { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .top li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 16px 16px; min-height: 130px; }
+  .top svg { width: 34px; height: 34px; display: block; margin-bottom: 10px; }
+  .top b { display: block; font-weight: 600; font-size: 15px; line-height: 1.3; }
+  .top span { font: 13px var(--mono); color: var(--dim); }
+  .tools { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .tabs { display: flex; gap: 6px; background: var(--bg2); border: 1px solid var(--line); border-radius: 999px; padding: 5px; }
+  .tab { border: 0; background: none; color: var(--muted); font: 600 14px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 10px 16px; border-radius: 999px; cursor: pointer; }
+  .tab span { font: 12px var(--mono); opacity: .7; margin-left: 4px; }
+  .tab.on { background: var(--gold); color: #120f08; }
+  .search { flex: 1; min-width: 220px; max-width: 360px; background: var(--bg2); border: 1px solid var(--line); border-radius: 999px; color: var(--text); padding: 12px 18px; font: 16px var(--sans); }
+  .search:focus { outline: none; border-color: var(--gold); }
+  .panel { display: none; }
+  .panel.on { display: block; }
+  table.list { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.list th { text-align: left; font: 13px var(--mono); color: var(--dim); font-weight: 400; padding: 0 12px 10px 0; border-bottom: 1px solid var(--line); }
+  table.list td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.list td:first-child { width: 50%; font-weight: 600; }
+  table.list td:last-child { color: var(--muted); }
+  table.list td a, .intl li a { text-decoration: none; }
+  table.list td a:hover, .intl li a:hover { color: var(--gold); text-decoration: underline; }
+  table.list tr.hide, .intl li.hide { display: none; }
+  .intl { columns: 3 280px; column-gap: 34px; list-style: none; margin: 0; padding: 0; }
+  .intl li { break-inside: avoid; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .intl li span { font: 12px var(--mono); color: var(--dim); }
+  .empty { display: none; color: var(--dim); font: 14px var(--mono); padding: 16px 0; }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 40px; display: grid; grid-template-columns: 1.3fr auto; gap: 30px; align-items: center; }
+  .cta h2 { margin-bottom: 10px; }
+  .cta p { margin: 0; color: var(--muted); max-width: 56ch; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; list-style: none; padding: 20px 0; font: 600 19px/1.3 var(--display); text-transform: uppercase; display: flex; justify-content: space-between; gap: 20px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--gold); }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 0 0 22px; color: var(--muted); max-width: 70ch; }
+  .dl { font: 14px var(--mono); color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 34px 0 50px; font-size: 14px; color: var(--dim); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+  footer .by { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--muted); }
+  footer .by img { border-radius: 5px; }
+  @media (max-width: 860px) {
+    .rules, .cta { grid-template-columns: 1fr; }
+    .top { grid-template-columns: repeat(2, 1fr); }
+    table.list td:first-child { width: auto; }
+  }
+  @media (max-width: 520px) {
+    header { padding-top: 60px; }
+    .stats { gap: 26px; }
+    .stats b { font-size: 38px; }
+    .tab { padding: 9px 11px; font-size: 12px; }
+    .cta { padding: 26px; }
+    table.list thead { display: none; }
+    table.list td { display: block; width: auto; padding: 0; border: 0; }
+    table.list tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    table.list td:last-child { font-size: 14px; margin-top: 4px; }
+  }
+
+  .kicker { font: 13px var(--mono); color: var(--dim); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 18px; }
+  .kicker a { color: var(--muted); text-decoration: none; }
+  .where { font: 13px var(--mono); color: var(--dim); font-weight: 400; margin-top: 4px; }
+  .type { font: 13px var(--mono); color: var(--gold); white-space: nowrap; }
+  table.list td.awards { color: var(--muted); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .cards a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; text-decoration: none; }
+  .cards a:hover { border-color: var(--gold); }
+  .cards b { display: block; font: 600 20px/1.15 var(--display); text-transform: uppercase; margin-bottom: 8px; }
+  .cards span { color: var(--muted); font-size: 15px; }
+  .states { columns: 3 220px; column-gap: 34px; }
+  .states div { break-inside: avoid; margin-bottom: 20px; }
+  .states h3 { font: 600 15px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
+  .states a { display: block; padding: 5px 0; text-decoration: none; color: var(--muted); font-size: 15px; }
+  .states a:hover { color: var(--gold); }
+  .bridge { display: grid; grid-template-columns: 1.3fr auto; gap: 26px; align-items: center; background: var(--bg2); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+  .bridge p { margin: 0; color: var(--muted); }
+  .btn-line { background: none; color: var(--gold); border: 1px solid var(--gold); }
+  .btn-line:hover { background: var(--gold); color: #120f08; }
+  form.wl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 640px; }
+  form.wl input, form.wl select { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; color: var(--text); padding: 14px 16px; font: 16px var(--sans); }
+  form.wl input:focus, form.wl select:focus { outline: none; border-color: var(--gold); }
+  form.wl .full { grid-column: 1 / -1; }
+  form.wl label.consent { font-size: 14px; color: var(--muted); display: flex; gap: 10px; align-items: flex-start; }
+  form.wl button { justify-content: center; border: 0; cursor: pointer; padding: 16px; font-size: 15px; }
+  .wl-ok { display: none; background: var(--card); border: 1px solid var(--gold); border-radius: 16px; padding: 24px; max-width: 640px; }
+  .wl-ok h3 { font: 600 26px/1 var(--display); text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
+  .wl-ok p { margin: 0; color: var(--muted); }
+  @media (max-width: 860px) { .bridge { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { form.wl { grid-template-columns: 1fr; } }
+
+  .ck { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 34px; align-items: start; }
+  .ck form { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: grid; gap: 20px; }
+  .ck fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .ck legend, .ck .lab { font: 13px var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 8px; padding: 0; }
+  .seg { display: flex; flex-wrap: wrap; gap: 6px; }
+  .seg label { cursor: pointer; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg span { display: inline-block; padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg2); font: 600 14px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .seg input:checked + span { background: var(--gold); border-color: var(--gold); color: #120f08; }
+  .seg input:focus-visible + span { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+  .mp { display: grid; grid-template-columns: 1.3fr 1fr; gap: 8px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ck input[type=number], .ck input[type=month], .ck input[type=date], .ck input[type=text], .ck select {
+    width: 100%; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; color: var(--text); padding: 12px 14px; font: 16px var(--sans); color-scheme: dark; }
+  .ck input:focus, .ck select:focus { outline: none; border-color: var(--gold); }
+  .chk { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--muted); cursor: pointer; }
+  .chk input { margin-top: 4px; accent-color: var(--gold); }
+  .win-add { display: grid; gap: 10px; background: var(--bg2); border: 1px dashed var(--line); border-radius: 14px; padding: 14px; }
+  .win-add button, .wins button { cursor: pointer; }
+  .btn-s { border: 1px solid var(--gold); background: none; color: var(--gold); border-radius: 999px; padding: 10px 16px; font: 600 13px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; justify-self: start; }
+  .btn-s:hover { background: var(--gold); color: #120f08; }
+  .wins { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .wins li { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+  .wins li small { display: block; font: 13px var(--mono); color: var(--dim); }
+  .wins li button { background: none; border: 0; color: var(--dim); font-size: 20px; line-height: 1; padding: 0 4px; }
+  .wins li button:hover { color: var(--red); }
+  .more { display: none; gap: 10px; }
+  .more.on { display: grid; }
+  .out { position: sticky; top: 84px; }
+  .verdict { border-radius: 20px; padding: 26px; border: 1px solid var(--line); background: var(--bg2); }
+  .verdict.ok { border-color: #3d7a4e; background: #0f1a13; }
+  .verdict.no { border-color: #7a2a35; background: #1a0f12; }
+  .verdict.wait { border-color: #7a6326; background: #1a160d; }
+  .verdict .tag { font: 13px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .verdict h3 { font: 600 clamp(26px, 3vw, 36px)/1.05 var(--display); text-transform: uppercase; margin: 8px 0 10px; }
+  .verdict p { margin: 0; color: var(--muted); }
+  .checks { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+  .checks li { display: grid; grid-template-columns: 64px 1fr; gap: 12px; font-size: 15px; color: var(--muted); }
+  .checks li b { font: 12px/1.9 var(--mono); letter-spacing: .1em; text-transform: uppercase; text-align: center; border-radius: 6px; height: 22px; }
+  .checks .y b { background: #1d3a26; color: #8fd6a2; }
+  .checks .n b { background: #3a1d22; color: #f09aa6; }
+  .checks .q b { background: #3a321d; color: #f0d48f; }
+  .checks li span strong { color: var(--text); font-weight: 600; }
+  .opts { margin-top: 22px; }
+  .opts h4 { font: 600 15px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+  .opts p { margin: 0 0 10px; font-size: 14px; color: var(--dim); }
+  .opts ul { list-style: none; margin: 0; padding: 0; max-height: 340px; overflow: auto; border-top: 1px solid var(--line); }
+  .opts li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .opts li a { text-decoration: none; }
+  .opts li a:hover { color: var(--gold); text-decoration: underline; }
+  .opts li small { display: block; font: 13px var(--mono); color: var(--dim); }
+  .share { margin-top: 16px; font: 13px var(--mono); color: var(--dim); }
+  .share button { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+  @media (max-width: 860px) { .ck { grid-template-columns: 1fr; } .out { position: static; } }
+  @media (max-width: 520px) { .ck form { padding: 18px; } .row2 { grid-template-columns: 1fr; } .checks li { grid-template-columns: 54px 1fr; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="54.3" cy="100.6" rx="3.60" ry="9.00" transform="rotate(76.0 54.3 100.6)" fill="#f0c24b"/><ellipse cx="42.0" cy="103.4" rx="3.47" ry="8.69" transform="rotate(90.5 42.0 103.4)" fill="#f0c24b"/><ellipse cx="35.3" cy="92.7" rx="3.35" ry="8.37" transform="rotate(105.0 35.3 92.7)" fill="#f0c24b"/><ellipse cx="23.2" cy="89.3" rx="3.22" ry="8.05" transform="rotate(119.5 23.2 89.3)" fill="#f0c24b"/><ellipse cx="22.5" cy="76.7" rx="3.10" ry="7.74" transform="rotate(134.0 22.5 76.7)" fill="#f0c24b"/><ellipse cx="13.6" cy="67.8" rx="2.97" ry="7.42" transform="rotate(148.5 13.6 67.8)" fill="#f0c24b"/><ellipse cx="19.2" cy="56.4" rx="2.84" ry="7.11" transform="rotate(163.0 19.2 56.4)" fill="#f0c24b"/><ellipse cx="15.7" cy="44.3" rx="2.72" ry="6.79" transform="rotate(177.5 15.7 44.3)" fill="#f0c24b"/><ellipse cx="26.0" cy="37.1" rx="2.59" ry="6.48" transform="rotate(192.0 26.0 37.1)" fill="#f0c24b"/><ellipse cx="28.9" cy="24.8" rx="2.47" ry="6.16" transform="rotate(206.5 28.9 24.8)" fill="#f0c24b"/><ellipse cx="65.7" cy="100.6" rx="3.60" ry="9.00" transform="rotate(-76.0 65.7 100.6)" fill="#f0c24b"/><ellipse cx="78.0" cy="103.4" rx="3.47" ry="8.69" transform="rotate(-90.5 78.0 103.4)" fill="#f0c24b"/><ellipse cx="84.7" cy="92.7" rx="3.35" ry="8.37" transform="rotate(-105.0 84.7 92.7)" fill="#f0c24b"/><ellipse cx="96.8" cy="89.3" rx="3.22" ry="8.05" transform="rotate(-119.5 96.8 89.3)" fill="#f0c24b"/><ellipse cx="97.5" cy="76.7" rx="3.10" ry="7.74" transform="rotate(-134.0 97.5 76.7)" fill="#f0c24b"/><ellipse cx="106.4" cy="67.8" rx="2.97" ry="7.42" transform="rotate(-148.5 106.4 67.8)" fill="#f0c24b"/><ellipse cx="100.8" cy="56.4" rx="2.84" ry="7.11" transform="rotate(-163.0 100.8 56.4)" fill="#f0c24b"/><ellipse cx="104.3" cy="44.3" rx="2.72" ry="6.79" transform="rotate(-177.5 104.3 44.3)" fill="#f0c24b"/><ellipse cx="94.0" cy="37.1" rx="2.59" ry="6.48" transform="rotate(-192.0 94.0 37.1)" fill="#f0c24b"/><ellipse cx="91.1" cy="24.8" rx="2.47" ry="6.16" transform="rotate(-206.5 91.1 24.8)" fill="#f0c24b"/></svg>Laurel</a>
+  <a class="btn btn-sm" href="../#waitlist" data-goatcounter-click="festivals-en-nav">Get my route</a>
+</div></nav>
+
+<header class="wrap">
+  <p class="kicker"><a href="../">Laurel</a> · <a href="../oscar-qualifying/">Oscar-qualifying festivals</a></p>
+  <h1>Can your short <span class="serif">go to the Oscars?</span></h1>
+  <p class="lede">Answer a few questions about your short and the festivals it has won at. You'll see whether it qualifies for the Academy Awards, for which year, and what's still open if it doesn't yet.</p>
+  <p class="meta">Based on the Academy's rules for the <a href="https://www.oscars.org/sites/oscars/files/2026-05/99th%20Live%20Action%20Short%20Rules.pdf" target="_blank" rel="noopener">live action</a>, <a href="https://www.oscars.org/sites/oscars/files/2026-05/99th%20Animated%20Short%20Rules.pdf" target="_blank" rel="noopener">animated</a> and <a href="https://www.oscars.org/sites/oscars/files/2026-05/99th%20Documentary%20Short%20Rules.pdf" target="_blank" rel="noopener">documentary</a> short film awards and the <a href="https://www.oscars.org/sites/oscars/files/2026-05/99AA_Shorts%20Qualifying%20Festivals.pdf" target="_blank" rel="noopener">qualifying festival list</a>, 99th Awards. Checked December 23, 2026. It's a guide, not a ruling: the Academy decides.</p>
+</header>
+
+<section><div class="wrap ck">
+  <form id="ck" novalidate>
+    <fieldset><legend>Type of short</legend>
+      <div class="seg">
+        <label><input type="radio" name="type" value="l"><span>Live action</span></label>
+        <label><input type="radio" name="type" value="a"><span>Animation</span></label>
+        <label><input type="radio" name="type" value="d"><span>Documentary</span></label>
+      </div>
+      <div class="more" id="animMore"><label class="chk"><input type="checkbox" name="anim75"> At least 75% of the running time, without credits, is animation</label></div>
+    </fieldset>
+    <div class="row2">
+      <div><label class="lab" for="mins">Running time (min)</label><input type="number" id="mins" name="mins" min="1" max="200" step="1" inputmode="numeric" placeholder="e.g. 14"></div>
+      <div><span class="lab" id="doneL">Finished in</span><div class="mp" id="done" role="group" aria-labelledby="doneL"><select data-p="m" aria-label="Month"><option value="">Month</option><option value="01">January</option><option value="02">February</option><option value="03">March</option><option value="04">April</option><option value="05">May</option><option value="06">June</option><option value="07">July</option><option value="08">August</option><option value="09">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select><select data-p="y" aria-label="Year finished"><option value="">Year</option></select></div></div>
+    </div>
+    <fieldset><legend>About it</legend>
+      <label class="chk"><input type="checkbox" name="english"> The dialogue is in English, or it has English subtitles</label>
+      <label class="chk"><input type="checkbox" name="student"> It's a student film</label>
+      <label class="chk"><input type="checkbox" name="online"> It has been online, on TV or streaming</label>
+    </fieldset>
+    <fieldset><legend>Qualifying wins</legend>
+      <ul class="wins" id="wins"></ul>
+      <div class="win-add">
+        <input type="text" id="fest" list="festList" placeholder="Festival (type to search)" aria-label="Festival" autocomplete="off">
+        <datalist id="festList"><option value="AFI Fest"><option value="ALCINE – Festival de Cine de Alcalá de Henares"><option value="Alexandria Short Film Festival"><option value="AmDocs – American Documentary and Animation Film Festival"><option value="American Black Film Festival"><option value="Anifilm – International Festival of Animated Films"><option value="Anima – The Brussels Animation Film Festival"><option value="Animafest Zagreb – World Festival of Animated Film"><option value="Animation Dingle"><option value="Animator International Animated Film Festival"><option value="Animayo – Summit &amp; International Film Festival of Animation, Visual Effects and Video Games"><option value="Animest International Animation Film Festival"><option value="Ann Arbor Film Festival"><option value="Annecy International Animation Film Festival"><option value="Aspen Shortsfest"><option value="Athens International Film + Video Festival"><option value="Atlanta Film Festival"><option value="Austin Film Festival"><option value="BAFTA (British Academy of Film and Television Arts)"><option value="Bali International Film Festival"><option value="Beirut Shorts International Film Festival"><option value="Bengaluru International Short Film Festival"><option value="Berlin International Film Festival (Berlinale)"><option value="Big Sky Documentary Film Festival"><option value="BitBang International Animation Festival"><option value="BlackStar Film Festival"><option value="Bogoshorts – Bogotá Short Film Festival"><option value="BronzeLens Film Festival"><option value="Brussels Short Film Festival"><option value="Bucheon International Animation Festival"><option value="Busan International Short Film Festival"><option value="Cairo International Film Festival"><option value="Calgary International Film Festival"><option value="Camden International Film Festival"><option value="Canadian Screen Awards (Academy of Canadian Cinema &amp; Television)"><option value="Cannes International Film Festival"><option value="Cartagena de Indias International Film Festival – FICCI"><option value="Chicago International Children&#x27;s Film Festival"><option value="Chicago International Film Festival"><option value="Chilemonos International Animation Festival"><option value="Cinanima – International Animated Film Festival of Espinho"><option value="Cinequest Film Festival"><option value="Clermont-Ferrand International Short Film Festival"><option value="Cleveland International Film Festival"><option value="Cork International Film Festival"><option value="Curtas Vila do Conde – International Film Festival"><option value="César Awards (French Academy of Cinema)"><option value="Dallas International Film Festival"><option value="David di Donatello Awards"><option value="deadCenter Film Festival"><option value="Doc Edge Festival"><option value="DOC NYC"><option value="Docaviv International Documentary Film Festival"><option value="Doclisboa International Film Festival"><option value="DOK Leipzig – International Leipzig Festival for Documentary and Animated Film"><option value="Drama International Short Film Festival"><option value="Durban International Film Festival"><option value="Edmonton International Film Festival"><option value="EnergaCamerimage International Film Festival"><option value="Fantoche International Animation Film Festival"><option value="FESPACO – Pan African Film and Television Festival of Ouagadougou"><option value="Fest Anča International Animation Festival"><option value="Festival du Nouveau Cinéma"><option value="Festival Internacional de Cine de Lebu – Cinelebu"><option value="FICX – Gijón International Film Festival"><option value="Flickerfest International Short Film Festival"><option value="Florida Film Festival"><option value="Foyle Film Festival"><option value="Friss Hús Budapest International Short Film Festival"><option value="Full Frame Documentary Film Festival"><option value="Galway Film Fleadh"><option value="German Short Film Award"><option value="Go Short – International Short Film Festival Nijmegen"><option value="Goya Awards (Spanish Academy of Cinematographic Arts and Sciences)"><option value="Guadalajara International Film Festival"><option value="Guanajuato International Film Festival"><option value="Göteborg Film Festival"><option value="Haifa International Film Festival"><option value="Hamptons International Film Festival"><option value="Hawaii International Film Festival"><option value="Hiroshima Animation Season"><option value="HollyShorts Film Festival"><option value="Hong Kong International Film Festival"><option value="Hot Docs Canadian International Documentary Festival"><option value="Hot Springs Documentary Film Festival"><option value="Huesca International Film Festival"><option value="IDFA – International Documentary Film Festival Amsterdam"><option value="Imaginaria Film Festival"><option value="imagineNATIVE Film + Media Arts Festival"><option value="In the Palace International Short Film Festival"><option value="Indy Shorts International Film Festival"><option value="Interfilm International Short Film Festival Berlin"><option value="International Documentary and Short Film Festival of Kerala"><option value="International Short Film Festival Oberhausen"><option value="Internationale Kurzfilmtage Winterthur"><option value="Irish Film &amp; Television Awards"><option value="It&#x27;s All True – International Documentary Film Festival"><option value="Izmir International Short Film Festival"><option value="Jerusalem Film Festival"><option value="JIIFF – José Ignacio International Film Festival"><option value="Kaboom Animation Festival"><option value="Krakow Film Festival"><option value="LA Shorts International Film Festival"><option value="Leeds International Film Festival"><option value="Leuven International Short Film Festival"><option value="Locarno International Film Festival"><option value="Los Angeles Asian Pacific Film Festival"><option value="Los Angeles Latino International Film Festival (LALIFF)"><option value="Manchester Animation Festival"><option value="Melbourne International Film Festival"><option value="Morelia International Film Festival"><option value="Mountainfilm"><option value="Nashville Film Festival"><option value="New Hampshire Film Festival"><option value="New Orleans Film Festival"><option value="New York International Children&#x27;s Film Festival"><option value="Nordisk Panorama Film Festival"><option value="OFF – Odense International Film Festival"><option value="Ophir Awards – The Israel Film Academy"><option value="Ottawa International Animation Festival"><option value="Out On Film – Atlanta&#x27;s International LGBTQ Film Festival"><option value="Palm Springs International ShortFest"><option value="Pan African Film &amp; Arts Festival"><option value="Provincetown International Film Festival"><option value="Raindance Film Festival"><option value="Reel Sisters of the Diaspora Film Festival"><option value="REGARD – Saguenay International Film Festival"><option value="Rio de Janeiro International Short Film Festival – Curta Cinema"><option value="Riverrun International Film Festival"><option value="Run&amp;Shoot Filmworks – Martha&#x27;s Vineyard African American Film Festival"><option value="San Francisco International Film Festival"><option value="San Francisco Jewish Film Festival"><option value="San Jose International Short Film Festival"><option value="San Luis Obispo International Film Festival"><option value="Santa Barbara International Film Festival"><option value="Santa Fe International Film Festival"><option value="Sarajevo Film Festival"><option value="Seattle International Film Festival"><option value="Sebastopol Documentary Film Festival"><option value="Sheffield DocFest – International Documentary Festival Sheffield"><option value="Short Shorts Film Festival"><option value="Show Me Shorts Film Festival"><option value="SIGGRAPH"><option value="Singapore International Film Festival"><option value="Sitges International Fantastic Film Festival of Catalonia"><option value="Slamdance Film Festival"><option value="South by Southwest (SXSW)"><option value="Spark Animation"><option value="St Kilda Film Festival"><option value="St. Louis International Film Festival"><option value="Stuttgart Festival of Animated Film"><option value="Sundance Film Festival"><option value="Sydney Film Festival"><option value="Taipei Golden Horse Film Festival (Golden Horse Awards)"><option value="Tallinn Black Nights Film Festival"><option value="Tampere Film Festival"><option value="Tasveer Film Festival"><option value="Tehran International Short Film Festival"><option value="The Norwegian Short Film Festival"><option value="Thomas Edison Film Festival"><option value="Tirana International Film Festival"><option value="Toronto International Film Festival"><option value="Tribeca Film Festival"><option value="Uppsala International Short Film Festival"><option value="Urbanworld Film Festival"><option value="Venice International Film Festival"><option value="Vienna Shorts – International Film Festival"><option value="Vilnius Short Film Festival"><option value="Visions du Réel International Film Festival"><option value="Warsaw International Film Festival"><option value="Woodstock Film Festival"><option value="ZINEBI – International Festival of Documentaries and Short Films of Bilbao"></datalist>
+        <select id="award" disabled aria-label="Award won"><option>Pick a festival first</option></select>
+        <div class="mp" id="wonOn" role="group" aria-label="When it won"><select data-p="m" aria-label="Month"><option value="">Month</option><option value="01">January</option><option value="02">February</option><option value="03">March</option><option value="04">April</option><option value="05">May</option><option value="06">June</option><option value="07">July</option><option value="08">August</option><option value="09">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select><select data-p="y" aria-label="Year it won"><option value="">Year</option></select></div>
+        <button type="button" class="btn-s" id="addWin">Add this win</button>
+      </div>
+      <label class="chk"><input type="checkbox" name="saa"> It won a Gold, Silver or Bronze medal at the 2026 Student Academy Awards</label>
+      <label class="chk"><input type="checkbox" name="run"> It had a theatrical run in a qualifying US city</label>
+      <div class="more" id="runMore">
+        <select name="metro" aria-label="Metro area">
+          <option>Los Angeles County</option><option>New York City</option><option>the Bay Area</option>
+          <option>Chicago (Cook County)</option><option>Dallas-Fort Worth</option><option>Atlanta (Fulton County)</option>
+        </select>
+        <label class="lab" for="runOn" style="margin:0">First day of a 7-day run, one paid screening a day or more</label>
+        <input type="date" id="runOn" name="runOn" min="2020-01-01">
+      </div>
+    </fieldset>
+  </form>
+  <div class="out" id="out" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap cta">
+  <div><h2>Which festivals <span class="serif">first?</span></h2>
+  <p>Laurel plans festival routes for short films: where to premiere, which order keeps an Oscar shot open, and what the entry fees add up to. The English version is in early access.</p></div>
+  <a class="btn" href="../#waitlist" data-goatcounter-click="oscar-check-cta">Get my route →</a>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Can a short film qualify for the Oscars without a theatrical release?</summary><p>Yes. Winning one of the awards on the Academy&#x27;s Short Films Qualifying Festival List qualifies it, regardless of any earlier non-theatrical exhibition. A Gold, Silver or Bronze medal at the Student Academy Awards also qualifies it.</p></details><details><summary>Can my short be on YouTube or Vimeo and still qualify for the Oscars?</summary><p>Through a qualifying festival award or a Student Academy Award medal, yes. Through a theatrical run, no: a short that qualifies with a run can&#x27;t be shown outside cinemas before it, beyond 15% of its running time.</p></details><details><summary>How long after finishing a short can it qualify for the Oscars?</summary><p>The qualification has to take place within two years of the film&#x27;s completion date.</p></details><details><summary>What counts as a qualifying theatrical run for a short?</summary><p>At least seven consecutive days in the same commercial cinema, with at least one screening a day for paid admission, in Los Angeles County, New York City, the Bay Area, Chicago (Cook County), Dallas-Fort Worth or Atlanta (Fulton County). Student films can&#x27;t qualify this way.</p></details><details><summary>When are the deadlines for the 100th Academy Awards?</summary><p>The Academy hadn&#x27;t published the 100th Awards rules when we checked (December 23, 2026). For the 99th Awards, shorts that qualified from October 1, 2025 to June 30, 2026 had to be submitted by August 13, 2026, and those that qualified from July 1 to September 30, 2026 by October 8, 2026.</p></details>
+  <p class="dl" style="margin-top:22px"><a href="../oscar-qualifying/">All 172 Oscar-qualifying festivals</a> · <a href="../">Laurel in English</a></p>
+</div></section>
+
+<script>
+(function () {
+  var F = [{"n":"Goya Awards (Spanish Academy of Cinematographic Arts and Sciences)","s":"","w":"https://www.premiosgoya.com","p":"Spain","u":0,"a":[["Best Animated Short Film","a"],["Best Documentary Short Film","d"],["Best Fiction Short Film","l"]]},{"n":"César Awards (French Academy of Cinema)","s":"","w":"https://www.academie-cinema.org","p":"France","u":0,"a":[["Best Short Fiction Film","l"],["Best Animated Short Film","a"],["Best Documentary Short Film","d"]]},{"n":"AFI Fest","s":"afi-fest","w":"https://fest.afi.com","p":"California","u":1,"a":[["Grand Jury Prize – Animated Short","a"],["Grand Jury Prize – Documentary Short","d"],["Grand Jury Prize – Live Action Short","l"]]},{"n":"ALCINE – Festival de Cine de Alcalá de Henares","s":"","w":"https://www.alcine.org","p":"Spain","u":0,"a":[["First Prize National Competition","x"],["First Prize European Competition","x"]]},{"n":"Alexandria Short Film Festival","s":"","w":"https://www.alex-sff.com","p":"Egypt","u":0,"a":[["Hypatia Award (Live Action Fiction)","l"]]},{"n":"AmDocs – American Documentary and Animation Film Festival","s":"amdocs","w":"https://www.amdocfilmfest.com","p":"California","u":1,"a":[["Best Documentary Short","d"],["Best Animated Short","a"]]},{"n":"American Black Film Festival","s":"american-black-film-festival","w":"https://www.abff.com","p":"Florida","u":1,"a":[["Best Short Film Award","x"]]},{"n":"Anifilm – International Festival of Animated Films","s":"","w":"https://www.anifilm.cz","p":"Czech Republic","u":0,"a":[["International Short Films Competition: Best Short Film","x"]]},{"n":"Anima – The Brussels Animation Film Festival","s":"","w":"https://www.animafestival.be/en","p":"Belgium","u":0,"a":[["Grand Prix Anima for Best International Short Film","a"]]},{"n":"Animation Dingle","s":"","w":"https://www.animationdingle.com","p":"Ireland","u":0,"a":[["Best Irish Professional Short","x"]]},{"n":"Animator International Animated Film Festival","s":"","w":"https://www.animator-festival.com","p":"Poland","u":0,"a":[["Grand Jury Prize – The Golden Pegasus","a"]]},{"n":"Animayo – Summit & International Film Festival of Animation, Visual Effects and Video Games","s":"","w":"https://www.animayo.com","p":"Spain","u":0,"a":[["Grand Jury Award","x"],["Best Short Film from a Spanish-Speaking Country","x"]]},{"n":"Animest International Animation Film Festival","s":"","w":"https://www.animest.ro","p":"Romania","u":0,"a":[["Animest Trophy","x"],["Best Romanian Film","x"]]},{"n":"Ann Arbor Film Festival","s":"ann-arbor-film-festival","w":"https://www.aafilmfest.org","p":"Michigan","u":1,"a":[["Ken Burns Award for Best of the Festival","x"],["Chris Frayne Award for Best Animated Film","a"],["Lawrence Kasdan Award for Best Narrative Film","l"]]},{"n":"Annecy International Animation Film Festival","s":"","w":"https://www.annecyfestival.com/en","p":"France","u":0,"a":[["Cristal for a Short Film","a"],["Best Jury Award – Short Films Competition","x"]]},{"n":"Aspen Shortsfest","s":"aspen-shortsfest","w":"https://www.aspenfilm.org","p":"Colorado","u":1,"a":[["Best Animation","a"],["Best Comedy","l"],["Best Documentary","d"],["Best Drama","l"],["Best Short Short (under 10 minutes)","x"]]},{"n":"Athens International Film + Video Festival","s":"athens-international-film-video-festival","w":"https://www.athensfest.org","p":"Ohio","u":1,"a":[["1st Prize Animation Short","a"],["1st Prize Narrative Short","l"]]},{"n":"Atlanta Film Festival","s":"atlanta-film-festival","w":"https://www.atlantafilmfestival.com","p":"Georgia","u":1,"a":[["Best Animated Short","a"],["Best Documentary Short","d"],["Best Narrative Short","l"]]},{"n":"Austin Film Festival","s":"austin-film-festival","w":"https://www.austinfilmfestival.com","p":"Texas","u":1,"a":[["Animated Short Jury Award","a"],["Documentary Short Jury Award","d"],["Narrative Short Jury Award","l"]]},{"n":"Bali International Film Festival","s":"","w":"https://www.balinale.com","p":"Indonesia","u":0,"a":[["Best Short Film","x"]]},{"n":"Beirut Shorts International Film Festival","s":"","w":"https://www.beirutshorts.com","p":"Lebanon","u":0,"a":[["Best Short Live Action (Fiction)","l"],["Best Short Documentary","d"],["Best Short Animation","a"]]},{"n":"Bengaluru International Short Film Festival","s":"","w":"https://www.bisff.in","p":"India","u":0,"a":[["Best Film in International Competition Section","x"],["Best Film in Indian Competition Section","x"],["Best Film in Animated Section","a"]]},{"n":"Berlin International Film Festival (Berlinale)","s":"","w":"https://www.berlinale.de","p":"Germany","u":0,"a":[["Golden Bear for Best Short Film","x"]]},{"n":"Big Sky Documentary Film Festival","s":"big-sky-documentary-film-festival","w":"https://www.bigskyfilmfest.org","p":"Montana","u":1,"a":[["Best Short Competition","x"],["Best Mini-Doc Competition","d"]]},{"n":"BitBang International Animation Festival","s":"","w":"https://www.bitbangclub.com","p":"Argentina","u":0,"a":[["International Animated Short Film","a"],["Latin American Animated Short Film","a"]]},{"n":"BlackStar Film Festival","s":"blackstar-film-festival","w":"https://www.blackstarfest.org","p":"Pennsylvania","u":1,"a":[["Short Documentary Jury Award","d"],["Short Narrative Jury Award","l"]]},{"n":"Bogoshorts – Bogotá Short Film Festival","s":"","w":"https://www.bogoshorts.com","p":"Colombia","u":0,"a":[["Santa Lucia for Best Animation Short Film (National Competition)","a"],["Santa Lucia for Best Documentary Short Film (National Competition)","d"],["Santa Lucia for Best Fiction Short Film (National Competition)","l"]]},{"n":"BAFTA (British Academy of Film and Television Arts)","s":"","w":"https://www.bafta.org","p":"UK","u":0,"a":[["British Short Film","x"],["British Short Animation","a"]]},{"n":"BronzeLens Film Festival","s":"bronzelens-film-festival","w":"https://www.bronzelens.com","p":"Georgia","u":1,"a":[["Best Short","x"]]},{"n":"Brussels Short Film Festival","s":"","w":"https://www.bsff.be","p":"Belgium","u":0,"a":[["International Grand Prize","x"],["National Grand Prize","x"]]},{"n":"Bucheon International Animation Festival","s":"","w":"https://www.bifan.kr","p":"South Korea","u":0,"a":[["BIAF Grand Prize","x"]]},{"n":"Busan International Short Film Festival","s":"","w":"https://www.bisff.org","p":"South Korea","u":0,"a":[["Grand Prix in International Competition","x"],["Grand Prix in Korean Competition","x"]]},{"n":"Cairo International Film Festival","s":"","w":"https://www.ciff.org.eg","p":"Egypt","u":0,"a":[["Youssef Chahine Award for Best Short Film","x"]]},{"n":"Calgary International Film Festival","s":"","w":"https://www.ciffcalgary.ca","p":"Canada","u":0,"a":[["Grand Jury Prize – Best Overall Short Film","x"]]},{"n":"Camden International Film Festival","s":"camden-international-film-festival","w":"https://pointsnorthinstitute.org/ciff","p":"Maine","u":1,"a":[["Best Short","x"]]},{"n":"Canadian Screen Awards (Academy of Canadian Cinema & Television)","s":"","w":"https://www.academy.ca","p":"Canada","u":0,"a":[["Best Animated Short","a"],["Best Live Action Short Drama","l"],["Best Short Documentary","d"]]},{"n":"Cannes International Film Festival","s":"","w":"https://www.festival-cannes.com","p":"France","u":0,"a":[["Palme d’Or – Best Short Film","x"]]},{"n":"Cartagena de Indias International Film Festival – FICCI","s":"","w":"https://www.ficcifestival.com","p":"Colombia","u":0,"a":[["Best Short Film","x"]]},{"n":"Chicago International Children's Film Festival","s":"chicago-international-childrens-film-festival","w":"https://www.facets.org/cicff","p":"Illinois","u":1,"a":[["Best Animated Short","a"],["Best Live Action Short","l"]]},{"n":"Chicago International Film Festival","s":"chicago-international-film-festival","w":"https://www.chicagofilmfestival.com","p":"Illinois","u":1,"a":[["Gold Hugo – Animated Short Film Competition","a"],["Gold Hugo – Documentary Short Film Competition","d"],["Gold Hugo – Live Action Short Film Competition","l"]]},{"n":"Chilemonos International Animation Festival","s":"","w":"https://www.chilemonos.com","p":"Chile","u":0,"a":[["Latin American Animated Short Film Competition","a"],["International Animated Short Film Competition","a"]]},{"n":"Cinanima – International Animated Film Festival of Espinho","s":"","w":"https://www.cinanima.pt","p":"Portugal","u":0,"a":[["Grand Prize – City of Espinho Award","x"]]},{"n":"Cinequest Film Festival","s":"cinequest-film-festival","w":"https://www.cinequest.org","p":"California","u":1,"a":[["Best Short Animated Film","a"],["Best Short Narrative Film Comedy","l"],["Best Short Narrative Film Drama","l"]]},{"n":"Clermont-Ferrand International Short Film Festival","s":"","w":"https://www.clermont-filmfest.org","p":"France","u":0,"a":[["Grand Prix (International)","x"],["Grand Prix (National – French Competition)","x"]]},{"n":"Cleveland International Film Festival","s":"cleveland-international-film-festival","w":"https://www.clevelandfilm.org","p":"Ohio","u":1,"a":[["Best Animated Short Film","a"],["Best Documentary Short Film","d"],["Best Live Action Short Film","l"]]},{"n":"Cork International Film Festival","s":"","w":"https://www.corkfilmfest.org","p":"Ireland","u":0,"a":[["Grand Prix International Short","x"],["Grand Prix Irish Short","x"],["Grand Prix Documentary Short","d"]]},{"n":"Curtas Vila do Conde – International Film Festival","s":"","w":"https://www.festival.curtas.pt","p":"Portugal","u":0,"a":[["Grand Prix – International Competition","x"],["Best Short Film Prize – Portuguese Competition","x"]]},{"n":"Dallas International Film Festival","s":"dallas-international-film-festival","w":"https://www.dallasfilm.org/diff","p":"Texas","u":1,"a":[["Grand Jury Prize – Best Animated Short Film","a"],["Grand Jury Prize – Best Documentary Short Film","d"],["Grand Jury Prize – Best Narrative Short Film","l"]]},{"n":"deadCenter Film Festival","s":"deadcenter-film-festival","w":"https://www.deadcenterfilm.org","p":"Oklahoma","u":1,"a":[["Best Animated Short","a"],["Best Documentary Short","d"],["Best Live Action Short","l"]]},{"n":"Doc Edge Festival","s":"","w":"https://www.docedge.nz","p":"New Zealand","u":0,"a":[["Best International Short","x"],["Best New Zealand Short","x"]]},{"n":"DOC NYC","s":"doc-nyc","w":"https://www.docnyc.net","p":"New York","u":1,"a":[["DOC NYC Shorts Grand Jury Prize","d"]]},{"n":"Docaviv International Documentary Film Festival","s":"","w":"https://www.docaviv.co.il","p":"Israel","u":0,"a":[["Best Short Film Award","x"]]},{"n":"Doclisboa International Film Festival","s":"","w":"https://www.doclisboa.org","p":"Portugal","u":0,"a":[["Best Short Film","x"]]},{"n":"Drama International Short Film Festival","s":"","w":"https://www.dramafilmfestival.gr/en","p":"Greece","u":0,"a":[["Golden Dionysus – National Competition","x"],["Grand Prix – International Competition","x"]]},{"n":"Durban International Film Festival","s":"","w":"https://www.ccadiff.ukzn.ac.za","p":"South Africa","u":0,"a":[["Best Short Film","x"]]},{"n":"Edmonton International Film Festival","s":"","w":"https://www.edmontonfilmfest.com","p":"Canada","u":0,"a":[["Grand Jury Award for Best Animated Short Film","a"],["Grand Jury Award for Best Live Action Short Film","l"],["Grand Jury Award for Best Documentary Short Film","d"]]},{"n":"EnergaCamerimage International Film Festival","s":"","w":"https://www.camerimage.pl","p":"Poland","u":0,"a":[["Golden Frog for Short Documentary","d"]]},{"n":"Fantoche International Animation Film Festival","s":"","w":"https://www.fantoche.ch/en","p":"Switzerland","u":0,"a":[["Best Film – International Competition","x"]]},{"n":"Fest Anča International Animation Festival","s":"","w":"https://www.festanca.sk/en","p":"Slovakia","u":0,"a":[["Best Animated Short","a"],["Best Slovak Animated Short","a"]]},{"n":"FESPACO – Pan African Film and Television Festival of Ouagadougou","s":"","w":"https://fespaco.bf","p":"Burkina Faso","u":0,"a":[["Golden Foal – Documentary Short Category","d"]]},{"n":"Festival du Nouveau Cinéma","s":"","w":"https://www.nouveaucinema.ca","p":"Canada","u":0,"a":[["Best Short Film – International Competition - Loup Argenté","x"]]},{"n":"Festival Internacional de Cine de Lebu – Cinelebu","s":"","w":"https://www.cinelebu.cl","p":"Chile","u":0,"a":[["Best Short Film, International Fiction","l"],["Best Short Film, National Fiction","l"],["Best Short Film, International Animation","a"]]},{"n":"FICX – Gijón International Film Festival","s":"","w":"https://www.gijonfilmfestival.com","p":"Spain","u":0,"a":[["Principality of Asturias Award for Best Short Film","x"]]},{"n":"Flickerfest International Short Film Festival","s":"","w":"https://www.flickerfest.com.au","p":"Australia","u":0,"a":[["Best International Short Film","x"],["Best Australian Short Film","x"],["Yoram Gross Award for Best International Animation","a"],["Best Documentary Short Film","d"]]},{"n":"Florida Film Festival","s":"florida-film-festival","w":"https://www.floridafilmfestival.com","p":"Florida","u":1,"a":[["Grand Jury Award: Best Animated Short","a"],["Grand Jury Award: Best Documentary Short","d"],["Grand Jury Award: Best Narrative Short","l"]]},{"n":"Foyle Film Festival","s":"","w":"https://www.foylefilmfestival.org","p":"Northern Ireland","u":0,"a":[["Best International Short Film","x"],["Best Irish Short Film","x"],["Best Animated Short Film","a"]]},{"n":"Friss Hús Budapest International Short Film Festival","s":"","w":"https://www.frisshusbudapest.com/en","p":"Hungary","u":0,"a":[["Best Hungarian Live-Action Short Film","l"],["Best Hungarian Animation","a"]]},{"n":"Full Frame Documentary Film Festival","s":"full-frame-documentary-film-festival","w":"https://www.fullframefest.org","p":"North Carolina","u":1,"a":[["Full Frame Jury Award for Best Short","x"]]},{"n":"Galway Film Fleadh","s":"","w":"https://www.galwayfilmfleadh.com","p":"Ireland","u":0,"a":[["James Horgan Award for the Best Animation Short","a"],["Best Short Documentary","d"],["Tiernan McBride Award for Best Fiction Short","l"]]},{"n":"German Short Film Award","s":"","w":"https://www.deutscher-kurzfilmpreis.de","p":"Germany","u":0,"a":[["Animated Film (1 min. – 30 min.)","a"],["Documentary Film (1 min. – 30 min.)","d"],["Live Action (1 min. – 10 min.)","l"],["Live Action (10 min. – 30 min.)","l"]]},{"n":"Go Short – International Short Film Festival Nijmegen","s":"","w":"https://www.goshort.nl","p":"Netherlands","u":0,"a":[["Best European Short Animation Film","a"],["Best European Short Documentary Film","d"],["Best European Short Fiction Film","l"],["Best Dutch Short Film","x"]]},{"n":"Göteborg Film Festival","s":"","w":"https://www.goteborgfilmfestival.se","p":"Sweden","u":0,"a":[["Dragon Award Best Swedish Short","x"]]},{"n":"Guadalajara International Film Festival","s":"","w":"https://www.ficg.mx","p":"Mexico","u":0,"a":[["Best Ibero-American Short Film","x"],["Rigo Mora Award for Best International Animated Short Film","a"]]},{"n":"Guanajuato International Film Festival","s":"","w":"https://www.giff.mx","p":"Mexico","u":0,"a":[["Best Short Animation","a"],["Best Short Documentary International","d"],["Best Short Fiction International","l"],["Best Mexican Short Documentary","d"]]},{"n":"Haifa International Film Festival","s":"","w":"https://www.haifaff.co.il","p":"Israel","u":0,"a":[["Best Independent Film Award (Israeli Short Film Competition)","x"]]},{"n":"Hamptons International Film Festival","s":"hamptons-international-film-festival","w":"https://www.hamptonsfilmfest.org","p":"New York","u":1,"a":[["Best Narrative Short","l"],["Best Documentary Short","d"]]},{"n":"Hawaii International Film Festival","s":"hawaii-international-film-festival","w":"https://www.hiff.org","p":"Hawaii","u":1,"a":[["Best Short Film","x"],["Made in Hawaii Best Short Film","x"]]},{"n":"Hiroshima Animation Season","s":"","w":"https://www.animation.hiroshimafest.org/en","p":"Japan","u":0,"a":[["Grand Prix","x"]]},{"n":"HollyShorts Film Festival","s":"hollyshorts-film-festival","w":"https://www.hollyshorts.com","p":"California","u":1,"a":[["Best Short Film Grand Prize","x"],["Best Animation Short Film","a"],["Best Live Action Short Film","l"],["Best Documentary Short Film","d"]]},{"n":"Hong Kong International Film Festival","s":"","w":"https://www.hkiff.org.hk","p":"Hong Kong","u":0,"a":[["Short Film Competition – Firebird Award","x"]]},{"n":"Hot Docs Canadian International Documentary Festival","s":"","w":"https://www.hotdocs.ca","p":"Canada","u":0,"a":[["Best International Short Documentary","d"],["Betty Youson Award for Best Canadian Short Documentary","d"]]},{"n":"Hot Springs Documentary Film Festival","s":"hot-springs-documentary-film-festival","w":"https://www.hsdfi.org","p":"Arkansas","u":1,"a":[["Best Documentary Short","d"]]},{"n":"Huesca International Film Festival","s":"","w":"https://www.huesca-filmfestival.com","p":"Spain","u":0,"a":[["1st Prize - International Danzante Award","x"],["1st Prize - Ibero-American Danzante Award","x"],["1st prize - Documentary Danzante Award","d"]]},{"n":"IDFA – International Documentary Film Festival Amsterdam","s":"","w":"https://www.idfa.nl","p":"Netherlands","u":0,"a":[["IDFA Award for Best Short Documentary","d"]]},{"n":"Imaginaria Film Festival","s":"","w":"https://www.imaginaria.eu","p":"Italy","u":0,"a":[["Best Animated Short Film","a"]]},{"n":"imagineNATIVE Film + Media Arts Festival","s":"","w":"https://www.imaginenative.org","p":"Canada","u":0,"a":[["Best Live Action Short Award","l"]]},{"n":"In the Palace International Short Film Festival","s":"","w":"https://www.inthepalace.com","p":"Bulgaria","u":0,"a":[["Best Short Fiction","l"],["Best Short Animation","a"],["Best Short Documentary","d"],["Best National Film","x"]]},{"n":"Indy Shorts International Film Festival","s":"indy-shorts-international-film-festival","w":"https://www.heartlandfilm.org","p":"Indiana","u":1,"a":[["Animated Grand Prize","a"],["Documentary Grand Prize","d"],["Narrative Grand Prize","l"]]},{"n":"Interfilm International Short Film Festival Berlin","s":"","w":"https://www.interfilm.de","p":"Germany","u":0,"a":[["Best Animation, International Competition","a"],["Best Live Action, International Competition","l"]]},{"n":"International Documentary and Short Film Festival of Kerala","s":"","w":"https://idsffk.in","p":"India","u":0,"a":[["Best Short Documentary","d"]]},{"n":"Sheffield DocFest – International Documentary Festival Sheffield","s":"","w":"https://www.sheffdocfest.com","p":"UK","u":0,"a":[["Best Short Film: International Short Film Competition","x"]]},{"n":"ZINEBI – International Festival of Documentaries and Short Films of Bilbao","s":"","w":"https://zinebi.eus","p":"Spain","u":0,"a":[["ZINEBI Grand Prize: International Short Film Competition","x"],["Mikeldi for Best Documentary Short Film","d"]]},{"n":"DOK Leipzig – International Leipzig Festival for Documentary and Animated Film","s":"","w":"https://www.dok-leipzig.de","p":"Germany","u":0,"a":[["Golden Dove – International Competition Short Animated Film","a"],["Golden Dove – International Short Documentary Competition","d"]]},{"n":"International Short Film Festival Oberhausen","s":"","w":"https://www.kurzfilmtage.de","p":"Germany","u":0,"a":[["Grand Prize of the City of Oberhausen","x"],["Grand Prize of the German Competition","x"]]},{"n":"Internationale Kurzfilmtage Winterthur","s":"","w":"https://www.kurzfilmtage.ch","p":"Switzerland","u":0,"a":[["Grand Prize for the International Competition","x"],["Prize for the Best Swiss Film","x"],["Promotional Award - International Competition","x"]]},{"n":"Irish Film & Television Awards","s":"","w":"https://www.ifta.ie","p":"Ireland","u":0,"a":[["IFTA Award for Live Action Short Film","l"],["IFTA Award for Animated Short Film","a"]]},{"n":"Ophir Awards – The Israel Film Academy","s":"","w":"https://israelfilmacademy.co.il","p":"Israel","u":0,"a":[["Ophir Awards – Short Film competition","x"]]},{"n":"It's All True – International Documentary Film Festival","s":"","w":"https://www.etudoverdade.com.br","p":"Brazil","u":0,"a":[["Best Documentary of the International Short Film Competition","d"],["Best Documentary of the Brazilian Short Film Competition","d"]]},{"n":"Izmir International Short Film Festival","s":"","w":"https://www.izmirkisafilm.org","p":"Turkey","u":0,"a":[["Best National Short Animation","a"],["Best National Short Fiction Film","l"]]},{"n":"Jerusalem Film Festival","s":"","w":"https://www.jff.org.il","p":"Israel","u":0,"a":[["The Diamond Award for Best Narrative Short Film","l"]]},{"n":"JIIFF – José Ignacio International Film Festival","s":"","w":"https://www.joseignaciofilmfestival.com","p":"Uruguay","u":0,"a":[["December Award – Best Short Film","x"]]},{"n":"Kaboom Animation Festival","s":"","w":"https://www.kaboomfestival.nl","p":"Netherlands","u":0,"a":[["Best Short Film","x"],["Best Dutch Short Film","x"]]},{"n":"Krakow Film Festival","s":"","w":"https://www.krakowfilmfestival.pl","p":"Poland","u":0,"a":[["Golden Dragon for Best Short Film","x"],["Silver Dragon for Best Short Animated Film","a"],["Silver Dragon for Best Short Documentary","d"],["Silver Dragon for Best Short Fiction Film","l"]]},{"n":"LA Shorts International Film Festival","s":"la-shorts-international-film-festival","w":"https://www.lashortsfest.com","p":"California","u":1,"a":[["Best of Fest","x"],["Best Animation","a"],["Best Documentary","d"],["Best International","x"]]},{"n":"Leeds International Film Festival","s":"","w":"https://www.leedsfilm.com","p":"UK","u":0,"a":[["Louis le Prince International Short Film Competition (Grand Prize)","x"],["World Animation Competition (Grand Prize)","a"]]},{"n":"Leuven International Short Film Festival","s":"","w":"https://www.kortfilmfestival.be","p":"Belgium","u":0,"a":[["Jury Award Best European Short Film","x"],["Jury Award Best Flemish Short Film","x"]]},{"n":"Locarno International Film Festival","s":"","w":"https://www.locarnofestival.ch/home.html","p":"Switzerland","u":0,"a":[["Pardino d’Oro Swiss Life for the Best Swiss Short Film","x"],["Pardino d’Oro SRG SSR for the Best International Short Film","x"]]},{"n":"Los Angeles Asian Pacific Film Festival","s":"los-angeles-asian-pacific-film-festival","w":"https://www.vcmedia.org/festival","p":"California","u":1,"a":[["Golden Reel Award for Narrative Short","l"],["Golden Reel Award for Documentary Short","d"]]},{"n":"Los Angeles Latino International Film Festival (LALIFF)","s":"los-angeles-latino-international-film-festival","w":"https://www.laliff.org","p":"California","u":1,"a":[["Best US Latino Live Action Short Award","l"],["Best US Latino Animated Short Award","a"]]},{"n":"Manchester Animation Festival","s":"","w":"https://www.manchesteranimationfestival.co.uk","p":"UK","u":0,"a":[["Best Short Film","x"]]},{"n":"Melbourne International Film Festival","s":"","w":"https://www.miff.com.au","p":"Australia","u":0,"a":[["City of Melbourne Grand Prix for Best Short Film","x"],["VicScreen Erwin Rado Award for Best Australian Short Film","x"],["Best Animation Short Film","a"],["Best Documentary Short Film","d"]]},{"n":"Morelia International Film Festival","s":"","w":"https://www.moreliafilmfest.com","p":"Mexico","u":0,"a":[["Ojo for Best Mexican Animated Short Film","a"],["Ojo for Best Mexican Documentary Short Film","d"],["Ojo for Best Mexican Fiction Short Film","l"]]},{"n":"Mountainfilm","s":"mountainfilm","w":"https://www.mountainfilm.org","p":"Colorado","u":1,"a":[["Best Short Film","x"]]},{"n":"Nashville Film Festival","s":"nashville-film-festival","w":"https://www.nashvillefilmfestival.org","p":"Tennessee","u":1,"a":[["Best Animated Short","a"],["Best Documentary Short","d"],["Best Narrative Short","l"]]},{"n":"New Hampshire Film Festival","s":"new-hampshire-film-festival","w":"https://www.nhfilmfestival.com","p":"New Hampshire","u":1,"a":[["Shorts Jury Award, Animation","a"],["Shorts Jury Award, Live Action","l"],["Shorts Jury Award, Documentary","d"]]},{"n":"New Orleans Film Festival","s":"new-orleans-film-festival","w":"https://www.neworleansfilmfestival.org","p":"Louisiana","u":1,"a":[["Helen Hill Animated Short Jury Award","a"],["Documentary Short Film Jury Award","d"],["Narrative Short Jury Award","l"]]},{"n":"New York International Children's Film Festival","s":"new-york-international-childrens-film-festival","w":"https://www.nyicff.org","p":"New York","u":1,"a":[["Jury Award, Best Animated Short","a"],["Jury Award, Best Live Action Short","l"]]},{"n":"Nordisk Panorama Film Festival","s":"","w":"https://nordiskpanorama.com/en/festival","p":"Five Nordic Countries","u":0,"a":[["Best Nordic Short Film","x"]]},{"n":"The Norwegian Short Film Festival","s":"","w":"https://www.kortfilmfestivalen.no","p":"Norway","u":0,"a":[["The Golden Chair for Best International Short Film","x"],["The Golden Chair for Best Norwegian Short Film","x"],["The Golden Chair for Best Short Documentary","d"]]},{"n":"OFF – Odense International Film Festival","s":"","w":"https://www.filmfestival.dk","p":"Denmark","u":0,"a":[["H.C. Andersen Award (International Competition)","x"],["Best Danish Short Film","x"],["Børge Ring Award (Animation Competition)","a"],["Best Short Documentary","d"]]},{"n":"Ottawa International Animation Festival","s":"","w":"https://www.animationfestival.ca","p":"Canada","u":0,"a":[["Grand Prize for Best Short Animated Film","a"]]},{"n":"Out On Film – Atlanta's International LGBTQ Film Festival","s":"out-on-film","w":"https://www.outonfilm.org","p":"Georgia","u":1,"a":[["Best Drama Short","l"]]},{"n":"Palm Springs International ShortFest","s":"palm-springs-international-shortfest","w":"https://www.psfilmfest.org","p":"California","u":1,"a":[["Best of the Festival Award","x"],["Best Animation Short","a"],["Best Documentary Short","d"],["Best Live Action Short 15 minutes and under","l"],["Best Live Action Short over 15 minutes","l"]]},{"n":"Pan African Film & Arts Festival","s":"pan-african-film-and-arts-festival","w":"https://www.paff.org","p":"California","u":1,"a":[["Best Short Narrative Film Award","l"],["Best Short Documentary Award","d"],["Best Animated Short","a"]]},{"n":"David di Donatello Awards","s":"","w":"https://www.daviddidonatello.it","p":"Italy","u":0,"a":[["Best Short Film","x"]]},{"n":"Provincetown International Film Festival","s":"provincetown-international-film-festival","w":"https://www.provincetownfilm.org","p":"Massachusetts","u":1,"a":[["Best Documentary Short Film","d"],["Best Narrative Short Film","l"],["Best Queer Short Film","x"]]},{"n":"Raindance Film Festival","s":"","w":"https://www.raindance.org","p":"UK","u":0,"a":[["Best Live Action Short","l"],["Best Animated Short","a"],["Best Documentary Short","d"]]},{"n":"Reel Sisters of the Diaspora Film Festival","s":"reel-sisters-of-the-diaspora-film-festival","w":"https://www.reelsisters.org","p":"New York","u":1,"a":[["Reel Sisters Best Narrative Short Award","l"]]},{"n":"REGARD – Saguenay International Film Festival","s":"","w":"https://www.festivalregard.com","p":"Canada","u":0,"a":[["Grand Prize","x"],["Canadian Grand Prize","x"]]},{"n":"Rio de Janeiro International Short Film Festival – Curta Cinema","s":"","w":"https://www.curtacinema.com.br","p":"Brazil","u":0,"a":[["National Grand Prize","x"],["International Great Prize","x"]]},{"n":"Riverrun International Film Festival","s":"riverrun-international-film-festival","w":"https://www.riverrunfilm.com","p":"North Carolina","u":1,"a":[["Best Animated Short","a"],["Best Documentary Short","d"]]},{"n":"Run&Shoot Filmworks – Martha's Vineyard African American Film Festival","s":"marthas-vineyard-african-american-film-festival","w":"https://www.mvaaff.com","p":"Massachusetts","u":1,"a":[["Best of the Best Award","x"]]},{"n":"St Kilda Film Festival","s":"","w":"https://www.stkildafilmfestival.com.au","p":"Australia","u":0,"a":[["Best Short Film","x"],["Best Documentary","d"]]},{"n":"St. Louis International Film Festival","s":"st-louis-international-film-festival","w":"https://www.cinemastlouis.org","p":"Missouri","u":1,"a":[["Best of Fest","x"],["Best Animated","a"],["Best Documentary","d"],["Best Live Action","l"]]},{"n":"San Francisco International Film Festival","s":"san-francisco-international-film-festival","w":"https://www.sffilm.org","p":"California","u":1,"a":[["Golden Gate Award for Best Animated Short","a"],["Golden Gate Award for Best Documentary Short","d"],["Golden Gate Award for Best Narrative Short","l"]]},{"n":"San Francisco Jewish Film Festival","s":"san-francisco-jewish-film-festival","w":"https://www.jfi.org","p":"California","u":1,"a":[["Best Documentary Short Award","d"]]},{"n":"San Jose International Short Film Festival","s":"san-jose-international-short-film-festival","w":"https://www.sjsff.com","p":"California","u":1,"a":[["Best of the Fest","x"]]},{"n":"San Luis Obispo International Film Festival","s":"san-luis-obispo-international-film-festival","w":"https://www.slofilmfest.org","p":"California","u":1,"a":[["Best Documentary Short","d"]]},{"n":"Santa Barbara International Film Festival","s":"santa-barbara-international-film-festival","w":"https://sbiff.org","p":"California","u":1,"a":[["Best Animated Short Film","a"],["Best Live Action Short Film","l"],["Best Documentary Short Film","d"]]},{"n":"Santa Fe International Film Festival","s":"santa-fe-international-film-festival","w":"https://www.santafe.film","p":"New Mexico","u":1,"a":[["Best Animated Short","a"],["Best Narrative Short","l"],["Best Documentary Short","d"]]},{"n":"Sarajevo Film Festival","s":"","w":"https://www.sff.ba","p":"Bosnia & Herzegovina","u":0,"a":[["Heart of Sarajevo for the Best Short Film","x"],["Best European Short Film","x"]]},{"n":"Seattle International Film Festival","s":"seattle-international-film-festival","w":"https://www.siff.net","p":"Washington","u":1,"a":[["Grand Jury Prize for Animated Short Film","a"],["Grand Jury Prize for Documentary Short Film","d"],["Grand Jury Prize for Live Action Short","l"]]},{"n":"Sebastopol Documentary Film Festival","s":"sebastopol-documentary-film-festival","w":"https://www.sebastopolfilmfestival.org","p":"California","u":1,"a":[["Franklin J. Schaffner Jury Award for Short Film","x"],["Franklin J. Schaffner Jury Award for Mini-Doc","d"]]},{"n":"Short Shorts Film Festival","s":"","w":"https://www.shortshorts.org","p":"Japan","u":0,"a":[["Best Short – International","x"],["Best Short – Asia International","x"],["Best Short – Japan","x"],["Best Short – Animation","a"],["Best Short – Non-fiction","d"]]},{"n":"Show Me Shorts Film Festival","s":"","w":"https://www.showmeshorts.co.nz","p":"New Zealand","u":0,"a":[["Best NZ Film","x"],["Best International Film","x"]]},{"n":"SIGGRAPH","s":"","w":"https://www.siggraph.org","p":"USA and Canada","u":0,"a":[["Best in Show","x"]]},{"n":"Singapore International Film Festival","s":"","w":"https://www.sgiff.com","p":"Singapore","u":0,"a":[["Best Southeast Asian Short Film","x"]]},{"n":"Sitges International Fantastic Film Festival of Catalonia","s":"","w":"https://www.sitgesfilmfestival.com","p":"Spain","u":0,"a":[["SOFC Best Short Film Award","x"],["Best Animated Short Film","a"]]},{"n":"Slamdance Film Festival","s":"slamdance-film-festival","w":"https://www.slamdance.com","p":"California","u":1,"a":[["Grand Jury Award for Animation Short","a"],["Grand Jury Award for Narrative Short","l"]]},{"n":"South by Southwest (SXSW)","s":"south-by-southwest","w":"https://www.sxsw.com","p":"Texas","u":1,"a":[["Animated Shorts Competition Jury Award","a"],["Documentary Shorts Competition Jury Award","d"],["Narrative Shorts Competition Jury Award","l"]]},{"n":"Spark Animation","s":"","w":"https://www.sparkcg.org","p":"Canada","u":0,"a":[["Best in Show","x"]]},{"n":"Stuttgart Festival of Animated Film","s":"","w":"https://www.itfs.de","p":"Germany","u":0,"a":[["Grand Prix International Competition","x"]]},{"n":"Sundance Film Festival","s":"sundance-film-festival","w":"https://www.sundance.org","p":"Utah","u":1,"a":[["Short Film Grand Jury Prize","x"],["Short Film Jury Award: International Fiction","l"],["Short Film Jury Award: US Fiction","l"],["Short Film Jury Award: Animation","a"],["Short Film Jury Award: Nonfiction","d"]]},{"n":"Sydney Film Festival","s":"","w":"https://www.sff.org.au","p":"Australia","u":0,"a":[["Dendy Award - Best Australian Short Film – Live Action","l"],["Yoram Gross Animation Award","a"]]},{"n":"Taipei Golden Horse Film Festival (Golden Horse Awards)","s":"","w":"https://www.goldenhorse.org.tw","p":"Taiwan","u":0,"a":[["Best Live Action Short Film","l"],["Best Documentary Short Film","d"],["Best Animated Short Film","a"]]},{"n":"Tallinn Black Nights Film Festival","s":"","w":"https://www.poff.ee","p":"Estonia","u":0,"a":[["PÖFF Shorts - International Live Action Competition","l"],["PÖFF Shorts: Best Animation Short","a"],["PÖFF Shorts: National Competition","x"]]},{"n":"Tampere Film Festival","s":"","w":"https://www.tamperefilmfestival.fi","p":"Finland","u":0,"a":[["Grand Prix (International Competition)","x"],["Best Fiction (International Competition)","l"],["Best Documentary (International Competition)","d"],["Main Prize (National Competition under 30 minutes)","x"]]},{"n":"Tasveer Film Festival","s":"tasveer-film-festival","w":"https://www.tasveerfestival.org","p":"Washington","u":1,"a":[["Tasveer Grand Jury Award","x"]]},{"n":"Tehran International Short Film Festival","s":"","w":"https://www.tisff.ir","p":"Iran","u":0,"a":[["Grand Prize","x"]]},{"n":"Thomas Edison Film Festival","s":"thomas-edison-film-festival","w":"https://www.tefilmfest.org","p":"Various states","u":1,"a":[["Stellar Award for Animation","a"],["Stellar Award for Experimental","x"]]},{"n":"Tirana International Film Festival","s":"","w":"https://tiranafilmfest.org","p":"Albania","u":0,"a":[["Best Short Film","x"]]},{"n":"Toronto International Film Festival","s":"","w":"https://www.tiff.net","p":"Canada","u":0,"a":[["Best International Short Film","x"],["Best Canadian Short Film","x"]]},{"n":"Tribeca Film Festival","s":"tribeca-film-festival","w":"https://www.tribecafilm.com","p":"New York","u":1,"a":[["Best Animated Short Film Award","a"],["Best Short Documentary Award","d"],["Best Narrative Short Film","l"]]},{"n":"Uppsala International Short Film Festival","s":"","w":"https://www.shortfilmfestival.com","p":"Sweden","u":0,"a":[["Uppsala Grand Prix","x"],["Best Swedish Short Film","x"]]},{"n":"Urbanworld Film Festival","s":"urbanworld-film-festival","w":"https://www.urbanworld.org","p":"New York","u":1,"a":[["Best Narrative Short (U.S.)","l"]]},{"n":"Venice International Film Festival","s":"","w":"https://www.labiennale.org/cinema","p":"Italy","u":0,"a":[["Orizzonti Award for Best Short Film","x"]]},{"n":"Vienna Shorts – International Film Festival","s":"","w":"https://www.viennashorts.com","p":"Austria","u":0,"a":[["Vienna Short Film Award","x"],["ASIFA Austria Award","a"],["Austrian Short Film Award","x"]]},{"n":"Vilnius Short Film Festival","s":"","w":"https://filmshorts.lt","p":"Lithuania","u":0,"a":[["Grand Prix","x"]]},{"n":"Visions du Réel International Film Festival","s":"","w":"https://www.visionsdureel.ch","p":"Switzerland","u":0,"a":[["Jury Prize for Best Short Film","x"]]},{"n":"Warsaw International Film Festival","s":"","w":"https://www.wff.pl","p":"Poland","u":0,"a":[["Grand Prix for Best Short Film","x"],["Best Animated Short Film","a"],["Best Documentary Short Film","d"],["Best Live Action Short Film","l"]]},{"n":"Woodstock Film Festival","s":"woodstock-film-festival","w":"https://woodstockfilmfestival.org","p":"New York","u":1,"a":[["Best Animated Short","a"],["Best Narrative Short","l"],["Best Documentary Short","d"]]},{"n":"Animafest Zagreb – World Festival of Animated Film","s":"","w":"https://www.animafest.hr","p":"Croatia","u":0,"a":[["Grand Prix","x"],["Best Croatian Film","x"]]}];
+  var TYPE = { l: "Live action", a: "Animation", d: "Documentary", x: "Any short" };
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var form = document.getElementById("ck"), out = document.getElementById("out");
+  var fest = document.getElementById("fest"), award = document.getElementById("award");
+  var wins = [];
+  // Month pickers: two selects (month, year), since Safari has no <input type=month>.
+  function MP(id) {
+    var box = document.getElementById(id), m = box.querySelector("[data-p=m]"), y = box.querySelector("[data-p=y]");
+    for (var yr = now.getFullYear(); yr >= 2020; yr--) { var o = document.createElement("option"); o.value = o.textContent = yr; y.appendChild(o); }
+    return {
+      box: box,
+      get value() { return m.value && y.value ? y.value + "-" + m.value : ""; },
+      set value(s) { if (!s) { m.value = ""; y.value = ""; return; } y.value = s.slice(0, 4); m.value = s.slice(5, 7); },
+      mark: function (on) { m.style.borderColor = y.style.borderColor = on ? "var(--red)" : ""; },
+      focus: function () { (m.value ? y : m).focus(); }
+    };
+  }
+  var now = new Date(), today = now.toISOString().slice(0, 10), thisMonth = today.slice(0, 7);
+  var wonOn = MP("wonOn"), done = MP("done");
+  function track(n) { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: n, event: true }); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function ym(s) { return { y: +s.slice(0, 4), m: +s.slice(5, 7) }; }
+  function fmt(s) { var t = ym(s); return MONTHS[t.m - 1] + " " + t.y; }
+  function addM(s, n) { var t = ym(s), k = t.y * 12 + (t.m - 1) + n; return Math.floor(k / 12) + "-" + ("0" + (k % 12 + 1)).slice(-2); }
+  function awardsYear(s) { var t = ym(s); return (t.m >= 10 ? t.y + 1 : t.y) - 1927; }
+  function ordinal(n) { return n + "th"; }
+  function byName(n) { for (var i = 0; i < F.length; i++) if (F[i].n === n) return i; return -1; }
+
+  fest.addEventListener("input", function () {
+    var i = byName(fest.value);
+    award.innerHTML = "";
+    if (i < 0) { award.disabled = true; award.innerHTML = "<option>Pick a festival first</option>"; return; }
+    award.disabled = false;
+    F[i].a.forEach(function (a, k) { var o = document.createElement("option"); o.value = k; o.textContent = a[0] + " (" + TYPE[a[1]] + ")"; award.appendChild(o); });
+  });
+  document.getElementById("addWin").addEventListener("click", function () {
+    var i = byName(fest.value);
+    if (i < 0) { fest.focus(); fest.style.borderColor = "var(--red)"; return; }
+    if (!wonOn.value) { wonOn.focus(); wonOn.mark(true); return; }
+    if (wonOn.value > thisMonth) { wonOn.focus(); wonOn.mark(true); return; }
+    fest.style.borderColor = ""; wonOn.mark(false);
+    wins.push({ f: i, a: +award.value, m: wonOn.value });
+    fest.value = ""; award.innerHTML = "<option>Pick a festival first</option>"; award.disabled = true; wonOn.value = "";
+    track("oscar-check-win"); render();
+  });
+  function drawWins() {
+    var ul = document.getElementById("wins");
+    ul.innerHTML = wins.map(function (w, k) {
+      var f = F[w.f];
+      return '<li><span>' + esc(f.a[w.a][0]) + '<small>' + esc(f.n) + ' · ' + fmt(w.m) + '</small></span><button type="button" aria-label="Remove" data-k="' + k + '">×</button></li>';
+    }).join("");
+  }
+  document.getElementById("wins").addEventListener("click", function (e) {
+    var k = e.target.getAttribute("data-k"); if (k === null) return; wins.splice(+k, 1); render();
+  });
+
+  function deadline99(q) { var t = ym(q); return (t.m >= 10 || t.m <= 6) ? "2026-08-13" : "2026-10-08"; }
+  function longDate(s) { var p = s.split("-"); return MONTHS[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+
+  function render() {
+    drawWins();
+    var v = {
+      type: (form.querySelector("input[name=type]:checked") || {}).value,
+      mins: parseFloat(form.mins.value), done: done.value,
+      student: form.student.checked, online: form.online.checked, english: form.english.checked, anim75: form.anim75.checked,
+      runOn: form.runOn.value, metro: form.metro.value, saa: form.saa.checked
+    };
+    document.getElementById("animMore").classList.toggle("on", v.type === "a");
+    document.getElementById("runMore").classList.toggle("on", form.run.checked);
+    save(v);
+    if (!v.type || !v.done) {
+      out.innerHTML = '<div class="verdict"><span class="tag">Your result</span><h3>Fill in the basics</h3><p>Pick the type of short and the month you finished it. Add any qualifying win, and the result updates as you go.</p></div>';
+      return;
+    }
+    var checks = [], basicFail = (v.mins > 40) || (v.type === "a" && !v.anim75);
+    function c(kind, text) { checks.push('<li class="' + kind + '"><b>' + { y: "OK", n: "No", q: "Check" }[kind] + '</b><span>' + text + '</span></li>'); }
+
+    if (isNaN(v.mins)) c("q", "Add the <strong>running time</strong>: 40 minutes at most, credits included.");
+    else if (v.mins > 40) c("n", "<strong>" + v.mins + " minutes</strong> is over the 40-minute limit for short films, credits included.");
+    else c("y", "<strong>" + v.mins + " minutes</strong>, within the 40-minute limit.");
+    if (v.type === "a") v.anim75 ? c("y", "At least <strong>75% animation</strong>, not counting credits.") : c("n", "The Animated Short award asks for at least <strong>75% of the running time</strong> (without credits) to be animation.");
+    if (v.type === "d") c("q", "Promotional or instructional works, and unfiltered records of performances, can't compete as documentaries.");
+    v.english ? c("y", "English dialogue or <strong>English subtitles</strong>.") : c("q", "It will need <strong>English subtitles</strong> when you submit, unless the dialogue is substantially in English.");
+
+    var lastQ = addM(v.done, 24);
+    // Every way the short has qualified so far, with the month it happened.
+    var quals = [];
+    wins.forEach(function (w) {
+      var f = F[w.f], a = f.a[w.a];
+      quals.push({ how: esc(a[0]) + " at " + esc(f.n), m: w.m, cat: a[1] });
+    });
+    if (form.run.checked && v.runOn) {
+      var end = new Date(v.runOn + "T12:00:00"); end.setDate(end.getDate() + 6);
+      var endS = end.toISOString().slice(0, 10);
+      if (v.student) c("n", "Student films <strong>can't qualify with a theatrical run</strong>. A festival award or a Student Academy Award medal can.");
+      else {
+        if (v.online) c("n", "It was shown outside cinemas before its run. A short that qualifies with a run can't be, <strong>beyond 15% of its running time</strong>; a festival award doesn't have that limit.");
+        else quals.push({ how: "7-day run in " + esc(v.metro), m: endS.slice(0, 7), cat: "run", end: endS });
+      }
+    }
+    if (v.saa) quals.push({ how: "Medal at the 2026 Student Academy Awards", m: "2026-09", cat: "saa" });
+
+    var best = null, mixed = false;
+    quals.forEach(function (q) {
+      var n = awardsYear(q.m), why = [];
+      if (q.m < v.done) why.push("it's dated before the month you finished the short");
+      if (q.m > lastQ) why.push("it came more than two years after the short was finished");
+      var catNote = "";
+      if (q.cat !== "run" && q.cat !== "saa" && q.cat !== "x" && q.cat !== v.type)
+        catNote = " But the award is named for <strong>" + TYPE[q.cat].toLowerCase() + "</strong> shorts and yours is " + TYPE[v.type].toLowerCase() + ". The list doesn't spell out what that means, so ask the Academy (qualifyingfestivals@oscars.org) before you count on it.";
+      var line = q.how + (q.cat === "saa" ? "" : " (" + (q.end ? "ends " + longDate(q.end) : fmt(q.m)) + ")");
+      if (why.length && q.cat !== "saa") { c("n", line + " doesn't count: " + why.join(" and ") + "."); return; }
+      if (n < 99) { c("n", line + " falls in the <strong>" + ordinal(n) + " Awards</strong> year, which is over."); return; }
+      if (catNote) { c("q", line + " would fall in the <strong>" + ordinal(n) + " Awards</strong> year." + catNote); mixed = true; return; }
+      if (q.cat === "saa") c("y", line + " qualifies it for the <strong>99th Awards</strong>." + (today > "2026-10-08" ? " The last 99th submission deadline was <strong>October 8, 2026</strong>." : ""));
+      if (n === 99) {
+        var dl = deadline99(q.m), passed = today > dl;
+        if (q.cat !== "saa") c(passed ? "q" : "y", line + " qualified it for the <strong>99th Awards</strong>." + (passed ? " The submission deadline was <strong>" + longDate(dl) + "</strong>." : " Submit by <strong>5 p.m. PT, " + longDate(dl) + "</strong>."));
+        if (!best || best.n < 99) best = { n: 99, passed: passed, dl: dl };
+        return;
+      }
+      c("y", line + " qualifies it for the <strong>" + ordinal(n) + " Awards</strong>." + (q.cat === "run" ? "" : " The award is on the 99th list; check it's still on the " + ordinal(n) + " list when the Academy publishes it."));
+      if (!best || n >= best.n) best = { n: n };
+    });
+
+    var cls, tag, head, sub;
+    if (basicFail) {
+      cls = "no"; tag = "Not as it stands"; head = v.mins > 40 ? "Too long for the short film awards" : "Not an animated short, by the rules"; sub = v.mins > 40 ? "Shorts can run 40 minutes at most, credits included." : "The Animated Short award asks for at least 75% animation, without credits.";
+    } else if (mixed && !(best && (best.n >= 100 || !best.passed))) {
+      cls = "wait"; tag = "Ask the Academy"; head = "It may qualify";
+      sub = "Its win is for a different type of short, and the rules don't say how the Academy treats that. Check before you plan around it.";
+    } else if (best && best.n >= 100) {
+      cls = "ok"; tag = "Qualified"; head = "It qualifies for the " + ordinal(best.n) + " Academy Awards";
+      sub = "The Academy hadn't published the " + ordinal(best.n) + " Awards rules and deadlines when we checked (" + "December 23, 2026" + "). For the 99th, shorts were submitted by August 13 or October 8, 2026, depending on when they qualified.";
+    } else if (best && best.n === 99 && !best.passed) {
+      cls = "ok"; tag = "Qualified"; head = "It qualifies for the 99th Academy Awards"; sub = "Submit it by 5 p.m. PT, " + longDate(best.dl) + ", on the Academy's submission site.";
+    } else if (best && best.n === 99) {
+      cls = "wait"; tag = "Too late for the 99th"; head = "That win was for last year's Awards";
+      sub = "A short is submitted in the Awards year it qualifies, and the 99th deadline has passed. The rules don't say whether a new win from October 1, 2026 can qualify it for the 100th; if it wasn't submitted before, ask the Academy before you count on it.";
+    } else {
+      cls = lastQ < thisMonth ? "no" : "wait";
+      tag = cls === "no" ? "Window closed" : "Not qualified yet";
+      head = cls === "no" ? "Its two-year window has closed" : "It can still qualify";
+      sub = cls === "no" ? "A short has to qualify within two years of being finished, and that was " + fmt(lastQ) + "."
+        : "It has until " + fmt(lastQ) + " to qualify (two years from completion). Wins from now on count toward the " + ordinal(Math.max(100, awardsYear(thisMonth))) + " Awards.";
+    }
+
+    var html = '<div class="verdict ' + cls + '"><span class="tag">' + tag + '</span><h3>' + head + '</h3><p>' + sub + '</p><ul class="checks">' + checks.join("") + '</ul></div>';
+
+    if (!(best && best.n >= 100) && lastQ >= thisMonth && !basicFail) {
+      var usOnly = document.getElementById("usOnly") ? document.getElementById("usOnly").checked : true;
+      var list = F.filter(function (f) { return (!usOnly || f.u) && f.a.some(function (a) { return a[1] === v.type || a[1] === "x"; }); });
+      html += '<div class="opts"><h4>Festivals that can qualify it</h4><p>' + list.length + ' festival' + (list.length === 1 ? '' : 's') + (usOnly ? ' in the US' : ' worldwide') +
+        ' with an award for ' + TYPE[v.type].toLowerCase() + ' shorts or for any short. Dates, fees and premiere rules change every year: check each call for entries.</p>' +
+        '<label class="chk"><input type="checkbox" id="usOnly"' + (usOnly ? ' checked' : '') + '> Only US festivals</label><ul>' +
+        list.map(function (f) {
+          var aw = f.a.filter(function (a) { return a[1] === v.type || a[1] === "x"; }).map(function (a) { return a[0]; }).join("; ");
+          var name = f.s ? '<a href="../' + f.s + '/">' + esc(f.n) + '</a>' : (f.w ? '<a href="' + esc(f.w) + '" target="_blank" rel="noopener nofollow">' + esc(f.n) + '</a>' : esc(f.n));
+          return '<li>' + name + '<small>' + esc(f.p) + ' · ' + esc(aw) + '</small></li>';
+        }).join("") + '</ul></div>';
+      if (!v.student && !v.online) html += '<div class="opts"><h4>Or a theatrical run</h4><p>Seven consecutive days in the same commercial cinema, at least one paid screening a day, in Los Angeles County, New York City, the Bay Area, Chicago (Cook County), Dallas-Fort Worth or Atlanta (Fulton County). Keep it out of streaming and TV until then.</p></div>';
+    }
+    html += '<p class="share">Rules: Academy Awards, 99th year. <button type="button" id="copy">Copy a link to this result</button></p>';
+    out.innerHTML = html;
+    var u = document.getElementById("usOnly"); if (u) u.addEventListener("change", render);
+    document.getElementById("copy").addEventListener("click", function () {
+      if (navigator.clipboard) navigator.clipboard.writeText(location.href); this.textContent = "Link copied"; track("oscar-check-share");
+    });
+    if (!render.tracked) { render.tracked = true; track("oscar-check-used"); }
+  }
+
+  // The answers live in the URL hash, so a result can be shared or bookmarked.
+  function save(v) {
+    var p = new URLSearchParams();
+    if (!form.run.checked) { delete v.runOn; delete v.metro; }
+    ["type", "mins", "done", "runOn", "metro"].forEach(function (k) { if (v[k] && !(typeof v[k] === "number" && isNaN(v[k]))) p.set(k, v[k]); });
+    ["student", "online", "english", "anim75", "saa"].forEach(function (k) { if (v[k]) p.set(k, 1); });
+    if (form.run.checked) p.set("run", 1);
+    if (wins.length) p.set("wins", wins.map(function (w) { return w.f + "." + w.a + "." + w.m; }).join("_"));
+    history.replaceState(null, "", "#" + p.toString());
+  }
+  function load() {
+    var p = new URLSearchParams(location.hash.slice(1));
+    if (p.get("type")) { var r = form.querySelector("input[name=type][value='" + p.get("type").replace(/[^a-z]/g, "") + "']"); if (r) r.checked = true; }
+    ["mins", "runOn"].forEach(function (k) { if (p.get(k)) form[k].value = p.get(k); });
+    if (/^\d{4}-\d{2}$/.test(p.get("done") || "")) done.value = p.get("done");
+    if (p.get("metro")) form.metro.value = p.get("metro");
+    ["student", "online", "english", "anim75", "saa", "run"].forEach(function (k) { form[k].checked = p.get(k) === "1"; });
+    (p.get("wins") || "").split("_").forEach(function (s) {
+      var t = s.split("."); if (t.length === 3 && F[+t[0]] && F[+t[0]].a[+t[1]] && /^\d{4}-\d{2}$/.test(t[2])) wins.push({ f: +t[0], a: +t[1], m: t[2] });
+    });
+  }
+  function skip(t) { return t === fest || t === award || wonOn.box.contains(t); }
+  form.addEventListener("input", function (e) { if (!skip(e.target)) render(); });
+  form.addEventListener("change", function (e) { if (!skip(e.target)) render(); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); });
+  load(); render();
+})();
+</script>
+<footer><div class="wrap">
+  <span>© 2026 Laurel · <a href="mailto:hola@getslugline.com">hola@getslugline.com</a> · <a href="../../../en/legal.html">Privacy</a></span>
+  <a class="by" href="../../../en/">A project by <img src="../../../img/icon.png" alt="" width="22" height="22"> Slugline</a>
+</div></footer>
+<script data-goatcounter="https://slugline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
