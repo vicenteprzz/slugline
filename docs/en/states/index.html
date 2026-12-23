@@ -189,13 +189,14 @@
   </section>
 
   <section class="narrow" id="report">
-    <h2>The full report for your script</h2>
+    <h2>A report for your script</h2>
     <div class="prices">
+      <div class="price"><div><h3>US incentive estimate</h3><p>One page: the state that gives your script the most back, the top ten of 24 with what each would pay, the SAG-AFTRA agreement and the script in figures. A PDF in 24 hours. <a href="sample-estimate.pdf" data-goatcounter-click="states-estimate-sample">See a sample</a>.</p></div><span class="amount">$49</span></div>
       <div class="price"><div><h3>State-by-state report</h3><p>Your script's ranking across 24 states, how each credit grows with what you spend there, the uplifts you can reach, the SAG-AFTRA agreement, each state's paperwork, and the breakdown and budget behind it. A PDF in 48 hours, and one revision with your own schedule or rates.</p></div><span class="amount">$149</span></div>
       <div class="price"><div><h3>The first ten producers</h3><p>Free, in exchange for honest feedback.</p></div><span class="amount">$0</span></div>
     </div>
-    <p class="fine">Email me the script and the states you're weighing. I'll confirm it fits before starting.</p>
-    <div class="actions"><a class="button solid" data-mail href="mailto:hola@getslugline.com">Ask for your report</a></div>
+    <p class="fine">Email me the script and the states you're weighing. I'll confirm it fits before starting. Start with the estimate and the full report takes off the $49 you paid.</p>
+    <div class="actions"><a class="button solid" data-mail data-estimate href="mailto:hola@getslugline.com?subject=US%20incentive%20estimate%20for%20my%20script" data-goatcounter-click="states-ask-estimate">Ask for the $49 estimate</a><a class="button line" data-mail href="mailto:hola@getslugline.com?subject=US%20state%20report%20for%20my%20script" data-goatcounter-click="states-ask-report">Ask for the full report</a></div>
   </section>
 
   <section class="narrow">
@@ -227,11 +228,12 @@
 <script>
   // The contact button opens an email with the subject already written.
   (function () {
-    var body = "Hi Vicente,\n\nI'd like the state-by-state incentive report.\n\nProject (title, feature or series): \nRough budget: \nStates we're weighing: \n\nScript attached.\n\nThanks.";
-    var href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("US state incentive report") + "&body=" + encodeURIComponent(body);
     document.querySelectorAll("[data-mail]").forEach(function (a) {
-      a.setAttribute("href", href);
-      a.setAttribute("data-goatcounter-click", "states-report-request");
+      var estimate = a.hasAttribute("data-estimate");
+      var what = estimate ? "the one-page US incentive estimate ($49)" : "the full state-by-state incentive report ($149)";
+      var body = "Hi Vicente,\n\nI'd like " + what + ".\n\nProject (title, feature or series): \nRough budget: \nStates we're weighing: \n\nScript attached.\n\nThanks.";
+      var subject = estimate ? "US incentive estimate for my script" : "US state incentive report";
+      a.setAttribute("href", "mailto:hola@getslugline.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body));
     });
   })();
 </script>
