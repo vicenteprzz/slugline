@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Free film production resources: Oscar festivals, US film incentives, script basics · Slugline</title>
+<meta name="description" content="Free resources for filmmakers, film schools and festivals: the 172 Oscar-qualifying short film festivals and an eligibility checker, film incentives in 24 US states, and screenplay basics.">
+<meta property="og:title" content="Free film production resources">
+<meta property="og:description" content="Free resources for filmmakers, film schools and festivals: the 172 Oscar-qualifying short film festivals and an eligibility checker, film incentives in 24 US states, and screenplay basics.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getslugline.com/en/resources/">
+<meta property="og:image" content="https://getslugline.com/img/budget-dark.jpg">
+<link rel="canonical" href="https://getslugline.com/en/resources/">
+<link rel="icon" href="../../img/icon.png">
+<style>
+  @font-face { font-family: "Courier Prime"; src: url("../../fonts/cp-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Courier Prime"; src: url("../../fonts/cp-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  :root {
+    color-scheme: light;
+    --paper: #f6f4ee; --sheet: #fffefa; --ink: #141413; --ink-2: #4a4944; --muted: #7c7a73; --rule: #d9d6cc; --red: #c23a2b;
+    --mono: "Courier Prime", "Courier New", Courier, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --paper: #151513; --sheet: #1d1d1a; --ink: #ecebe5; --ink-2: #bdbbb2; --muted: #8b8980; --rule: #34332f; --red: #e2614f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  .wrap { width: min(1040px, 100% - 40px); margin: 0 auto; }
+  .narrow { width: min(720px, 100% - 40px); margin: 0 auto; }
+  header.top { border-bottom: 1px solid var(--rule); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { text-decoration: none; font: 700 18px var(--mono); letter-spacing: 0.06em; }
+  nav { display: flex; gap: 24px; font-size: 15px; align-items: center; }
+  nav a { text-decoration: none; color: var(--ink-2); }
+  nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .button { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 3px;
+    font: 600 16px var(--sans); text-decoration: none; border: 1.5px solid var(--ink); cursor: pointer; }
+  .button.solid { background: var(--ink); color: var(--paper); }
+  .button.solid:hover { background: var(--red); border-color: var(--red); }
+  .button.line:hover { background: var(--sheet); }
+  nav .button { padding: 6px 14px; font-size: 14px; }
+
+  .hero { padding: 72px 0 0; }
+  .kicker { font: 700 14px var(--mono); letter-spacing: 0.08em; color: var(--red); }
+  .hero h1 { margin-top: 10px; font: 700 clamp(34px, 5.6vw, 58px)/1.05 var(--mono); letter-spacing: -0.02em; }
+  .lead { margin-top: 20px; max-width: 36em; color: var(--ink-2); font-size: clamp(17px, 2vw, 19px); }
+  .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .fine { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+  section { padding: 80px 0 0; }
+  h2 { font: 700 clamp(24px, 3.2vw, 32px)/1.15 var(--mono); }
+  .say { margin-top: 12px; color: var(--ink-2); max-width: 38em; }
+
+  .list { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  .item { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .item .n { font: 700 15px var(--mono); color: var(--red); padding-top: 2px; }
+  .item h3 { font: 700 17px var(--mono); }
+  .item p { margin-top: 4px; color: var(--ink-2); font-size: 16px; }
+
+  .not { margin-top: 20px; padding: 16px 18px; border: 1px dashed var(--rule); color: var(--ink-2); font-size: 16px; }
+  .not strong { color: var(--ink); }
+
+  .table-wrap { margin-top: 24px; overflow-x: auto; border-top: 1.5px solid var(--ink); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font: 700 14px var(--mono); color: var(--muted); }
+  td.when { font: 700 15px var(--mono); white-space: nowrap; }
+
+  .prices { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  .price { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--rule); }
+  .price h3 { font: 700 18px var(--mono); }
+  .price p { color: var(--ink-2); font-size: 15px; margin-top: 2px; }
+  .price .amount { font: 700 22px var(--mono); white-space: nowrap; }
+
+  .steps { margin-top: 24px; counter-reset: s; display: grid; gap: 14px; padding: 0; list-style: none; }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 16px; color: var(--ink-2); }
+  .steps li::before { content: counter(s, decimal-leading-zero); font: 700 15px var(--mono); color: var(--red); }
+  .steps strong { color: var(--ink); }
+
+  .faq { margin-top: 24px; border-top: 1.5px solid var(--ink); }
+  details { border-bottom: 1px solid var(--rule); padding: 16px 0; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-family: var(--mono); color: var(--muted); }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; color: var(--ink-2); }
+
+  .note { margin: 88px auto 0; padding: 32px 0 0; border-top: 1.5px solid var(--ink); }
+  .note p { font: 400 18px/1.6 var(--mono); }
+  footer { margin-top: 88px; border-top: 1px solid var(--rule); padding: 24px 0 36px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 820px) { nav a:not(.button) { display: none; } }
+</style>
+<style>
+  .res { display: grid; gap: 14px; margin-top: 16px; }
+  .res a.card { display: block; text-decoration: none; color: inherit; border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 12px; padding: 16px 18px; }
+  .res a.card:hover { border-color: currentColor; }
+  .res b { display: block; font-size: 1.08em; margin-bottom: 4px; }
+  .res span { opacity: .78; }
+  ol.steps li { margin-bottom: 8px; }
+  .snippet { width: 100%; font: .85em "Courier Prime", "Courier New", monospace; padding: 10px; border-radius: 8px; color: inherit; background: transparent; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); resize: none; }
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free film production resources: Oscar festivals, US film incentives, script basics", "url": "https://getslugline.com/en/resources/", "inLanguage": "en", "description": "Free resources for filmmakers, film schools and festivals: the 172 Oscar-qualifying short film festivals and an eligibility checker, film incentives in 24 US states, and screenplay basics.", "publisher": {"@type": "Organization", "name": "Slugline", "url": "https://getslugline.com/en/"}}]</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">SLUGLINE</a>
+    <nav>
+      <a href="../states/">US incentives</a>
+      <a href="../festivals/">Oscar festivals</a>
+      <a class="button solid" href="../../calculator/?lang=en&amp;market=us" data-goatcounter-click="resources-nav">Try it free</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero narrow">
+    <p class="kicker">FREE · FOR FILMMAKERS, FILM SCHOOLS AND FESTIVALS</p>
+    <h1>Free film production resources</h1>
+    <p class="lead">Everything Slugline publishes for free, in one place: where a short film can qualify for the Oscars, what each US state's film incentive gives back, and how a screenplay turns into a shooting schedule. No sign-up, and you're welcome to link to any of it.</p>
+  </section>
+
+  <section class="narrow">
+    <h2>Festivals and the Oscars</h2>
+    <div class="res">
+      <a class="card" href="../festivals/oscar-qualifying/" data-goatcounter-click="resources-oscar-list"><b>The 172 Oscar-qualifying festivals for short films</b><span>The Academy's list for the 99th Awards, searchable by country, category and the award that qualifies.</span></a>
+      <a class="card" href="../festivals/oscar-eligibility/" data-goatcounter-click="resources-oscar-checker"><b>Can your short go to the Oscars?</b><span>Check its running time, wins and dates against the Academy's rules, in a minute.</span></a>
+      <a class="card" href="../festivals/" data-goatcounter-click="resources-us-festivals"><b>58 US festivals that qualify</b><span>One page each, across 26 states: which award qualifies and in which category.</span></a>
+    </div>
+  </section>
+
+  <section class="narrow">
+    <h2>US film incentives</h2>
+    <div class="res">
+      <a class="card" href="../states/" data-goatcounter-click="resources-states"><b>Film incentives in 24 US states</b><span>Base rate, uplifts, minimum spend and how each is paid, checked against each state's film office (2026-12-01), with what it gives back from a $300k indie to a $50M feature.</span></a>
+      <a class="card" href="../../calculator/?lang=en&amp;market=us" data-goatcounter-click="resources-calculator"><b>The calculator: your script, budgeted and ranked by state</b><span>Drop in a screenplay; it's broken down, budgeted at US rates and ranked by what each state would give back. It runs in your browser.</span></a>
+    </div>
+    <p class="fine">Side by side: <a href="../states/georgia-vs-new-mexico/">Georgia vs New Mexico</a> · <a href="../states/california-vs-georgia/">California vs Georgia</a></p>
+  </section>
+
+  <section class="narrow">
+    <h2>Screenplay and production basics</h2>
+    <div class="res">
+      <a class="card" href="../what-is-a-slugline/" data-goatcounter-click="resources-slugline"><b>What is a slugline?</b><span>The scene heading, explained with the real headings of a western script, read the way a schedule needs them.</span></a>
+    </div>
+    <h3>A script breakdown, in five steps</h3>
+    <ol class="steps">
+      <li><b>Number the scenes</b> and measure each in eighths of a page: that's how long it takes to shoot, roughly.</li>
+      <li><b>Read each slugline</b>: interior or exterior, location, day or night. These decide where and when it's shot.</li>
+      <li><b>List what each scene needs</b>: speaking cast, extras, props, wardrobe, vehicles, animals, effects.</li>
+      <li><b>Group the scenes</b> by location, then by day and night, then by cast, so each move and each actor's day costs as little as possible.</li>
+      <li><b>Put days on it</b>: Slugline plans five pages a day for a small production and two to two and a half for a big one, with its stunts and effects. That gives the schedule, and the schedule gives the budget.</li>
+    </ol>
+  </section>
+
+  <section class="narrow note">
+    <h2>For film schools and festivals</h2>
+    <p>Teaching production, or helping filmmakers in your program? Link to this page or to any of the pages above; they're free and stay up to date. Schools can also try the Slugline app with a whole class for a month: write to <b>hola@getslugline.com</b>.</p>
+    <textarea class="snippet" rows="2" readonly onclick="this.select()" aria-label="Link to copy">&lt;a href=&quot;https://getslugline.com/en/resources/&quot;&gt;Free film production resources from Slugline&lt;/a&gt;</textarea>
+  </section>
+
+<style>
+  .sl-list { border: 1px solid color-mix(in srgb, currentColor 22%, transparent); border-radius: 14px; padding: 22px; margin: 34px 0; }
+  .sl-list h2 { margin: 0 0 6px; font-size: 1.25em; }
+  .sl-list p { margin: 0 0 14px; }
+  .sl-list form { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+  .sl-list input[type=email], .sl-list select { font: inherit; padding: 11px 12px; border-radius: 9px; color: inherit; background: transparent;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent); min-width: 0; }
+  .sl-list select { grid-column: 1 / -1; }
+  .sl-list select option { color: #111; }
+  .sl-list label { grid-column: 1 / -1; font-size: .85em; opacity: .8; display: block; }
+  .sl-list label input { margin: 0 6px 0 0; vertical-align: -2px; }
+  .sl-list button { font: inherit; cursor: pointer; }
+  .sl-list .ok { display: none; }
+  @media (max-width: 520px) { .sl-list form { grid-template-columns: 1fr; } }
+</style>
+<section class="narrow"><div class="sl-list" id="list">
+  <h2>Festival deadlines and US incentive changes</h2>
+  <p>One email a month at most: Oscar-qualifying festival deadlines coming up, and the state film incentives that changed. Free, and you can leave any time.</p>
+  <form id="slList-resources" novalidate>
+    <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email">
+    <button class="button solid" type="submit">Sign me up</button>
+    <select name="interest" aria-label="What you want">
+      <option value="Both">Festivals and US incentives</option>
+      <option value="Festivals">Only festival deadlines</option>
+      <option value="Incentives">Only US film incentives</option>
+    </select>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <label><input type="checkbox" name="consent" required> Slugline may email me festival deadlines and incentive updates. I can unsubscribe any time. <a href="../legal.html#list">Privacy</a></label>
+  </form>
+  <div class="ok" role="status"><h2>You're on the list.</h2><p>The first email comes when there's something worth sending. To leave, reply to any of them.</p></div>
+</div></section>
+<script>
+(function () {
+  var form = document.getElementById("slList-resources"), box = form.parentNode, btn = form.querySelector("button");
+  function track(n) { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: n, event: true }); }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = form.email.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { form.email.focus(); form.email.style.borderColor = "#e5484d"; return; }
+    if (!form.consent.checked) { form.consent.parentNode.style.color = "#e5484d"; return; }
+    if (form._honey.value) return;
+    btn.disabled = true; btn.textContent = "Sending…";
+    var done = false;
+    function ok() { if (done) return; done = true; form.style.display = "none"; box.querySelector(".ok").style.display = "block"; track("list-en-signup"); }
+    setTimeout(ok, 3000);
+    var data = { email: email, interest: form.interest.value, origen: "Lista EN · resources",
+                 _subject: "Slugline list (EN): new signup", _template: "table", _captcha: "false" };
+    fetch("https://formsubmit.co/ajax/hola@getslugline.com", { method: "POST", keepalive: true, headers: { "Accept": "application/json" }, body: new URLSearchParams(data) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); ok(); })
+      .catch(function () {
+        if (done) return;
+        track("list-en-form-error");
+        location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Sign me up: festivals and US incentives") + "&body=" + encodeURIComponent("Email: " + email + "\nInterest: " + form.interest.value);
+        ok();
+      });
+  });
+})();
+</script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Vicente Pérez Pourtau · <a href="../about/">About</a> · <a href="../legal.html">Legal</a> · <a href="../../recursos/">En español</a></span>
+    <span>hola@getslugline.com</span>
+  </div>
+</footer>
+<script data-goatcounter="https://slugline.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -169,6 +169,64 @@
     <div class="faq"><details><summary>Which pays more, California or Georgia?</summary><p>On base rates and the same qualified spend: it depends on the budget. $300k: neither, both minimums rule it out; $750k: Georgia, by $124k; $1.5M: California, by $186k; $5M: California, by $620k; $20M: California, by $2.5M; $50M: Georgia, by $1.3M. Uplifts can change this: California goes up to 45% and Georgia up to 30%.</p></details><details><summary>What is the minimum to qualify in California and in Georgia?</summary><p>California: $1M total budget. Georgia: $500k in-state spend.</p></details><details><summary>How is each incentive paid?</summary><p>California: refundable or transferable tax credit. Georgia: transferable tax credit.</p></details><details><summary>How much would my film get?</summary><p>It depends on what you spend in each state and which costs it accepts. Slugline&#x27;s free calculator reads your screenplay, budgets it at US rates and ranks 24 states by what they&#x27;d give back, after the minimums.</p></details></div>
     <p class="fine">State pages: <a href="../california/">California</a> · <a href="../georgia/">Georgia</a> · <a href="../">all 24 states</a></p>
   </section>
+<style>
+  .sl-list { border: 1px solid color-mix(in srgb, currentColor 22%, transparent); border-radius: 14px; padding: 22px; margin: 34px 0; }
+  .sl-list h2 { margin: 0 0 6px; font-size: 1.25em; }
+  .sl-list p { margin: 0 0 14px; }
+  .sl-list form { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+  .sl-list input[type=email], .sl-list select { font: inherit; padding: 11px 12px; border-radius: 9px; color: inherit; background: transparent;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent); min-width: 0; }
+  .sl-list select { grid-column: 1 / -1; }
+  .sl-list select option { color: #111; }
+  .sl-list label { grid-column: 1 / -1; font-size: .85em; opacity: .8; display: block; }
+  .sl-list label input { margin: 0 6px 0 0; vertical-align: -2px; }
+  .sl-list button { font: inherit; cursor: pointer; }
+  .sl-list .ok { display: none; }
+  @media (max-width: 520px) { .sl-list form { grid-template-columns: 1fr; } }
+</style>
+<section class="narrow"><div class="sl-list" id="list">
+  <h2>Festival deadlines and US incentive changes</h2>
+  <p>One email a month at most: Oscar-qualifying festival deadlines coming up, and the state film incentives that changed. Free, and you can leave any time.</p>
+  <form id="slList-vs-california-vs-georgia" novalidate>
+    <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email">
+    <button class="button solid" type="submit">Sign me up</button>
+    <select name="interest" aria-label="What you want">
+      <option value="Both">Festivals and US incentives</option>
+      <option value="Festivals">Only festival deadlines</option>
+      <option value="Incentives">Only US film incentives</option>
+    </select>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <label><input type="checkbox" name="consent" required> Slugline may email me festival deadlines and incentive updates. I can unsubscribe any time. <a href="../../legal.html#list">Privacy</a></label>
+  </form>
+  <div class="ok" role="status"><h2>You're on the list.</h2><p>The first email comes when there's something worth sending. To leave, reply to any of them.</p></div>
+</div></section>
+<script>
+(function () {
+  var form = document.getElementById("slList-vs-california-vs-georgia"), box = form.parentNode, btn = form.querySelector("button");
+  function track(n) { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: n, event: true }); }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = form.email.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { form.email.focus(); form.email.style.borderColor = "#e5484d"; return; }
+    if (!form.consent.checked) { form.consent.parentNode.style.color = "#e5484d"; return; }
+    if (form._honey.value) return;
+    btn.disabled = true; btn.textContent = "Sending…";
+    var done = false;
+    function ok() { if (done) return; done = true; form.style.display = "none"; box.querySelector(".ok").style.display = "block"; track("list-en-signup"); }
+    setTimeout(ok, 3000);
+    var data = { email: email, interest: form.interest.value, origen: "Lista EN · vs-california-vs-georgia",
+                 _subject: "Slugline list (EN): new signup", _template: "table", _captcha: "false" };
+    fetch("https://formsubmit.co/ajax/hola@getslugline.com", { method: "POST", keepalive: true, headers: { "Accept": "application/json" }, body: new URLSearchParams(data) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); ok(); })
+      .catch(function () {
+        if (done) return;
+        track("list-en-form-error");
+        location.href = "mailto:hola@getslugline.com?subject=" + encodeURIComponent("Sign me up: festivals and US incentives") + "&body=" + encodeURIComponent("Email: " + email + "\nInterest: " + form.interest.value);
+        ok();
+      });
+  });
+})();
+</script>
 </main>
 
 <footer>
